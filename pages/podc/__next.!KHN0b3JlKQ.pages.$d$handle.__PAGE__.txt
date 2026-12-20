@@ -1600,73 +1600,134 @@
           class="text"
         ><em>FREE</em> second strap in every box (quick-fasten and metal clasp)</span>
       </p>
-</div>
-<style>
-  #Accordion-AMzVxNlJOSXQwSG5YM__collapsible_row_pTVXya {
-    --animation-duration: 0.4s;
-    --border-thickness: 1px;
-    --border-style: solid;
-  }
-    #Accordion-AMzVxNlJOSXQwSG5YM__collapsible_row_pTVXya .accordion__title {
-      font-weight: 700;
-    }
-    #Accordion-AMzVxNlJOSXQwSG5YM__collapsible_row_pTVXya .accordion__content__inner,
-    #Accordion-AMzVxNlJOSXQwSG5YM__collapsible_row_pTVXya .accordion__content__inner p,
-    #Accordion-AMzVxNlJOSXQwSG5YM__collapsible_row_pTVXya .accordion__content__inner li {
-      line-height: 1.3;
-    }
-</style>
-<div
-  id="Accordion-AMzVxNlJOSXQwSG5YM__collapsible_row_pTVXya"
-  class="product__accordion accordion accordion-v2 accordion-v2--colors-theme accordion--medium quick-add-hidden always-display"
-  data-border-type="bottom"
-  style="
-    margin-top: 0.0rem;
-    margin-bottom: 0.0rem;
-    --border-style: solid;
-    --border-thickness: 1px;
-    --solid-collapse-icon-radius: 7.5%;
-  "
-  role="region"
-  aria-labelledby="AccordionHeading-AMzVxNlJOSXQwSG5YM__collapsible_row_pTVXya-template--32421932138828__featured_product_fXdJrY"
->
-  <details
-    class="accordion__details"
-  >
-    <summary
-      class="accordion__summary"
-      id="AccordionHeading-AMzVxNlJOSXQwSG5YM__collapsible_row_pTVXya-template--32421932138828__featured_product_fXdJrY"
-      aria-controls="AccordionContent-AMzVxNlJOSXQwSG5YM__collapsible_row_pTVXya-template--32421932138828__featured_product_fXdJrY"
-      aria-expanded="false"
-    >
-      <div class="summary__title">
+</div>
+
+<style>
+
+  #Accordion-AMzVxNlJOSXQwSG5YM__collapsible_row_pTVXya {
+
+    --animation-duration: 0.4s;
+
+    --border-thickness: 1px;
+
+    --border-style: solid;
+
+  }
+
+    #Accordion-AMzVxNlJOSXQwSG5YM__collapsible_row_pTVXya .accordion__title {
+
+      font-weight: 700;
+
+    }
+
+    #Accordion-AMzVxNlJOSXQwSG5YM__collapsible_row_pTVXya .accordion__content__inner,
+
+    #Accordion-AMzVxNlJOSXQwSG5YM__collapsible_row_pTVXya .accordion__content__inner p,
+
+    #Accordion-AMzVxNlJOSXQwSG5YM__collapsible_row_pTVXya .accordion__content__inner li {
+
+      line-height: 1.3;
+
+    }
+
+</style>
+
+<div
+
+  id="Accordion-AMzVxNlJOSXQwSG5YM__collapsible_row_pTVXya"
+
+  class="product__accordion accordion accordion-v2 accordion-v2--colors-theme accordion--medium quick-add-hidden always-display"
+
+  data-border-type="bottom"
+
+  style="
+
+    margin-top: 0.0rem;
+
+    margin-bottom: 0.0rem;
+
+    --border-style: solid;
+
+    --border-thickness: 1px;
+
+    --solid-collapse-icon-radius: 7.5%;
+
+  "
+
+  role="region"
+
+  aria-labelledby="AccordionHeading-AMzVxNlJOSXQwSG5YM__collapsible_row_pTVXya-template--32421932138828__featured_product_fXdJrY"
+
+>
+
+  <details
+
+    class="accordion__details"
+
+  >
+
+    <summary
+
+      class="accordion__summary"
+
+      id="AccordionHeading-AMzVxNlJOSXQwSG5YM__collapsible_row_pTVXya-template--32421932138828__featured_product_fXdJrY"
+
+      aria-controls="AccordionContent-AMzVxNlJOSXQwSG5YM__collapsible_row_pTVXya-template--32421932138828__featured_product_fXdJrY"
+
+      aria-expanded="false"
+
+    >
+
+      <div class="summary__title">
+
           <span class="material-icon material-symbols-outlined">
   straighten
 </span>
-        <h2 class="h4 accordion__title">
-          Sizing guide
-        </h2>
-      </div>
-      <div class="accordion__collapse-icon accordion__collapse-icon--standard flex-shrink-0 flex-center">
+        <h2 class="h4 accordion__title">
+
+          Sizing guide
+
+        </h2>
+
+      </div>
+
+      <div class="accordion__collapse-icon accordion__collapse-icon--standard flex-shrink-0 flex-center">
+
           <svg aria-hidden="true" focusable="false" class="icon icon-caret" viewBox="0 0 10 6">
   <path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor">
 </svg>
-      </div>
-    </summary>
-  </details>
-  <div
-    class="accordion__content-wrapper"
-    id="AccordionContent-AMzVxNlJOSXQwSG5YM__collapsible_row_pTVXya-template--32421932138828__featured_product_fXdJrY"
-    role="region"
-    aria-labelledby="AccordionHeading-AMzVxNlJOSXQwSG5YM__collapsible_row_pTVXya-template--32421932138828__featured_product_fXdJrY"
-  >
-    <div class="accordion__content" id="ProductAccordion-AMzVxNlJOSXQwSG5YM__collapsible_row_pTVXya-template--32421932138828__featured_product_fXdJrY">
-      <div class="accordion__content__inner rte block-margins">
-        <p>Sizing guide? You don't need one.</p><p>The Rise Band adjusts to fit every wrist - from a six-year-old's to a grown man's (5.5" to 9.1") - so the band you buy him today is the same one he'll be using 15 years from now. </p><p>Nothing to outgrow, nothing to re-buy.</p>
-      </div>
-    </div>
-  </div>
-</div>
+      </div>
+
+    </summary>
+
+  </details>
+
+  <div
+
+    class="accordion__content-wrapper"
+
+    id="AccordionContent-AMzVxNlJOSXQwSG5YM__collapsible_row_pTVXya-template--32421932138828__featured_product_fXdJrY"
+
+    role="region"
+
+    aria-labelledby="AccordionHeading-AMzVxNlJOSXQwSG5YM__collapsible_row_pTVXya-template--32421932138828__featured_product_fXdJrY"
+
+  >
+
+    <div class="accordion__content" id="ProductAccordion-AMzVxNlJOSXQwSG5YM__collapsible_row_pTVXya-template--32421932138828__featured_product_fXdJrY">
+
+      <div class="accordion__content__inner rte block-margins">
+
+        <p>Sizing guide? You don't need one.</p><p>The Rise Band adjusts to fit every wrist - from a six-year-old's to a grown man's (5.5" to 9.1") - so the band you buy him today is the same one he'll be using 15 years from now. </p><p>Nothing to outgrow, nothing to re-buy.</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
 <div id="shopify-block-AQmVGYzJSb2NpWDNCL__kaching_bundles_app_block_gY4UVq" class="shopify-block shopify-app-block">
       <style id="kaching-bundles-custom-css">
         .product-form__input:has(input[name="Pack Size"]) {
@@ -1674,7 +1735,8 @@
 }
       </style>
 <kaching-bundle product-id="15953610735948" manual-deal-block-id="" data-skip-node-update data-skip-subtree-update><kaching-bundles-block data-instant-styles="none" deal-block-id="ec2dfacc-50f3-495f-b477-2c97087424e2" current-variant-id="58300277883212"><div class="kaching-bundles"><div class="kaching-bundles__block kaching-bundles__block--loaded" data-deal-block-id="ec2dfacc-50f3-495f-b477-2c97087424e2" style="--block-title-color: rgba(0, 0, 0, 1); --block-title-font-size: 14px; --block-title-font-weight: bold; --block-title-font-style: normal; --block-spacing: 0.55; --bar-border-radius: 8px; --badge-concave-depth: 8px; --bar-background-color: rgba(249, 249, 249, 1); --bar-selected-background-color: rgba(249, 249, 249, 1); --bar-border-color: rgba(180, 111, 49, 0.3); --bar-selected-border-color: rgba(180, 111, 49, 1); --block-block-title-color: rgba(0, 0, 0, 1); --bar-title-color: rgba(0, 0, 0, 1); --bar-title-font-size: 20px; --bar-title-font-weight: bold; --bar-title-font-style: normal; --bar-subtitle-color: rgba(85, 85, 85, 1); --bar-subtitle-font-size: 14px; --bar-subtitle-font-weight: normal; --bar-subtitle-font-style: normal; --bar-price-color: rgba(0, 0, 0, 1); --bar-full-price-color: rgba(85, 85, 85, 1); --bar-label-border-top-radius: 7px; --bar-label-background-color: rgba(180, 111, 49, 0.9985); --bar-label-color: rgba(255, 255, 255, 1); --bar-label-font-size: 12px; --bar-label-font-weight: bold; --bar-label-font-style: normal; --bar-most-popular-background-color: rgba(243, 170, 38, 0.7074393656716418); --bar-most-popular-color: rgba(255, 255, 255, 1); --bar-variant-select-border-radius: 4px; --bar-image-size: 80px; --bar-image-border-radius: 6px; --kaching-bundle-products-image-border-radius: 4px; --kaching-bundles-unit-label-font-size: 14px; --kaching-bundles-unit-label-font-weight: normal; --kaching-bundles-unit-label-font-style: normal; --bundle-bars-per-row: 3;">   <div class="kaching-bundles__bars" style="--badge-border-thickness: 22px; --badge-border-gap: 0px; --badge-border-gap-border: none;">  <div class="kaching-bundles__bar" data-deal-bar-id="1d82477c-1141-4baf-ac51-9226fb47b6a2" style=""><input type="radio" name="kaching-bundles-deal-647ca16b4e9548" value="1d82477c-1141-4baf-ac51-9226fb47b6a2" id="1d82477c-1141-4baf-ac51-9226fb47b6a2_647ca16b4e9548"> <label for="1d82477c-1141-4baf-ac51-9226fb47b6a2_647ca16b4e9548" class="kaching-bundles__bar-container" style="--badge-border-thickness: 22px; --badge-border-gap: 0px; --badge-border-gap-border: none;"> <div class="kaching-bundles__bar-wrapper"><div role="button" tabindex="0" class="kaching-bundles__bar-main"><img class="kaching-bundles__bar-image" alt="" src="/risebands-demo/cdn/shop/files/Kaching-Bundles-RISE_4.jpg"> <div class="kaching-bundles__bar-content"><div class="kaching-bundles__bar-content-left"><div class="kaching-bundles__bar-first-line"><span class="kaching-bundles__bar-title">Single</span> <span class="kaching-bundles__bar-label">SAVE $20</span></div> <div class="kaching-bundles__bar-second-line"> </div></div> <div class="kaching-bundles__bar-pricing"><div class="kaching-bundles__bar-price" data-a11y-label="Price:">$55 </div> <div class="kaching-bundles__bar-full-price" data-a11y-label="Original price:">$75</div></div></div></div>   <div class="kaching-bundles__bar-variants"><div class="kaching-bundles__bar-variant-names"><span>Version</span></div> <div class="kaching-bundles__bar-variant-selector-wrapper"><div class="kaching-bundles__bar-variant"><div class="kaching-bundles__bar-variant__content"><div class="kaching-bundles__bar-variant-number kaching-bundles__bar-variant-number--hidden"><span>#</span> <span>1</span></div> <div class="kaching-bundles__bar-variant-main"><div class="kaching-bundles__bar-variant-selects"><select class="kaching-bundles__bar-variant-select kaching-bundles-option" aria-label="Version" data-name="Version" data-value="Regular"><option class="kaching-bundles-option-value" data-value="Regular" value="Regular">Regular</option><option class="kaching-bundles-option-value" data-value="Waterproof (IP65)" value="Waterproof (IP65)">Waterproof (IP65)</option></select></div> </div></div></div> </div></div>  </div>     </label> </div><div class="kaching-bundles__bar kaching-bundles__bar--selected" data-deal-bar-id="e9a83a39-572f-4fd3-91bf-9fa471ced2a3" style=""><input type="radio" name="kaching-bundles-deal-647ca16b4e9548" value="e9a83a39-572f-4fd3-91bf-9fa471ced2a3" id="e9a83a39-572f-4fd3-91bf-9fa471ced2a3_647ca16b4e9548"> <label for="e9a83a39-572f-4fd3-91bf-9fa471ced2a3_647ca16b4e9548" class="kaching-bundles__bar-container" style="--badge-border-thickness: 22px; --badge-border-gap: 0px; --badge-border-gap-border: none;"> <div class="kaching-bundles__bar-wrapper"><div role="button" tabindex="0" class="kaching-bundles__bar-main"><img class="kaching-bundles__bar-image" alt="" src="/risebands-demo/cdn/shop/files/Kaching-Bundles-RISE_1.png"> <div class="kaching-bundles__bar-content"><div class="kaching-bundles__bar-content-left"><div class="kaching-bundles__bar-first-line"><span class="kaching-bundles__bar-title">Double</span> <span class="kaching-bundles__bar-label">SAVE $71</span></div> <div class="kaching-bundles__bar-second-line"> </div></div> <div class="kaching-bundles__bar-pricing"><div class="kaching-bundles__bar-price" data-a11y-label="Price:">$79 </div> <div class="kaching-bundles__bar-full-price" data-a11y-label="Original price:">$150</div></div></div></div>   <div class="kaching-bundles__bar-variants"><div class="kaching-bundles__bar-variant-names"><span>Version</span></div> <div class="kaching-bundles__bar-variant-selector-wrapper"><div class="kaching-bundles__bar-variant"><div class="kaching-bundles__bar-variant__content"><div class="kaching-bundles__bar-variant-number"><span>#</span> <span>1</span></div> <div class="kaching-bundles__bar-variant-main"><div class="kaching-bundles__bar-variant-selects"><select class="kaching-bundles__bar-variant-select kaching-bundles-option" aria-label="Version" data-name="Version" data-value="Regular"><option class="kaching-bundles-option-value" data-value="Regular" value="Regular">Regular</option><option class="kaching-bundles-option-value" data-value="Waterproof (IP65)" value="Waterproof (IP65)">Waterproof (IP65)</option></select></div> </div></div></div> </div><div class="kaching-bundles__bar-variant-selector-wrapper"><div class="kaching-bundles__bar-variant"><div class="kaching-bundles__bar-variant__content"><div class="kaching-bundles__bar-variant-number"><span>#</span> <span>2</span></div> <div class="kaching-bundles__bar-variant-main"><div class="kaching-bundles__bar-variant-selects"><select class="kaching-bundles__bar-variant-select kaching-bundles-option" aria-label="Version" data-name="Version" data-value="Regular"><option class="kaching-bundles-option-value" data-value="Regular" value="Regular">Regular</option><option class="kaching-bundles-option-value" data-value="Waterproof (IP65)" value="Waterproof (IP65)">Waterproof (IP65)</option></select></div> </div></div></div> </div></div>  </div>     </label> </div><div class="kaching-bundles__bar" data-deal-bar-id="f9c468f2-8973-4912-8e7b-1d2963909490" style=""><input type="radio" name="kaching-bundles-deal-647ca16b4e9548" value="f9c468f2-8973-4912-8e7b-1d2963909490" id="f9c468f2-8973-4912-8e7b-1d2963909490_647ca16b4e9548"> <label for="f9c468f2-8973-4912-8e7b-1d2963909490_647ca16b4e9548" class="kaching-bundles__bar-container" style="--badge-border-thickness: 22px; --badge-border-gap: 0px; --badge-border-gap-border: none;"> <div class="kaching-bundles__bar-wrapper"><div role="button" tabindex="0" class="kaching-bundles__bar-main"><img class="kaching-bundles__bar-image" alt="" src="/risebands-demo/cdn/shop/files/Kaching-Bundles-Untitled_design_7.jpg"> <div class="kaching-bundles__bar-content"><div class="kaching-bundles__bar-content-left"><div class="kaching-bundles__bar-first-line"><span class="kaching-bundles__bar-title">3-Pack</span> <span class="kaching-bundles__bar-label">SAVE $126</span></div> <div class="kaching-bundles__bar-second-line"> </div></div> <div class="kaching-bundles__bar-pricing"><div class="kaching-bundles__bar-price" data-a11y-label="Price:">$99 </div> <div class="kaching-bundles__bar-full-price" data-a11y-label="Original price:">$225</div></div></div></div>   <div class="kaching-bundles__bar-variants"><div class="kaching-bundles__bar-variant-names"><span>Version</span></div> <div class="kaching-bundles__bar-variant-selector-wrapper"><div class="kaching-bundles__bar-variant"><div class="kaching-bundles__bar-variant__content"><div class="kaching-bundles__bar-variant-number"><span>#</span> <span>1</span></div> <div class="kaching-bundles__bar-variant-main"><div class="kaching-bundles__bar-variant-selects"><select class="kaching-bundles__bar-variant-select kaching-bundles-option" aria-label="Version" data-name="Version" data-value="Regular"><option class="kaching-bundles-option-value" data-value="Regular" value="Regular">Regular</option><option class="kaching-bundles-option-value" data-value="Waterproof (IP65)" value="Waterproof (IP65)">Waterproof (IP65)</option></select></div> </div></div></div> </div><div class="kaching-bundles__bar-variant-selector-wrapper"><div class="kaching-bundles__bar-variant"><div class="kaching-bundles__bar-variant__content"><div class="kaching-bundles__bar-variant-number"><span>#</span> <span>2</span></div> <div class="kaching-bundles__bar-variant-main"><div class="kaching-bundles__bar-variant-selects"><select class="kaching-bundles__bar-variant-select kaching-bundles-option" aria-label="Version" data-name="Version" data-value="Regular"><option class="kaching-bundles-option-value" data-value="Regular" value="Regular">Regular</option><option class="kaching-bundles-option-value" data-value="Waterproof (IP65)" value="Waterproof (IP65)">Waterproof (IP65)</option></select></div> </div></div></div> </div><div class="kaching-bundles__bar-variant-selector-wrapper"><div class="kaching-bundles__bar-variant"><div class="kaching-bundles__bar-variant__content"><div class="kaching-bundles__bar-variant-number"><span>#</span> <span>3</span></div> <div class="kaching-bundles__bar-variant-main"><div class="kaching-bundles__bar-variant-selects"><select class="kaching-bundles__bar-variant-select kaching-bundles-option" aria-label="Version" data-name="Version" data-value="Regular"><option class="kaching-bundles-option-value" data-value="Regular" value="Regular">Regular</option><option class="kaching-bundles-option-value" data-value="Waterproof (IP65)" value="Waterproof (IP65)">Waterproof (IP65)</option></select></div> </div></div></div> </div></div>  </div>     </label> </div><div class="kaching-bundles__bar" data-deal-bar-id="d0fa6215-dd53-4c26-aa49-4c180e7ef9dc" style=""><input type="radio" name="kaching-bundles-deal-647ca16b4e9548" value="d0fa6215-dd53-4c26-aa49-4c180e7ef9dc" id="d0fa6215-dd53-4c26-aa49-4c180e7ef9dc_647ca16b4e9548"> <label for="d0fa6215-dd53-4c26-aa49-4c180e7ef9dc_647ca16b4e9548" class="kaching-bundles__bar-container" style="--badge-border-thickness: 22px; --badge-border-gap: 0px; --badge-border-gap-border: none;"> <div class="kaching-bundles__bar-wrapper"><div role="button" tabindex="0" class="kaching-bundles__bar-main"><img class="kaching-bundles__bar-image" alt="" src="/risebands-demo/cdn/shop/files/Kaching-Bundles-Kaching-Bundles-RISE_3.jpg"> <div class="kaching-bundles__bar-content"><div class="kaching-bundles__bar-content-left"><div class="kaching-bundles__bar-first-line"><span class="kaching-bundles__bar-title">4-Pack</span> <span class="kaching-bundles__bar-label">SAVE $181</span></div> <div class="kaching-bundles__bar-second-line"> </div></div> <div class="kaching-bundles__bar-pricing"><div class="kaching-bundles__bar-price" data-a11y-label="Price:">$119 </div> <div class="kaching-bundles__bar-full-price" data-a11y-label="Original price:">$300</div></div></div></div>   <div class="kaching-bundles__bar-variants"><div class="kaching-bundles__bar-variant-names"><span>Version</span></div> <div class="kaching-bundles__bar-variant-selector-wrapper"><div class="kaching-bundles__bar-variant"><div class="kaching-bundles__bar-variant__content"><div class="kaching-bundles__bar-variant-number"><span>#</span> <span>1</span></div> <div class="kaching-bundles__bar-variant-main"><div class="kaching-bundles__bar-variant-selects"><select class="kaching-bundles__bar-variant-select kaching-bundles-option" aria-label="Version" data-name="Version" data-value="Regular"><option class="kaching-bundles-option-value" data-value="Regular" value="Regular">Regular</option><option class="kaching-bundles-option-value" data-value="Waterproof (IP65)" value="Waterproof (IP65)">Waterproof (IP65)</option></select></div> </div></div></div> </div><div class="kaching-bundles__bar-variant-selector-wrapper"><div class="kaching-bundles__bar-variant"><div class="kaching-bundles__bar-variant__content"><div class="kaching-bundles__bar-variant-number"><span>#</span> <span>2</span></div> <div class="kaching-bundles__bar-variant-main"><div class="kaching-bundles__bar-variant-selects"><select class="kaching-bundles__bar-variant-select kaching-bundles-option" aria-label="Version" data-name="Version" data-value="Regular"><option class="kaching-bundles-option-value" data-value="Regular" value="Regular">Regular</option><option class="kaching-bundles-option-value" data-value="Waterproof (IP65)" value="Waterproof (IP65)">Waterproof (IP65)</option></select></div> </div></div></div> </div><div class="kaching-bundles__bar-variant-selector-wrapper"><div class="kaching-bundles__bar-variant"><div class="kaching-bundles__bar-variant__content"><div class="kaching-bundles__bar-variant-number"><span>#</span> <span>3</span></div> <div class="kaching-bundles__bar-variant-main"><div class="kaching-bundles__bar-variant-selects"><select class="kaching-bundles__bar-variant-select kaching-bundles-option" aria-label="Version" data-name="Version" data-value="Regular"><option class="kaching-bundles-option-value" data-value="Regular" value="Regular">Regular</option><option class="kaching-bundles-option-value" data-value="Waterproof (IP65)" value="Waterproof (IP65)">Waterproof (IP65)</option></select></div> </div></div></div> </div><div class="kaching-bundles__bar-variant-selector-wrapper"><div class="kaching-bundles__bar-variant"><div class="kaching-bundles__bar-variant__content"><div class="kaching-bundles__bar-variant-number"><span>#</span> <span>4</span></div> <div class="kaching-bundles__bar-variant-main"><div class="kaching-bundles__bar-variant-selects"><select class="kaching-bundles__bar-variant-select kaching-bundles-option" aria-label="Version" data-name="Version" data-value="Regular"><option class="kaching-bundles-option-value" data-value="Regular" value="Regular">Regular</option><option class="kaching-bundles-option-value" data-value="Waterproof (IP65)" value="Waterproof (IP65)">Waterproof (IP65)</option></select></div> </div></div></div> </div></div>  </div>     </label> </div> </div>       </div></div> </kaching-bundles-block></kaching-bundle>
-</div>
+</div>
+
 <style>
   #ProductSubmitButton-template--32421932138828__featured_product_fXdJrY,
   #SectionAtcBtn-template--32421932138828__featured_product_fXdJrY {
@@ -1997,534 +2059,1014 @@
       </div>
     </splide-component>
 </div>
-<style>
-  #Accordion-AdEpNb2VjZmltN0tEc__collapsible_row_xbrxam {
-    --animation-duration: 0.4s;
-    --border-thickness: 1px;
-    --border-style: solid;
-  }
-    #Accordion-AdEpNb2VjZmltN0tEc__collapsible_row_xbrxam .accordion__title {
-      font-weight: 700;
-    }
-    #Accordion-AdEpNb2VjZmltN0tEc__collapsible_row_xbrxam .accordion__content__inner,
-    #Accordion-AdEpNb2VjZmltN0tEc__collapsible_row_xbrxam .accordion__content__inner p,
-    #Accordion-AdEpNb2VjZmltN0tEc__collapsible_row_xbrxam .accordion__content__inner li {
-      line-height: 1.3;
-    }
-</style>
-<div
-  id="Accordion-AdEpNb2VjZmltN0tEc__collapsible_row_xbrxam"
-  class="product__accordion accordion accordion-v2 accordion-v2--colors-theme accordion--medium quick-add-hidden always-display"
-  data-border-type="bottom"
-  style="
-    margin-top: 0.0rem;
-    margin-bottom: 0.0rem;
-    --border-style: solid;
-    --border-thickness: 1px;
-    --solid-collapse-icon-radius: 7.5%;
-  "
-  role="region"
-  aria-labelledby="AccordionHeading-AdEpNb2VjZmltN0tEc__collapsible_row_xbrxam-template--32421932138828__featured_product_fXdJrY"
->
-  <details
-    class="accordion__details"
-  >
-    <summary
-      class="accordion__summary"
-      id="AccordionHeading-AdEpNb2VjZmltN0tEc__collapsible_row_xbrxam-template--32421932138828__featured_product_fXdJrY"
-      aria-controls="AccordionContent-AdEpNb2VjZmltN0tEc__collapsible_row_xbrxam-template--32421932138828__featured_product_fXdJrY"
-      aria-expanded="false"
-    >
-      <div class="summary__title">
+<style>
+
+  #Accordion-AdEpNb2VjZmltN0tEc__collapsible_row_xbrxam {
+
+    --animation-duration: 0.4s;
+
+    --border-thickness: 1px;
+
+    --border-style: solid;
+
+  }
+
+    #Accordion-AdEpNb2VjZmltN0tEc__collapsible_row_xbrxam .accordion__title {
+
+      font-weight: 700;
+
+    }
+
+    #Accordion-AdEpNb2VjZmltN0tEc__collapsible_row_xbrxam .accordion__content__inner,
+
+    #Accordion-AdEpNb2VjZmltN0tEc__collapsible_row_xbrxam .accordion__content__inner p,
+
+    #Accordion-AdEpNb2VjZmltN0tEc__collapsible_row_xbrxam .accordion__content__inner li {
+
+      line-height: 1.3;
+
+    }
+
+</style>
+
+<div
+
+  id="Accordion-AdEpNb2VjZmltN0tEc__collapsible_row_xbrxam"
+
+  class="product__accordion accordion accordion-v2 accordion-v2--colors-theme accordion--medium quick-add-hidden always-display"
+
+  data-border-type="bottom"
+
+  style="
+
+    margin-top: 0.0rem;
+
+    margin-bottom: 0.0rem;
+
+    --border-style: solid;
+
+    --border-thickness: 1px;
+
+    --solid-collapse-icon-radius: 7.5%;
+
+  "
+
+  role="region"
+
+  aria-labelledby="AccordionHeading-AdEpNb2VjZmltN0tEc__collapsible_row_xbrxam-template--32421932138828__featured_product_fXdJrY"
+
+>
+
+  <details
+
+    class="accordion__details"
+
+  >
+
+    <summary
+
+      class="accordion__summary"
+
+      id="AccordionHeading-AdEpNb2VjZmltN0tEc__collapsible_row_xbrxam-template--32421932138828__featured_product_fXdJrY"
+
+      aria-controls="AccordionContent-AdEpNb2VjZmltN0tEc__collapsible_row_xbrxam-template--32421932138828__featured_product_fXdJrY"
+
+      aria-expanded="false"
+
+    >
+
+      <div class="summary__title">
+
           <span class="material-icon material-symbols-outlined">
   help_center
 </span>
-        <h2 class="h4 accordion__title">
-          Will it actually wake my child?
-        </h2>
-      </div>
-      <div class="accordion__collapse-icon accordion__collapse-icon--standard flex-shrink-0 flex-center">
+        <h2 class="h4 accordion__title">
+
+          Will it actually wake my child?
+
+        </h2>
+
+      </div>
+
+      <div class="accordion__collapse-icon accordion__collapse-icon--standard flex-shrink-0 flex-center">
+
           <svg aria-hidden="true" focusable="false" class="icon icon-caret" viewBox="0 0 10 6">
   <path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor">
 </svg>
-      </div>
-    </summary>
-  </details>
-  <div
-    class="accordion__content-wrapper"
-    id="AccordionContent-AdEpNb2VjZmltN0tEc__collapsible_row_xbrxam-template--32421932138828__featured_product_fXdJrY"
-    role="region"
-    aria-labelledby="AccordionHeading-AdEpNb2VjZmltN0tEc__collapsible_row_xbrxam-template--32421932138828__featured_product_fXdJrY"
-  >
-    <div class="accordion__content" id="ProductAccordion-AdEpNb2VjZmltN0tEc__collapsible_row_xbrxam-template--32421932138828__featured_product_fXdJrY">
-      <div class="accordion__content__inner rte block-margins">
-        <p>Yes and here's what was actually failing.</p><p><strong>Everything you've tried delivered the wake-up somewhere else:</strong></p><ul><li>Sound into a room he can't hear.</li><li>Light at the blanket covering his face.</li><li>Shaking into a mattress that swallowed it before it reached him.</li></ul><p>The Rise Band is different in one decisive way: <strong>the vibration happens ON him</strong>.</p><p>Touch goes straight to the nervous system - a channel that's open all night, no matter how deep the sleep. The wrist is packed with nerve endings, which is why in sleep testing, wrist vibration woke every single participant.</p><p><strong>Three strength levels, and a pattern that keeps building until he's up.</strong></p><p>And that's why the 100-Night Trial exists: test it on YOUR kid, in his bed, across 100 real mornings. <strong>If it doesn't wake him, you don't pay.</strong></p>
-      </div>
-    </div>
-  </div>
-</div>
-<style>
-  #Accordion-ARDFXL0JOTkxrOXhUb__collapsible_row_7jyX3e {
-    --animation-duration: 0.4s;
-    --border-thickness: 1px;
-    --border-style: solid;
-  }
-    #Accordion-ARDFXL0JOTkxrOXhUb__collapsible_row_7jyX3e .accordion__title {
-      font-weight: 700;
-    }
-    #Accordion-ARDFXL0JOTkxrOXhUb__collapsible_row_7jyX3e .accordion__content__inner,
-    #Accordion-ARDFXL0JOTkxrOXhUb__collapsible_row_7jyX3e .accordion__content__inner p,
-    #Accordion-ARDFXL0JOTkxrOXhUb__collapsible_row_7jyX3e .accordion__content__inner li {
-      line-height: 1.3;
-    }
-</style>
-<div
-  id="Accordion-ARDFXL0JOTkxrOXhUb__collapsible_row_7jyX3e"
-  class="product__accordion accordion accordion-v2 accordion-v2--colors-theme accordion--medium quick-add-hidden always-display"
-  data-border-type="bottom"
-  style="
-    margin-top: 0.0rem;
-    margin-bottom: 0.0rem;
-    --border-style: solid;
-    --border-thickness: 1px;
-    --solid-collapse-icon-radius: 7.5%;
-  "
-  role="region"
-  aria-labelledby="AccordionHeading-ARDFXL0JOTkxrOXhUb__collapsible_row_7jyX3e-template--32421932138828__featured_product_fXdJrY"
->
-  <details
-    class="accordion__details"
-  >
-    <summary
-      class="accordion__summary"
-      id="AccordionHeading-ARDFXL0JOTkxrOXhUb__collapsible_row_7jyX3e-template--32421932138828__featured_product_fXdJrY"
-      aria-controls="AccordionContent-ARDFXL0JOTkxrOXhUb__collapsible_row_7jyX3e-template--32421932138828__featured_product_fXdJrY"
-      aria-expanded="false"
-    >
-      <div class="summary__title">
+      </div>
+
+    </summary>
+
+  </details>
+
+  <div
+
+    class="accordion__content-wrapper"
+
+    id="AccordionContent-AdEpNb2VjZmltN0tEc__collapsible_row_xbrxam-template--32421932138828__featured_product_fXdJrY"
+
+    role="region"
+
+    aria-labelledby="AccordionHeading-AdEpNb2VjZmltN0tEc__collapsible_row_xbrxam-template--32421932138828__featured_product_fXdJrY"
+
+  >
+
+    <div class="accordion__content" id="ProductAccordion-AdEpNb2VjZmltN0tEc__collapsible_row_xbrxam-template--32421932138828__featured_product_fXdJrY">
+
+      <div class="accordion__content__inner rte block-margins">
+
+        <p>Yes and here's what was actually failing.</p><p><strong>Everything you've tried delivered the wake-up somewhere else:</strong></p><ul><li>Sound into a room he can't hear.</li><li>Light at the blanket covering his face.</li><li>Shaking into a mattress that swallowed it before it reached him.</li></ul><p>The Rise Band is different in one decisive way: <strong>the vibration happens ON him</strong>.</p><p>Touch goes straight to the nervous system - a channel that's open all night, no matter how deep the sleep. The wrist is packed with nerve endings, which is why in sleep testing, wrist vibration woke every single participant.</p><p><strong>Three strength levels, and a pattern that keeps building until he's up.</strong></p><p>And that's why the 100-Night Trial exists: test it on YOUR kid, in his bed, across 100 real mornings. <strong>If it doesn't wake him, you don't pay.</strong></p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<style>
+
+  #Accordion-ARDFXL0JOTkxrOXhUb__collapsible_row_7jyX3e {
+
+    --animation-duration: 0.4s;
+
+    --border-thickness: 1px;
+
+    --border-style: solid;
+
+  }
+
+    #Accordion-ARDFXL0JOTkxrOXhUb__collapsible_row_7jyX3e .accordion__title {
+
+      font-weight: 700;
+
+    }
+
+    #Accordion-ARDFXL0JOTkxrOXhUb__collapsible_row_7jyX3e .accordion__content__inner,
+
+    #Accordion-ARDFXL0JOTkxrOXhUb__collapsible_row_7jyX3e .accordion__content__inner p,
+
+    #Accordion-ARDFXL0JOTkxrOXhUb__collapsible_row_7jyX3e .accordion__content__inner li {
+
+      line-height: 1.3;
+
+    }
+
+</style>
+
+<div
+
+  id="Accordion-ARDFXL0JOTkxrOXhUb__collapsible_row_7jyX3e"
+
+  class="product__accordion accordion accordion-v2 accordion-v2--colors-theme accordion--medium quick-add-hidden always-display"
+
+  data-border-type="bottom"
+
+  style="
+
+    margin-top: 0.0rem;
+
+    margin-bottom: 0.0rem;
+
+    --border-style: solid;
+
+    --border-thickness: 1px;
+
+    --solid-collapse-icon-radius: 7.5%;
+
+  "
+
+  role="region"
+
+  aria-labelledby="AccordionHeading-ARDFXL0JOTkxrOXhUb__collapsible_row_7jyX3e-template--32421932138828__featured_product_fXdJrY"
+
+>
+
+  <details
+
+    class="accordion__details"
+
+  >
+
+    <summary
+
+      class="accordion__summary"
+
+      id="AccordionHeading-ARDFXL0JOTkxrOXhUb__collapsible_row_7jyX3e-template--32421932138828__featured_product_fXdJrY"
+
+      aria-controls="AccordionContent-ARDFXL0JOTkxrOXhUb__collapsible_row_7jyX3e-template--32421932138828__featured_product_fXdJrY"
+
+      aria-expanded="false"
+
+    >
+
+      <div class="summary__title">
+
           <span class="material-icon material-symbols-outlined">
   help_center
 </span>
-        <h2 class="h4 accordion__title">
-          How is it different from other alarms?
-        </h2>
-      </div>
-      <div class="accordion__collapse-icon accordion__collapse-icon--standard flex-shrink-0 flex-center">
+        <h2 class="h4 accordion__title">
+
+          How is it different from other alarms?
+
+        </h2>
+
+      </div>
+
+      <div class="accordion__collapse-icon accordion__collapse-icon--standard flex-shrink-0 flex-center">
+
           <svg aria-hidden="true" focusable="false" class="icon icon-caret" viewBox="0 0 10 6">
   <path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor">
 </svg>
-      </div>
-    </summary>
-  </details>
-  <div
-    class="accordion__content-wrapper"
-    id="AccordionContent-ARDFXL0JOTkxrOXhUb__collapsible_row_7jyX3e-template--32421932138828__featured_product_fXdJrY"
-    role="region"
-    aria-labelledby="AccordionHeading-ARDFXL0JOTkxrOXhUb__collapsible_row_7jyX3e-template--32421932138828__featured_product_fXdJrY"
-  >
-    <div class="accordion__content" id="ProductAccordion-ARDFXL0JOTkxrOXhUb__collapsible_row_7jyX3e-template--32421932138828__featured_product_fXdJrY">
-      <div class="accordion__content__inner rte block-margins">
-        <p>How is it different from other alarms</p><p><strong>Problem 1: Bed shakers wake everyone in the room</strong><br/>Powerful, but they shake the whole mattress, and half the house with it. The Rise Band delivers that same strength, felt only on his wrist.</p><p><strong>Problem 2: Smartwatches were never designed for this</strong><br/>Their motors are built for daytime notifications, not deep-sleep wake-ups. The Rise Band uses a purpose-built wake-up motor - 3× stronger than an Apple Watch's.</p><p><strong>Problem 3: Being his alarm can't last forever</strong><br/>It works, you've proven that for years. But your wake-up can't follow him to school trips, a dorm room, or his own apartment. The Rise Band gives him one that's entirely his.</p><p><strong>The Solution: Rise Band</strong><br/>Bed-shaker power. Wrist-only vibration. Built for the Deaf and Hard of Hearing community.</p>
-      </div>
-    </div>
-  </div>
-</div>
-<style>
-  #Accordion-AbVV3UU5mVmFQTU9GM__collapsible_row_RraVPx {
-    --animation-duration: 0.4s;
-    --border-thickness: 1px;
-    --border-style: solid;
-  }
-    #Accordion-AbVV3UU5mVmFQTU9GM__collapsible_row_RraVPx .accordion__title {
-      font-weight: 700;
-    }
-    #Accordion-AbVV3UU5mVmFQTU9GM__collapsible_row_RraVPx .accordion__content__inner,
-    #Accordion-AbVV3UU5mVmFQTU9GM__collapsible_row_RraVPx .accordion__content__inner p,
-    #Accordion-AbVV3UU5mVmFQTU9GM__collapsible_row_RraVPx .accordion__content__inner li {
-      line-height: 1.3;
-    }
-</style>
-<div
-  id="Accordion-AbVV3UU5mVmFQTU9GM__collapsible_row_RraVPx"
-  class="product__accordion accordion accordion-v2 accordion-v2--colors-theme accordion--medium quick-add-hidden always-display"
-  data-border-type="bottom"
-  style="
-    margin-top: 0.0rem;
-    margin-bottom: 0.0rem;
-    --border-style: solid;
-    --border-thickness: 1px;
-    --solid-collapse-icon-radius: 7.5%;
-  "
-  role="region"
-  aria-labelledby="AccordionHeading-AbVV3UU5mVmFQTU9GM__collapsible_row_RraVPx-template--32421932138828__featured_product_fXdJrY"
->
-  <details
-    class="accordion__details"
-  >
-    <summary
-      class="accordion__summary"
-      id="AccordionHeading-AbVV3UU5mVmFQTU9GM__collapsible_row_RraVPx-template--32421932138828__featured_product_fXdJrY"
-      aria-controls="AccordionContent-AbVV3UU5mVmFQTU9GM__collapsible_row_RraVPx-template--32421932138828__featured_product_fXdJrY"
-      aria-expanded="false"
-    >
-      <div class="summary__title">
+      </div>
+
+    </summary>
+
+  </details>
+
+  <div
+
+    class="accordion__content-wrapper"
+
+    id="AccordionContent-ARDFXL0JOTkxrOXhUb__collapsible_row_7jyX3e-template--32421932138828__featured_product_fXdJrY"
+
+    role="region"
+
+    aria-labelledby="AccordionHeading-ARDFXL0JOTkxrOXhUb__collapsible_row_7jyX3e-template--32421932138828__featured_product_fXdJrY"
+
+  >
+
+    <div class="accordion__content" id="ProductAccordion-ARDFXL0JOTkxrOXhUb__collapsible_row_7jyX3e-template--32421932138828__featured_product_fXdJrY">
+
+      <div class="accordion__content__inner rte block-margins">
+
+        <p>How is it different from other alarms</p><p><strong>Problem 1: Bed shakers wake everyone in the room</strong><br/>Powerful, but they shake the whole mattress, and half the house with it. The Rise Band delivers that same strength, felt only on his wrist.</p><p><strong>Problem 2: Smartwatches were never designed for this</strong><br/>Their motors are built for daytime notifications, not deep-sleep wake-ups. The Rise Band uses a purpose-built wake-up motor - 3× stronger than an Apple Watch's.</p><p><strong>Problem 3: Being his alarm can't last forever</strong><br/>It works, you've proven that for years. But your wake-up can't follow him to school trips, a dorm room, or his own apartment. The Rise Band gives him one that's entirely his.</p><p><strong>The Solution: Rise Band</strong><br/>Bed-shaker power. Wrist-only vibration. Built for the Deaf and Hard of Hearing community.</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<style>
+
+  #Accordion-AbVV3UU5mVmFQTU9GM__collapsible_row_RraVPx {
+
+    --animation-duration: 0.4s;
+
+    --border-thickness: 1px;
+
+    --border-style: solid;
+
+  }
+
+    #Accordion-AbVV3UU5mVmFQTU9GM__collapsible_row_RraVPx .accordion__title {
+
+      font-weight: 700;
+
+    }
+
+    #Accordion-AbVV3UU5mVmFQTU9GM__collapsible_row_RraVPx .accordion__content__inner,
+
+    #Accordion-AbVV3UU5mVmFQTU9GM__collapsible_row_RraVPx .accordion__content__inner p,
+
+    #Accordion-AbVV3UU5mVmFQTU9GM__collapsible_row_RraVPx .accordion__content__inner li {
+
+      line-height: 1.3;
+
+    }
+
+</style>
+
+<div
+
+  id="Accordion-AbVV3UU5mVmFQTU9GM__collapsible_row_RraVPx"
+
+  class="product__accordion accordion accordion-v2 accordion-v2--colors-theme accordion--medium quick-add-hidden always-display"
+
+  data-border-type="bottom"
+
+  style="
+
+    margin-top: 0.0rem;
+
+    margin-bottom: 0.0rem;
+
+    --border-style: solid;
+
+    --border-thickness: 1px;
+
+    --solid-collapse-icon-radius: 7.5%;
+
+  "
+
+  role="region"
+
+  aria-labelledby="AccordionHeading-AbVV3UU5mVmFQTU9GM__collapsible_row_RraVPx-template--32421932138828__featured_product_fXdJrY"
+
+>
+
+  <details
+
+    class="accordion__details"
+
+  >
+
+    <summary
+
+      class="accordion__summary"
+
+      id="AccordionHeading-AbVV3UU5mVmFQTU9GM__collapsible_row_RraVPx-template--32421932138828__featured_product_fXdJrY"
+
+      aria-controls="AccordionContent-AbVV3UU5mVmFQTU9GM__collapsible_row_RraVPx-template--32421932138828__featured_product_fXdJrY"
+
+      aria-expanded="false"
+
+    >
+
+      <div class="summary__title">
+
           <span class="material-icon material-symbols-outlined">
   help_center
 </span>
-        <h2 class="h4 accordion__title">
-          Is it worth the price?
-        </h2>
-      </div>
-      <div class="accordion__collapse-icon accordion__collapse-icon--standard flex-shrink-0 flex-center">
+        <h2 class="h4 accordion__title">
+
+          Is it worth the price?
+
+        </h2>
+
+      </div>
+
+      <div class="accordion__collapse-icon accordion__collapse-icon--standard flex-shrink-0 flex-center">
+
           <svg aria-hidden="true" focusable="false" class="icon icon-caret" viewBox="0 0 10 6">
   <path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor">
 </svg>
-      </div>
-    </summary>
-  </details>
-  <div
-    class="accordion__content-wrapper"
-    id="AccordionContent-AbVV3UU5mVmFQTU9GM__collapsible_row_RraVPx-template--32421932138828__featured_product_fXdJrY"
-    role="region"
-    aria-labelledby="AccordionHeading-AbVV3UU5mVmFQTU9GM__collapsible_row_RraVPx-template--32421932138828__featured_product_fXdJrY"
-  >
-    <div class="accordion__content" id="ProductAccordion-AbVV3UU5mVmFQTU9GM__collapsible_row_RraVPx-template--32421932138828__featured_product_fXdJrY">
-      <div class="accordion__content__inner rte block-margins">
-        <p>Here's the honest math.</p><p><strong>Most kid purchases expire</strong>: shoes, jackets, bikes, all outgrown on schedule. The Rise Band is built to be the exception - one size that fits from six to adulthood, nothing to re-buy.</p><p>And if you've already tried the loud sound, the light, the bed shaker - this costs less than that drawer of failed alarms did.</p><p>Also, <strong>you only pay if it works</strong>! If it doesn't wake your child reliably, you have 100 nights to send it back and get your money back.</p>
-      </div>
-    </div>
-  </div>
-</div>
-<style>
-  #Accordion-AZ1hYc3BRVzVpTlF6Z__collapsible_row_jK8mrY {
-    --animation-duration: 0.4s;
-    --border-thickness: 1px;
-    --border-style: solid;
-  }
-    #Accordion-AZ1hYc3BRVzVpTlF6Z__collapsible_row_jK8mrY .accordion__title {
-      font-weight: 700;
-    }
-    #Accordion-AZ1hYc3BRVzVpTlF6Z__collapsible_row_jK8mrY .accordion__content__inner,
-    #Accordion-AZ1hYc3BRVzVpTlF6Z__collapsible_row_jK8mrY .accordion__content__inner p,
-    #Accordion-AZ1hYc3BRVzVpTlF6Z__collapsible_row_jK8mrY .accordion__content__inner li {
-      line-height: 1.3;
-    }
-</style>
-<div
-  id="Accordion-AZ1hYc3BRVzVpTlF6Z__collapsible_row_jK8mrY"
-  class="product__accordion accordion accordion-v2 accordion-v2--colors-theme accordion--medium quick-add-hidden always-display"
-  data-border-type="bottom"
-  style="
-    margin-top: 0.0rem;
-    margin-bottom: 0.0rem;
-    --border-style: solid;
-    --border-thickness: 1px;
-    --solid-collapse-icon-radius: 7.5%;
-  "
-  role="region"
-  aria-labelledby="AccordionHeading-AZ1hYc3BRVzVpTlF6Z__collapsible_row_jK8mrY-template--32421932138828__featured_product_fXdJrY"
->
-  <details
-    class="accordion__details"
-  >
-    <summary
-      class="accordion__summary"
-      id="AccordionHeading-AZ1hYc3BRVzVpTlF6Z__collapsible_row_jK8mrY-template--32421932138828__featured_product_fXdJrY"
-      aria-controls="AccordionContent-AZ1hYc3BRVzVpTlF6Z__collapsible_row_jK8mrY-template--32421932138828__featured_product_fXdJrY"
-      aria-expanded="false"
-    >
-      <div class="summary__title">
+      </div>
+
+    </summary>
+
+  </details>
+
+  <div
+
+    class="accordion__content-wrapper"
+
+    id="AccordionContent-AbVV3UU5mVmFQTU9GM__collapsible_row_RraVPx-template--32421932138828__featured_product_fXdJrY"
+
+    role="region"
+
+    aria-labelledby="AccordionHeading-AbVV3UU5mVmFQTU9GM__collapsible_row_RraVPx-template--32421932138828__featured_product_fXdJrY"
+
+  >
+
+    <div class="accordion__content" id="ProductAccordion-AbVV3UU5mVmFQTU9GM__collapsible_row_RraVPx-template--32421932138828__featured_product_fXdJrY">
+
+      <div class="accordion__content__inner rte block-margins">
+
+        <p>Here's the honest math.</p><p><strong>Most kid purchases expire</strong>: shoes, jackets, bikes, all outgrown on schedule. The Rise Band is built to be the exception - one size that fits from six to adulthood, nothing to re-buy.</p><p>And if you've already tried the loud sound, the light, the bed shaker - this costs less than that drawer of failed alarms did.</p><p>Also, <strong>you only pay if it works</strong>! If it doesn't wake your child reliably, you have 100 nights to send it back and get your money back.</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<style>
+
+  #Accordion-AZ1hYc3BRVzVpTlF6Z__collapsible_row_jK8mrY {
+
+    --animation-duration: 0.4s;
+
+    --border-thickness: 1px;
+
+    --border-style: solid;
+
+  }
+
+    #Accordion-AZ1hYc3BRVzVpTlF6Z__collapsible_row_jK8mrY .accordion__title {
+
+      font-weight: 700;
+
+    }
+
+    #Accordion-AZ1hYc3BRVzVpTlF6Z__collapsible_row_jK8mrY .accordion__content__inner,
+
+    #Accordion-AZ1hYc3BRVzVpTlF6Z__collapsible_row_jK8mrY .accordion__content__inner p,
+
+    #Accordion-AZ1hYc3BRVzVpTlF6Z__collapsible_row_jK8mrY .accordion__content__inner li {
+
+      line-height: 1.3;
+
+    }
+
+</style>
+
+<div
+
+  id="Accordion-AZ1hYc3BRVzVpTlF6Z__collapsible_row_jK8mrY"
+
+  class="product__accordion accordion accordion-v2 accordion-v2--colors-theme accordion--medium quick-add-hidden always-display"
+
+  data-border-type="bottom"
+
+  style="
+
+    margin-top: 0.0rem;
+
+    margin-bottom: 0.0rem;
+
+    --border-style: solid;
+
+    --border-thickness: 1px;
+
+    --solid-collapse-icon-radius: 7.5%;
+
+  "
+
+  role="region"
+
+  aria-labelledby="AccordionHeading-AZ1hYc3BRVzVpTlF6Z__collapsible_row_jK8mrY-template--32421932138828__featured_product_fXdJrY"
+
+>
+
+  <details
+
+    class="accordion__details"
+
+  >
+
+    <summary
+
+      class="accordion__summary"
+
+      id="AccordionHeading-AZ1hYc3BRVzVpTlF6Z__collapsible_row_jK8mrY-template--32421932138828__featured_product_fXdJrY"
+
+      aria-controls="AccordionContent-AZ1hYc3BRVzVpTlF6Z__collapsible_row_jK8mrY-template--32421932138828__featured_product_fXdJrY"
+
+      aria-expanded="false"
+
+    >
+
+      <div class="summary__title">
+
           <span class="material-icon material-symbols-outlined">
   help_center
 </span>
-        <h2 class="h4 accordion__title">
-          How do I charge it?
-        </h2>
-      </div>
-      <div class="accordion__collapse-icon accordion__collapse-icon--standard flex-shrink-0 flex-center">
+        <h2 class="h4 accordion__title">
+
+          How do I charge it?
+
+        </h2>
+
+      </div>
+
+      <div class="accordion__collapse-icon accordion__collapse-icon--standard flex-shrink-0 flex-center">
+
           <svg aria-hidden="true" focusable="false" class="icon icon-caret" viewBox="0 0 10 6">
   <path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor">
 </svg>
-      </div>
-    </summary>
-  </details>
-  <div
-    class="accordion__content-wrapper"
-    id="AccordionContent-AZ1hYc3BRVzVpTlF6Z__collapsible_row_jK8mrY-template--32421932138828__featured_product_fXdJrY"
-    role="region"
-    aria-labelledby="AccordionHeading-AZ1hYc3BRVzVpTlF6Z__collapsible_row_jK8mrY-template--32421932138828__featured_product_fXdJrY"
-  >
-    <div class="accordion__content" id="ProductAccordion-AZ1hYc3BRVzVpTlF6Z__collapsible_row_jK8mrY-template--32421932138828__featured_product_fXdJrY">
-      <div class="accordion__content__inner rte block-margins">
-        <p><strong>You might not need a charger.</strong> The band has a built-in USB plug - pop it into any USB port you already own (a phone charger brick, a laptop, etc.).</p><p><strong>45 minutes gets it to 100%, and one charge lasts about 20 days</strong> so he plugs it in once every three weeks.</p><p>Want him to have a wall charger of his own instead of borrowing ports? The Band + Charger bundle includes one.</p>
-      </div>
-    </div>
-  </div>
-</div>
-<style>
-  #Accordion-AUzV1L3RHczBpV0VOb__collapsible_row_Fj4mF8 {
-    --animation-duration: 0.4s;
-    --border-thickness: 1px;
-    --border-style: solid;
-  }
-    #Accordion-AUzV1L3RHczBpV0VOb__collapsible_row_Fj4mF8 .accordion__title {
-      font-weight: 700;
-    }
-    #Accordion-AUzV1L3RHczBpV0VOb__collapsible_row_Fj4mF8 .accordion__content__inner,
-    #Accordion-AUzV1L3RHczBpV0VOb__collapsible_row_Fj4mF8 .accordion__content__inner p,
-    #Accordion-AUzV1L3RHczBpV0VOb__collapsible_row_Fj4mF8 .accordion__content__inner li {
-      line-height: 1.3;
-    }
-</style>
-<div
-  id="Accordion-AUzV1L3RHczBpV0VOb__collapsible_row_Fj4mF8"
-  class="product__accordion accordion accordion-v2 accordion-v2--colors-theme accordion--medium quick-add-hidden always-display"
-  data-border-type="bottom"
-  style="
-    margin-top: 0.0rem;
-    margin-bottom: 0.0rem;
-    --border-style: solid;
-    --border-thickness: 1px;
-    --solid-collapse-icon-radius: 7.5%;
-  "
-  role="region"
-  aria-labelledby="AccordionHeading-AUzV1L3RHczBpV0VOb__collapsible_row_Fj4mF8-template--32421932138828__featured_product_fXdJrY"
->
-  <details
-    class="accordion__details"
-  >
-    <summary
-      class="accordion__summary"
-      id="AccordionHeading-AUzV1L3RHczBpV0VOb__collapsible_row_Fj4mF8-template--32421932138828__featured_product_fXdJrY"
-      aria-controls="AccordionContent-AUzV1L3RHczBpV0VOb__collapsible_row_Fj4mF8-template--32421932138828__featured_product_fXdJrY"
-      aria-expanded="false"
-    >
-      <div class="summary__title">
+      </div>
+
+    </summary>
+
+  </details>
+
+  <div
+
+    class="accordion__content-wrapper"
+
+    id="AccordionContent-AZ1hYc3BRVzVpTlF6Z__collapsible_row_jK8mrY-template--32421932138828__featured_product_fXdJrY"
+
+    role="region"
+
+    aria-labelledby="AccordionHeading-AZ1hYc3BRVzVpTlF6Z__collapsible_row_jK8mrY-template--32421932138828__featured_product_fXdJrY"
+
+  >
+
+    <div class="accordion__content" id="ProductAccordion-AZ1hYc3BRVzVpTlF6Z__collapsible_row_jK8mrY-template--32421932138828__featured_product_fXdJrY">
+
+      <div class="accordion__content__inner rte block-margins">
+
+        <p><strong>You might not need a charger.</strong> The band has a built-in USB plug - pop it into any USB port you already own (a phone charger brick, a laptop, etc.).</p><p><strong>45 minutes gets it to 100%, and one charge lasts about 20 days</strong> so he plugs it in once every three weeks.</p><p>Want him to have a wall charger of his own instead of borrowing ports? The Band + Charger bundle includes one.</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<style>
+
+  #Accordion-AUzV1L3RHczBpV0VOb__collapsible_row_Fj4mF8 {
+
+    --animation-duration: 0.4s;
+
+    --border-thickness: 1px;
+
+    --border-style: solid;
+
+  }
+
+    #Accordion-AUzV1L3RHczBpV0VOb__collapsible_row_Fj4mF8 .accordion__title {
+
+      font-weight: 700;
+
+    }
+
+    #Accordion-AUzV1L3RHczBpV0VOb__collapsible_row_Fj4mF8 .accordion__content__inner,
+
+    #Accordion-AUzV1L3RHczBpV0VOb__collapsible_row_Fj4mF8 .accordion__content__inner p,
+
+    #Accordion-AUzV1L3RHczBpV0VOb__collapsible_row_Fj4mF8 .accordion__content__inner li {
+
+      line-height: 1.3;
+
+    }
+
+</style>
+
+<div
+
+  id="Accordion-AUzV1L3RHczBpV0VOb__collapsible_row_Fj4mF8"
+
+  class="product__accordion accordion accordion-v2 accordion-v2--colors-theme accordion--medium quick-add-hidden always-display"
+
+  data-border-type="bottom"
+
+  style="
+
+    margin-top: 0.0rem;
+
+    margin-bottom: 0.0rem;
+
+    --border-style: solid;
+
+    --border-thickness: 1px;
+
+    --solid-collapse-icon-radius: 7.5%;
+
+  "
+
+  role="region"
+
+  aria-labelledby="AccordionHeading-AUzV1L3RHczBpV0VOb__collapsible_row_Fj4mF8-template--32421932138828__featured_product_fXdJrY"
+
+>
+
+  <details
+
+    class="accordion__details"
+
+  >
+
+    <summary
+
+      class="accordion__summary"
+
+      id="AccordionHeading-AUzV1L3RHczBpV0VOb__collapsible_row_Fj4mF8-template--32421932138828__featured_product_fXdJrY"
+
+      aria-controls="AccordionContent-AUzV1L3RHczBpV0VOb__collapsible_row_Fj4mF8-template--32421932138828__featured_product_fXdJrY"
+
+      aria-expanded="false"
+
+    >
+
+      <div class="summary__title">
+
           <span class="material-icon material-symbols-outlined">
   help_center
 </span>
-        <h2 class="h4 accordion__title">
-          Is it hard to set up?
-        </h2>
-      </div>
-      <div class="accordion__collapse-icon accordion__collapse-icon--standard flex-shrink-0 flex-center">
+        <h2 class="h4 accordion__title">
+
+          Is it hard to set up?
+
+        </h2>
+
+      </div>
+
+      <div class="accordion__collapse-icon accordion__collapse-icon--standard flex-shrink-0 flex-center">
+
           <svg aria-hidden="true" focusable="false" class="icon icon-caret" viewBox="0 0 10 6">
   <path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor">
 </svg>
-      </div>
-    </summary>
-  </details>
-  <div
-    class="accordion__content-wrapper"
-    id="AccordionContent-AUzV1L3RHczBpV0VOb__collapsible_row_Fj4mF8-template--32421932138828__featured_product_fXdJrY"
-    role="region"
-    aria-labelledby="AccordionHeading-AUzV1L3RHczBpV0VOb__collapsible_row_Fj4mF8-template--32421932138828__featured_product_fXdJrY"
-  >
-    <div class="accordion__content" id="ProductAccordion-AUzV1L3RHczBpV0VOb__collapsible_row_Fj4mF8-template--32421932138828__featured_product_fXdJrY">
-      <div class="accordion__content__inner rte block-margins">
-        <p><strong>One button sets the wake-up time - no app, no phone, nothing to pair.</strong></p><p>The button can take a try or two to get the hang of, but the <strong>instructions in the box walk him through it step-by-step.</strong></p><p>If it ever stumps either of you, support is one message away (<strong>our average reply time is 3 hours</strong>).</p>
-      </div>
-    </div>
-  </div>
-</div>
-<style>
-  #Accordion-AYVNqQTY5NEE0a0c4e__collapsible_row_twTq4R {
-    --animation-duration: 0.4s;
-    --border-thickness: 1px;
-    --border-style: solid;
-  }
-    #Accordion-AYVNqQTY5NEE0a0c4e__collapsible_row_twTq4R .accordion__title {
-      font-weight: 700;
-    }
-    #Accordion-AYVNqQTY5NEE0a0c4e__collapsible_row_twTq4R .accordion__content__inner,
-    #Accordion-AYVNqQTY5NEE0a0c4e__collapsible_row_twTq4R .accordion__content__inner p,
-    #Accordion-AYVNqQTY5NEE0a0c4e__collapsible_row_twTq4R .accordion__content__inner li {
-      line-height: 1.3;
-    }
-</style>
-<div
-  id="Accordion-AYVNqQTY5NEE0a0c4e__collapsible_row_twTq4R"
-  class="product__accordion accordion accordion-v2 accordion-v2--colors-theme accordion--medium quick-add-hidden always-display"
-  data-border-type="bottom"
-  style="
-    margin-top: 0.0rem;
-    margin-bottom: 0.0rem;
-    --border-style: solid;
-    --border-thickness: 1px;
-    --solid-collapse-icon-radius: 7.5%;
-  "
-  role="region"
-  aria-labelledby="AccordionHeading-AYVNqQTY5NEE0a0c4e__collapsible_row_twTq4R-template--32421932138828__featured_product_fXdJrY"
->
-  <details
-    class="accordion__details"
-  >
-    <summary
-      class="accordion__summary"
-      id="AccordionHeading-AYVNqQTY5NEE0a0c4e__collapsible_row_twTq4R-template--32421932138828__featured_product_fXdJrY"
-      aria-controls="AccordionContent-AYVNqQTY5NEE0a0c4e__collapsible_row_twTq4R-template--32421932138828__featured_product_fXdJrY"
-      aria-expanded="false"
-    >
-      <div class="summary__title">
+      </div>
+
+    </summary>
+
+  </details>
+
+  <div
+
+    class="accordion__content-wrapper"
+
+    id="AccordionContent-AUzV1L3RHczBpV0VOb__collapsible_row_Fj4mF8-template--32421932138828__featured_product_fXdJrY"
+
+    role="region"
+
+    aria-labelledby="AccordionHeading-AUzV1L3RHczBpV0VOb__collapsible_row_Fj4mF8-template--32421932138828__featured_product_fXdJrY"
+
+  >
+
+    <div class="accordion__content" id="ProductAccordion-AUzV1L3RHczBpV0VOb__collapsible_row_Fj4mF8-template--32421932138828__featured_product_fXdJrY">
+
+      <div class="accordion__content__inner rte block-margins">
+
+        <p><strong>One button sets the wake-up time - no app, no phone, nothing to pair.</strong></p><p>The button can take a try or two to get the hang of, but the <strong>instructions in the box walk him through it step-by-step.</strong></p><p>If it ever stumps either of you, support is one message away (<strong>our average reply time is 3 hours</strong>).</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<style>
+
+  #Accordion-AYVNqQTY5NEE0a0c4e__collapsible_row_twTq4R {
+
+    --animation-duration: 0.4s;
+
+    --border-thickness: 1px;
+
+    --border-style: solid;
+
+  }
+
+    #Accordion-AYVNqQTY5NEE0a0c4e__collapsible_row_twTq4R .accordion__title {
+
+      font-weight: 700;
+
+    }
+
+    #Accordion-AYVNqQTY5NEE0a0c4e__collapsible_row_twTq4R .accordion__content__inner,
+
+    #Accordion-AYVNqQTY5NEE0a0c4e__collapsible_row_twTq4R .accordion__content__inner p,
+
+    #Accordion-AYVNqQTY5NEE0a0c4e__collapsible_row_twTq4R .accordion__content__inner li {
+
+      line-height: 1.3;
+
+    }
+
+</style>
+
+<div
+
+  id="Accordion-AYVNqQTY5NEE0a0c4e__collapsible_row_twTq4R"
+
+  class="product__accordion accordion accordion-v2 accordion-v2--colors-theme accordion--medium quick-add-hidden always-display"
+
+  data-border-type="bottom"
+
+  style="
+
+    margin-top: 0.0rem;
+
+    margin-bottom: 0.0rem;
+
+    --border-style: solid;
+
+    --border-thickness: 1px;
+
+    --solid-collapse-icon-radius: 7.5%;
+
+  "
+
+  role="region"
+
+  aria-labelledby="AccordionHeading-AYVNqQTY5NEE0a0c4e__collapsible_row_twTq4R-template--32421932138828__featured_product_fXdJrY"
+
+>
+
+  <details
+
+    class="accordion__details"
+
+  >
+
+    <summary
+
+      class="accordion__summary"
+
+      id="AccordionHeading-AYVNqQTY5NEE0a0c4e__collapsible_row_twTq4R-template--32421932138828__featured_product_fXdJrY"
+
+      aria-controls="AccordionContent-AYVNqQTY5NEE0a0c4e__collapsible_row_twTq4R-template--32421932138828__featured_product_fXdJrY"
+
+      aria-expanded="false"
+
+    >
+
+      <div class="summary__title">
+
           <span class="material-icon material-symbols-outlined">
   help_center
 </span>
-        <h2 class="h4 accordion__title">
-          What size do I need?
-        </h2>
-      </div>
-      <div class="accordion__collapse-icon accordion__collapse-icon--standard flex-shrink-0 flex-center">
+        <h2 class="h4 accordion__title">
+
+          What size do I need?
+
+        </h2>
+
+      </div>
+
+      <div class="accordion__collapse-icon accordion__collapse-icon--standard flex-shrink-0 flex-center">
+
           <svg aria-hidden="true" focusable="false" class="icon icon-caret" viewBox="0 0 10 6">
   <path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor">
 </svg>
-      </div>
-    </summary>
-  </details>
-  <div
-    class="accordion__content-wrapper"
-    id="AccordionContent-AYVNqQTY5NEE0a0c4e__collapsible_row_twTq4R-template--32421932138828__featured_product_fXdJrY"
-    role="region"
-    aria-labelledby="AccordionHeading-AYVNqQTY5NEE0a0c4e__collapsible_row_twTq4R-template--32421932138828__featured_product_fXdJrY"
-  >
-    <div class="accordion__content" id="ProductAccordion-AYVNqQTY5NEE0a0c4e__collapsible_row_twTq4R-template--32421932138828__featured_product_fXdJrY">
-      <div class="accordion__content__inner rte block-margins">
-        <p>There's only one size and that's the point. </p><p><strong>The strap adjusts from a six-year-old's wrist to a grown man's (5.5" to 9.1")</strong>, so the band you buy today is the same one that still fits him 15 years from now.</p><p><strong>Nothing to outgrow, nothing to re-buy.</strong></p>
-      </div>
-    </div>
-  </div>
-</div>
-<style>
-  #Accordion-AbG56dENMckZUemRNQ__collapsible_row_fJnfty {
-    --animation-duration: 0.4s;
-    --border-thickness: 1px;
-    --border-style: solid;
-  }
-    #Accordion-AbG56dENMckZUemRNQ__collapsible_row_fJnfty .accordion__title {
-      font-weight: 700;
-    }
-    #Accordion-AbG56dENMckZUemRNQ__collapsible_row_fJnfty .accordion__content__inner,
-    #Accordion-AbG56dENMckZUemRNQ__collapsible_row_fJnfty .accordion__content__inner p,
-    #Accordion-AbG56dENMckZUemRNQ__collapsible_row_fJnfty .accordion__content__inner li {
-      line-height: 1.3;
-    }
-</style>
-<div
-  id="Accordion-AbG56dENMckZUemRNQ__collapsible_row_fJnfty"
-  class="product__accordion accordion accordion-v2 accordion-v2--colors-theme accordion--medium quick-add-hidden always-display"
-  data-border-type="bottom"
-  style="
-    margin-top: 0.0rem;
-    margin-bottom: 0.0rem;
-    --border-style: solid;
-    --border-thickness: 1px;
-    --solid-collapse-icon-radius: 7.5%;
-  "
-  role="region"
-  aria-labelledby="AccordionHeading-AbG56dENMckZUemRNQ__collapsible_row_fJnfty-template--32421932138828__featured_product_fXdJrY"
->
-  <details
-    class="accordion__details"
-  >
-    <summary
-      class="accordion__summary"
-      id="AccordionHeading-AbG56dENMckZUemRNQ__collapsible_row_fJnfty-template--32421932138828__featured_product_fXdJrY"
-      aria-controls="AccordionContent-AbG56dENMckZUemRNQ__collapsible_row_fJnfty-template--32421932138828__featured_product_fXdJrY"
-      aria-expanded="false"
-    >
-      <div class="summary__title">
+      </div>
+
+    </summary>
+
+  </details>
+
+  <div
+
+    class="accordion__content-wrapper"
+
+    id="AccordionContent-AYVNqQTY5NEE0a0c4e__collapsible_row_twTq4R-template--32421932138828__featured_product_fXdJrY"
+
+    role="region"
+
+    aria-labelledby="AccordionHeading-AYVNqQTY5NEE0a0c4e__collapsible_row_twTq4R-template--32421932138828__featured_product_fXdJrY"
+
+  >
+
+    <div class="accordion__content" id="ProductAccordion-AYVNqQTY5NEE0a0c4e__collapsible_row_twTq4R-template--32421932138828__featured_product_fXdJrY">
+
+      <div class="accordion__content__inner rte block-margins">
+
+        <p>There's only one size and that's the point. </p><p><strong>The strap adjusts from a six-year-old's wrist to a grown man's (5.5" to 9.1")</strong>, so the band you buy today is the same one that still fits him 15 years from now.</p><p><strong>Nothing to outgrow, nothing to re-buy.</strong></p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<style>
+
+  #Accordion-AbG56dENMckZUemRNQ__collapsible_row_fJnfty {
+
+    --animation-duration: 0.4s;
+
+    --border-thickness: 1px;
+
+    --border-style: solid;
+
+  }
+
+    #Accordion-AbG56dENMckZUemRNQ__collapsible_row_fJnfty .accordion__title {
+
+      font-weight: 700;
+
+    }
+
+    #Accordion-AbG56dENMckZUemRNQ__collapsible_row_fJnfty .accordion__content__inner,
+
+    #Accordion-AbG56dENMckZUemRNQ__collapsible_row_fJnfty .accordion__content__inner p,
+
+    #Accordion-AbG56dENMckZUemRNQ__collapsible_row_fJnfty .accordion__content__inner li {
+
+      line-height: 1.3;
+
+    }
+
+</style>
+
+<div
+
+  id="Accordion-AbG56dENMckZUemRNQ__collapsible_row_fJnfty"
+
+  class="product__accordion accordion accordion-v2 accordion-v2--colors-theme accordion--medium quick-add-hidden always-display"
+
+  data-border-type="bottom"
+
+  style="
+
+    margin-top: 0.0rem;
+
+    margin-bottom: 0.0rem;
+
+    --border-style: solid;
+
+    --border-thickness: 1px;
+
+    --solid-collapse-icon-radius: 7.5%;
+
+  "
+
+  role="region"
+
+  aria-labelledby="AccordionHeading-AbG56dENMckZUemRNQ__collapsible_row_fJnfty-template--32421932138828__featured_product_fXdJrY"
+
+>
+
+  <details
+
+    class="accordion__details"
+
+  >
+
+    <summary
+
+      class="accordion__summary"
+
+      id="AccordionHeading-AbG56dENMckZUemRNQ__collapsible_row_fJnfty-template--32421932138828__featured_product_fXdJrY"
+
+      aria-controls="AccordionContent-AbG56dENMckZUemRNQ__collapsible_row_fJnfty-template--32421932138828__featured_product_fXdJrY"
+
+      aria-expanded="false"
+
+    >
+
+      <div class="summary__title">
+
           <span class="material-icon material-symbols-outlined">
   help_center
 </span>
-        <h2 class="h4 accordion__title">
-          Won't he just learn to ignore it?
-        </h2>
-      </div>
-      <div class="accordion__collapse-icon accordion__collapse-icon--standard flex-shrink-0 flex-center">
+        <h2 class="h4 accordion__title">
+
+          Won't he just learn to ignore it?
+
+        </h2>
+
+      </div>
+
+      <div class="accordion__collapse-icon accordion__collapse-icon--standard flex-shrink-0 flex-center">
+
           <svg aria-hidden="true" focusable="false" class="icon icon-caret" viewBox="0 0 10 6">
   <path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor">
 </svg>
-      </div>
-    </summary>
-  </details>
-  <div
-    class="accordion__content-wrapper"
-    id="AccordionContent-AbG56dENMckZUemRNQ__collapsible_row_fJnfty-template--32421932138828__featured_product_fXdJrY"
-    role="region"
-    aria-labelledby="AccordionHeading-AbG56dENMckZUemRNQ__collapsible_row_fJnfty-template--32421932138828__featured_product_fXdJrY"
-  >
-    <div class="accordion__content" id="ProductAccordion-AbG56dENMckZUemRNQ__collapsible_row_fJnfty-template--32421932138828__featured_product_fXdJrY">
-      <div class="accordion__content__inner rte block-margins">
-        <p>Brains tune out what stays the same - the ticking clock, the fan, the same beep every school morning. The band never gives him that: <strong>the vibration starts soft and keeps climbing until he's up,</strong> so there's no constant level to sleep through.</p>
-      </div>
-    </div>
-  </div>
-</div>
-<style>
-  #Accordion-Aa2NBcHZvVjYrOEhyT__collapsible_row_3LzWyi {
-    --animation-duration: 0.4s;
-    --border-thickness: 1px;
-    --border-style: solid;
-  }
-    #Accordion-Aa2NBcHZvVjYrOEhyT__collapsible_row_3LzWyi .accordion__title {
-      font-weight: 700;
-    }
-    #Accordion-Aa2NBcHZvVjYrOEhyT__collapsible_row_3LzWyi .accordion__content__inner,
-    #Accordion-Aa2NBcHZvVjYrOEhyT__collapsible_row_3LzWyi .accordion__content__inner p,
-    #Accordion-Aa2NBcHZvVjYrOEhyT__collapsible_row_3LzWyi .accordion__content__inner li {
-      line-height: 1.3;
-    }
-</style>
-<div
-  id="Accordion-Aa2NBcHZvVjYrOEhyT__collapsible_row_3LzWyi"
-  class="product__accordion accordion accordion-v2 accordion-v2--colors-theme accordion--medium quick-add-hidden always-display"
-  data-border-type="bottom"
-  style="
-    margin-top: 0.0rem;
-    margin-bottom: 0.0rem;
-    --border-style: solid;
-    --border-thickness: 1px;
-    --solid-collapse-icon-radius: 7.5%;
-  "
-  role="region"
-  aria-labelledby="AccordionHeading-Aa2NBcHZvVjYrOEhyT__collapsible_row_3LzWyi-template--32421932138828__featured_product_fXdJrY"
->
-  <details
-    class="accordion__details"
-  >
-    <summary
-      class="accordion__summary"
-      id="AccordionHeading-Aa2NBcHZvVjYrOEhyT__collapsible_row_3LzWyi-template--32421932138828__featured_product_fXdJrY"
-      aria-controls="AccordionContent-Aa2NBcHZvVjYrOEhyT__collapsible_row_3LzWyi-template--32421932138828__featured_product_fXdJrY"
-      aria-expanded="false"
-    >
-      <div class="summary__title">
+      </div>
+
+    </summary>
+
+  </details>
+
+  <div
+
+    class="accordion__content-wrapper"
+
+    id="AccordionContent-AbG56dENMckZUemRNQ__collapsible_row_fJnfty-template--32421932138828__featured_product_fXdJrY"
+
+    role="region"
+
+    aria-labelledby="AccordionHeading-AbG56dENMckZUemRNQ__collapsible_row_fJnfty-template--32421932138828__featured_product_fXdJrY"
+
+  >
+
+    <div class="accordion__content" id="ProductAccordion-AbG56dENMckZUemRNQ__collapsible_row_fJnfty-template--32421932138828__featured_product_fXdJrY">
+
+      <div class="accordion__content__inner rte block-margins">
+
+        <p>Brains tune out what stays the same - the ticking clock, the fan, the same beep every school morning. The band never gives him that: <strong>the vibration starts soft and keeps climbing until he's up,</strong> so there's no constant level to sleep through.</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<style>
+
+  #Accordion-Aa2NBcHZvVjYrOEhyT__collapsible_row_3LzWyi {
+
+    --animation-duration: 0.4s;
+
+    --border-thickness: 1px;
+
+    --border-style: solid;
+
+  }
+
+    #Accordion-Aa2NBcHZvVjYrOEhyT__collapsible_row_3LzWyi .accordion__title {
+
+      font-weight: 700;
+
+    }
+
+    #Accordion-Aa2NBcHZvVjYrOEhyT__collapsible_row_3LzWyi .accordion__content__inner,
+
+    #Accordion-Aa2NBcHZvVjYrOEhyT__collapsible_row_3LzWyi .accordion__content__inner p,
+
+    #Accordion-Aa2NBcHZvVjYrOEhyT__collapsible_row_3LzWyi .accordion__content__inner li {
+
+      line-height: 1.3;
+
+    }
+
+</style>
+
+<div
+
+  id="Accordion-Aa2NBcHZvVjYrOEhyT__collapsible_row_3LzWyi"
+
+  class="product__accordion accordion accordion-v2 accordion-v2--colors-theme accordion--medium quick-add-hidden always-display"
+
+  data-border-type="bottom"
+
+  style="
+
+    margin-top: 0.0rem;
+
+    margin-bottom: 0.0rem;
+
+    --border-style: solid;
+
+    --border-thickness: 1px;
+
+    --solid-collapse-icon-radius: 7.5%;
+
+  "
+
+  role="region"
+
+  aria-labelledby="AccordionHeading-Aa2NBcHZvVjYrOEhyT__collapsible_row_3LzWyi-template--32421932138828__featured_product_fXdJrY"
+
+>
+
+  <details
+
+    class="accordion__details"
+
+  >
+
+    <summary
+
+      class="accordion__summary"
+
+      id="AccordionHeading-Aa2NBcHZvVjYrOEhyT__collapsible_row_3LzWyi-template--32421932138828__featured_product_fXdJrY"
+
+      aria-controls="AccordionContent-Aa2NBcHZvVjYrOEhyT__collapsible_row_3LzWyi-template--32421932138828__featured_product_fXdJrY"
+
+      aria-expanded="false"
+
+    >
+
+      <div class="summary__title">
+
           <span class="material-icon material-symbols-outlined">
   help_center
 </span>
-        <h2 class="h4 accordion__title">
-          What's in the box?
-        </h2>
-      </div>
-      <div class="accordion__collapse-icon accordion__collapse-icon--standard flex-shrink-0 flex-center">
+        <h2 class="h4 accordion__title">
+
+          What's in the box?
+
+        </h2>
+
+      </div>
+
+      <div class="accordion__collapse-icon accordion__collapse-icon--standard flex-shrink-0 flex-center">
+
           <svg aria-hidden="true" focusable="false" class="icon icon-caret" viewBox="0 0 10 6">
   <path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor">
 </svg>
-      </div>
-    </summary>
-  </details>
-  <div
-    class="accordion__content-wrapper"
-    id="AccordionContent-Aa2NBcHZvVjYrOEhyT__collapsible_row_3LzWyi-template--32421932138828__featured_product_fXdJrY"
-    role="region"
-    aria-labelledby="AccordionHeading-Aa2NBcHZvVjYrOEhyT__collapsible_row_3LzWyi-template--32421932138828__featured_product_fXdJrY"
-  >
-    <div class="accordion__content" id="ProductAccordion-Aa2NBcHZvVjYrOEhyT__collapsible_row_3LzWyi-template--32421932138828__featured_product_fXdJrY">
-      <div class="accordion__content__inner rte block-margins">
-        <ul><li>The Rise Band (black or white)</li><li>Both straps - the quick-fasten and the metal watch clasp</li><li>Instructions</li></ul><p>The USB plug is built into the band itself. If you want him to have a dedicated charger, you can always add one to your order.</p><p>Everything he needs for his morning, in one box.</p>
-      </div>
-    </div>
-  </div>
-</div>
+      </div>
+
+    </summary>
+
+  </details>
+
+  <div
+
+    class="accordion__content-wrapper"
+
+    id="AccordionContent-Aa2NBcHZvVjYrOEhyT__collapsible_row_3LzWyi-template--32421932138828__featured_product_fXdJrY"
+
+    role="region"
+
+    aria-labelledby="AccordionHeading-Aa2NBcHZvVjYrOEhyT__collapsible_row_3LzWyi-template--32421932138828__featured_product_fXdJrY"
+
+  >
+
+    <div class="accordion__content" id="ProductAccordion-Aa2NBcHZvVjYrOEhyT__collapsible_row_3LzWyi-template--32421932138828__featured_product_fXdJrY">
+
+      <div class="accordion__content__inner rte block-margins">
+
+        <ul><li>The Rise Band (black or white)</li><li>Both straps - the quick-fasten and the metal watch clasp</li><li>Instructions</li></ul><p>The USB plug is built into the band itself. If you want him to have a dedicated charger, you can always add one to your order.</p><p>Everything he needs for his morning, in one box.</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
 <div
   class='scroll-buttons always-display'
   style="
@@ -2555,7 +3097,8 @@
           <span>Reviews</span>
         </a>
   </div>
-</div>
+</div>
+
         </product-info>
       </div></div>
 <product-modal id="ProductModal-template--32421932138828__featured_product_fXdJrY" class="product-media-modal media-modal">
@@ -2771,9 +3314,9 @@
     <option value="most-helpful">Most Helpful</option>
   </select><span class="jdgm-sort-dropdown-arrow"></span>
 </label>
-</div></div></div><div class="jdgm-rev-widg__body">  <div class="jdgm-rev-widg__reviews"><div class="jdgm-rev jdgm-divider-top jdgm--done-setup jdgm--leex-done-setup" data-verified-buyer="true" data-review-id="5f083bcd-92d3-4dc9-9107-3c64bf16aba0" data-review-language="" data-product-title="Rise Band - White" data-product-url="/products/rise-band-white" data-thumb-up-count="0" data-thumb-down-count="0"> <div class="jdgm-rev__header"><div class="jdgm-row-product"></div><div class="jdgm-row-rating"><span class="jdgm-rev__rating" data-score="4" tabindex="0" aria-label="4 star review" role="img"> <span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--off"></span> </span><time class="jdgm-rev__timestamp" datetime="2026-10-24T23:36:51Z" data-content="2026-10-24 23:36:51 UTC">10/24/2026</time></div><div class="jdgm-row-profile"><div class="jdgm-rev__icon"></div><span class="jdgm-rev__author-wrapper"> <span class="jdgm-rev__author">Anonymous</span>   <span class="jdgm-rev__buyer-badge-wrapper"> <span class="jdgm-rev__buyer-badge"></span> </span></span></div><div class="jdgm-row-extra"><span class="jdgm-rev__location">  </span></div>         <div class="jdgm-rev__br"></div>   </div><div class="jdgm-rev__pics">  <a class="jdgm-rev__pic-link" target="_blank" rel="noreferrer noopener" href="/risebands-demo/cdn/ext/judgeme-reviews/1792885012__1792884972709-image__original.jpg" data-mfp-src="/risebands-demo/cdn/ext/judgeme-reviews/1792885012__1792884972709-image__original.jpg" aria-label="Anonymous review photo 1"> <img class="jdgm-rev__pic-img" alt="Anonymous review photo" data-src="/risebands-demo/cdn/ext/judgeme-reviews/1792885012__1792884972709-image__original.jpg" src="/risebands-demo/cdn/ext/judgeme-reviews/1792885012__1792884972709-image__original.jpg"> </a>  </div> <div class="jdgm-rev__content">   <b class="jdgm-rev__title"></b> <div class="jdgm-rev__body" style="overflow-wrap: break-word;"><p>Love color white, it’s really comfortable to wear, I love that it wakes me up no problem but hate that I can not set time different days as do not need to wake up same time each day</p><a class="jdgm-rev__body-read-more" tabindex="0" role="button" aria-label="Read more">Read more</a></div><div class="jdgm-rev__custom-form">  </div>   <div class="jdgm-rev__transparency-badge-wrapper">  <div class="jdgm-rev__transparency-badge" data-badge-type="review_collected_via_store_invitation" style="display: inline-flex; align-items: center; padding: 4px 8px; margin-right: 2px; border-radius: 4px; border: 1px solid rgb(230, 230, 230); font-size: 12px; color: rgb(123, 123, 123);">Review collected via store invitation</div>  </div> </div> <div class="jdgm-rev__actions"> <div class="jdgm-rev__social"></div> <div class="jdgm-rev__votes"></div> </div>  </div><div class="jdgm-rev jdgm-divider-top jdgm--done-setup jdgm--leex-done-setup" data-verified-buyer="true" data-review-id="2ac1facf-5be5-4a7b-9945-d1f8d396204d" data-review-language="" data-product-title="Rise Band - Silent Vibrating Alarm for Deaf &amp; HoH" data-product-url="/products/deaf-band" data-thumb-up-count="0" data-thumb-down-count="0"> <div class="jdgm-rev__header"><div class="jdgm-row-product"></div><div class="jdgm-row-rating"><span class="jdgm-rev__rating" data-score="3" tabindex="0" aria-label="3 star review" role="img"> <span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--off"></span><span class="jdgm-star jdgm--off"></span> </span><time class="jdgm-rev__timestamp" datetime="2026-08-18T23:13:55Z" data-content="2026-08-18 23:13:55 UTC">08/18/2026</time></div><div class="jdgm-row-profile"><div class="jdgm-rev__icon"></div><span class="jdgm-rev__author-wrapper"> <span class="jdgm-rev__author">Anonymous</span>   <span class="jdgm-rev__buyer-badge-wrapper"> <span class="jdgm-rev__buyer-badge"></span> </span></span></div><div class="jdgm-row-extra"><span class="jdgm-rev__location">  </span></div>         <div class="jdgm-rev__br"></div>   </div><div class="jdgm-rev__pics">  <a class="jdgm-rev__pic-link" target="_blank" rel="noreferrer noopener" href="/risebands-demo/cdn/ext/judgeme-reviews/1787094835__1787094941228-17870949188209111069755387__original.jpg" data-mfp-src="/risebands-demo/cdn/ext/judgeme-reviews/1787094835__1787094941228-17870949188209111069755387__original.jpg" aria-label="Anonymous review photo 1"> <img class="jdgm-rev__pic-img" alt="Anonymous review photo" data-src="/risebands-demo/cdn/ext/judgeme-reviews/1787094835__1787094941228-17870949188209111069755387__original.jpg" src="/risebands-demo/cdn/ext/judgeme-reviews/1787094835__1787094941228-17870949188209111069755387__original.jpg"> </a>  </div> <div class="jdgm-rev__content">   <b class="jdgm-rev__title"></b> <div class="jdgm-rev__body" style="overflow-wrap: break-word;"><p>Work well best time wake me up nice</p><a class="jdgm-rev__body-read-more" tabindex="0" role="button" aria-label="Read more">Read more</a></div><div class="jdgm-rev__custom-form">  </div>   <div class="jdgm-rev__transparency-badge-wrapper">  <div class="jdgm-rev__transparency-badge" data-badge-type="review_collected_via_store_invitation" style="display: inline-flex; align-items: center; padding: 4px 8px; margin-right: 2px; border-radius: 4px; border: 1px solid rgb(230, 230, 230); font-size: 12px; color: rgb(123, 123, 123);">Review collected via store invitation</div>  </div> </div> <div class="jdgm-rev__actions"> <div class="jdgm-rev__social"></div> <div class="jdgm-rev__votes"></div> </div>  </div><div class="jdgm-rev jdgm-divider-top jdgm--done-setup jdgm--leex-done-setup" data-verified-buyer="true" data-review-id="3a04259d-1242-4ff6-9e3d-722d5fe05eb4" data-review-language="" data-product-title="Rise Band - Silent Vibrating Alarm for Deaf &amp; HoH" data-product-url="/products/deaf-band" data-thumb-up-count="0" data-thumb-down-count="0"> <div class="jdgm-rev__header"><div class="jdgm-row-product"></div><div class="jdgm-row-rating"><span class="jdgm-rev__rating" data-score="4" tabindex="0" aria-label="4 star review" role="img"> <span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--off"></span> </span><time class="jdgm-rev__timestamp" datetime="2026-06-12T01:29:10Z" data-content="2026-06-12 01:29:10 UTC">06/12/2026</time></div><div class="jdgm-row-profile"><div class="jdgm-rev__icon"></div><span class="jdgm-rev__author-wrapper"> <span class="jdgm-rev__author">Client vérifié</span>   <span class="jdgm-rev__buyer-badge-wrapper"> <span class="jdgm-rev__buyer-badge"></span> </span></span></div><div class="jdgm-row-extra"><span class="jdgm-rev__location">  </span></div>         <div class="jdgm-rev__br"></div>   </div><div class="jdgm-rev__pics">  <a class="jdgm-rev__pic-link" target="_blank" rel="noreferrer noopener" href="/risebands-demo/cdn/ext/judgeme-reviews/1781227751__1781227742775-riseband__original.jpg" data-mfp-src="/risebands-demo/cdn/ext/judgeme-reviews/1781227751__1781227742775-riseband__original.jpg" aria-label="Client vérifié review photo 1"> <img class="jdgm-rev__pic-img" alt="Client vérifié review photo" data-src="/risebands-demo/cdn/ext/judgeme-reviews/1781227751__1781227742775-riseband__original.jpg" src="/risebands-demo/cdn/ext/judgeme-reviews/1781227751__1781227742775-riseband__original.jpg"> </a>  <a class="jdgm-rev__pic-link" target="_blank" rel="noreferrer noopener" href="/risebands-demo/cdn/ext/judgeme-reviews/1781228228__1781228226309-risebandcharger__original.jpg" data-mfp-src="/risebands-demo/cdn/ext/judgeme-reviews/1781228228__1781228226309-risebandcharger__original.jpg" aria-label="Client vérifié review photo 2"> <img class="jdgm-rev__pic-img" alt="Client vérifié review photo" src="/risebands-demo/cdn/ext/judgeme-reviews/1781228228__1781228226309-risebandcharger__original.jpg" data-src="/risebands-demo/cdn/ext/judgeme-reviews/1781228228__1781228226309-risebandcharger__original.jpg"> </a>  </div> <div class="jdgm-rev__content">   <b class="jdgm-rev__title"></b> <div class="jdgm-rev__body is-truncated" style="overflow-wrap: break-word;"><p style="">I am very happy with my Rise Band alarm purchase. It is comfortable to wear while sleeping and feels nice on my wrist.</p>
+</div></div></div><div class="jdgm-rev-widg__body">  <div class="jdgm-rev-widg__reviews"><div class="jdgm-rev jdgm-divider-top jdgm--done-setup jdgm--leex-done-setup" data-verified-buyer="true" data-review-id="5f083bcd-92d3-4dc9-9107-3c64bf16aba0" data-review-language="" data-product-title="Rise Band - White" data-product-url="/products/rise-band-white" data-thumb-up-count="0" data-thumb-down-count="0"> <div class="jdgm-rev__header"><div class="jdgm-row-product"></div><div class="jdgm-row-rating"><span class="jdgm-rev__rating" data-score="4" tabindex="0" aria-label="4 star review" role="img"> <span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--off"></span> </span><time class="jdgm-rev__timestamp" datetime="2026-10-24T23:36:51Z" data-content="2026-10-24 23:36:51 UTC">10/24/2026</time></div><div class="jdgm-row-profile"><div class="jdgm-rev__icon"></div><span class="jdgm-rev__author-wrapper"> <span class="jdgm-rev__author">Anonymous</span>   <span class="jdgm-rev__buyer-badge-wrapper"> <span class="jdgm-rev__buyer-badge"></span> </span></span></div><div class="jdgm-row-extra"><span class="jdgm-rev__location">  </span></div>         <div class="jdgm-rev__br"></div>   </div><div class="jdgm-rev__pics">  <a class="jdgm-rev__pic-link" target="_blank" rel="noreferrer noopener" href="/risebands-demo/cdn/ext/judgeme-reviews/1792885012__1792884972709-image__original.jpg" data-mfp-src="/risebands-demo/cdn/ext/judgeme-reviews/1792885012__1792884972709-image__original.jpg" aria-label="Anonymous review photo 1"> <img class="jdgm-rev__pic-img" alt="Anonymous review photo" data-src="/risebands-demo/cdn/ext/judgeme-reviews/1792885012__1792884972709-image__original.jpg" src="/risebands-demo/cdn/ext/judgeme-reviews/1792885012__1792884972709-image__original.jpg"> </a>  </div> <div class="jdgm-rev__content">   <b class="jdgm-rev__title"></b> <div class="jdgm-rev__body" style="overflow-wrap: break-word;"><p>Love color white, it’s really comfortable to wear, I love that it wakes me up no problem but hate that I can not set time different days as do not need to wake up same time each day</p><a class="jdgm-rev__body-read-more" tabindex="0" role="button" aria-label="Read more">Read more</a></div><div class="jdgm-rev__custom-form">  </div>   <div class="jdgm-rev__transparency-badge-wrapper">  <div class="jdgm-rev__transparency-badge" data-badge-type="review_collected_via_store_invitation" style="display: inline-flex; align-items: center; padding: 4px 8px; margin-right: 2px; border-radius: 4px; border: 1px solid rgb(230, 230, 230); font-size: 12px; color: rgb(123, 123, 123);">Review collected via store invitation</div>  </div> </div> <div class="jdgm-rev__actions"> <div class="jdgm-rev__social"></div> <div class="jdgm-rev__votes"></div> </div>  </div><div class="jdgm-rev jdgm-divider-top jdgm--done-setup jdgm--leex-done-setup" data-verified-buyer="true" data-review-id="2ac1facf-5be5-4a7b-9945-d1f8d396204d" data-review-language="" data-product-title="Rise Band - Silent Vibrating Alarm for Deaf &amp; HoH" data-product-url="/products/deaf-band" data-thumb-up-count="0" data-thumb-down-count="0"> <div class="jdgm-rev__header"><div class="jdgm-row-product"></div><div class="jdgm-row-rating"><span class="jdgm-rev__rating" data-score="3" tabindex="0" aria-label="3 star review" role="img"> <span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--off"></span><span class="jdgm-star jdgm--off"></span> </span><time class="jdgm-rev__timestamp" datetime="2026-08-18T23:13:55Z" data-content="2026-08-18 23:13:55 UTC">08/18/2026</time></div><div class="jdgm-row-profile"><div class="jdgm-rev__icon"></div><span class="jdgm-rev__author-wrapper"> <span class="jdgm-rev__author">Anonymous</span>   <span class="jdgm-rev__buyer-badge-wrapper"> <span class="jdgm-rev__buyer-badge"></span> </span></span></div><div class="jdgm-row-extra"><span class="jdgm-rev__location">  </span></div>         <div class="jdgm-rev__br"></div>   </div><div class="jdgm-rev__pics">  <a class="jdgm-rev__pic-link" target="_blank" rel="noreferrer noopener" href="/risebands-demo/cdn/ext/judgeme-reviews/1787094835__1787094941228-17870949188209111069755387__original.jpg" data-mfp-src="/risebands-demo/cdn/ext/judgeme-reviews/1787094835__1787094941228-17870949188209111069755387__original.jpg" aria-label="Anonymous review photo 1"> <img class="jdgm-rev__pic-img" alt="Anonymous review photo" data-src="/risebands-demo/cdn/ext/judgeme-reviews/1787094835__1787094941228-17870949188209111069755387__original.jpg" src="/risebands-demo/cdn/ext/judgeme-reviews/1787094835__1787094941228-17870949188209111069755387__original.jpg"> </a>  </div> <div class="jdgm-rev__content">   <b class="jdgm-rev__title"></b> <div class="jdgm-rev__body" style="overflow-wrap: break-word;"><p>Work well best time wake me up nice</p><a class="jdgm-rev__body-read-more" tabindex="0" role="button" aria-label="Read more">Read more</a></div><div class="jdgm-rev__custom-form">  </div>   <div class="jdgm-rev__transparency-badge-wrapper">  <div class="jdgm-rev__transparency-badge" data-badge-type="review_collected_via_store_invitation" style="display: inline-flex; align-items: center; padding: 4px 8px; margin-right: 2px; border-radius: 4px; border: 1px solid rgb(230, 230, 230); font-size: 12px; color: rgb(123, 123, 123);">Review collected via store invitation</div>  </div> </div> <div class="jdgm-rev__actions"> <div class="jdgm-rev__social"></div> <div class="jdgm-rev__votes"></div> </div>  </div><div class="jdgm-rev jdgm-divider-top jdgm--done-setup jdgm--leex-done-setup" data-verified-buyer="true" data-review-id="3a04259d-1242-4ff6-9e3d-722d5fe05eb4" data-review-language="" data-product-title="Rise Band - Silent Vibrating Alarm for Deaf &amp; HoH" data-product-url="/products/deaf-band" data-thumb-up-count="0" data-thumb-down-count="0"> <div class="jdgm-rev__header"><div class="jdgm-row-product"></div><div class="jdgm-row-rating"><span class="jdgm-rev__rating" data-score="4" tabindex="0" aria-label="4 star review" role="img"> <span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--off"></span> </span><time class="jdgm-rev__timestamp" datetime="2026-06-12T01:29:10Z" data-content="2026-06-12 01:29:10 UTC">06/12/2026</time></div><div class="jdgm-row-profile"><div class="jdgm-rev__icon"></div><span class="jdgm-rev__author-wrapper"> <span class="jdgm-rev__author">Verified customer</span>   <span class="jdgm-rev__buyer-badge-wrapper"> <span class="jdgm-rev__buyer-badge"></span> </span></span></div><div class="jdgm-row-extra"><span class="jdgm-rev__location">  </span></div>         <div class="jdgm-rev__br"></div>   </div><div class="jdgm-rev__pics">  <a class="jdgm-rev__pic-link" target="_blank" rel="noreferrer noopener" href="/risebands-demo/cdn/ext/judgeme-reviews/1781227751__1781227742775-riseband__original.jpg" data-mfp-src="/risebands-demo/cdn/ext/judgeme-reviews/1781227751__1781227742775-riseband__original.jpg" aria-label="Verified customer review photo 1"> <img class="jdgm-rev__pic-img" alt="Verified customer review photo" data-src="/risebands-demo/cdn/ext/judgeme-reviews/1781227751__1781227742775-riseband__original.jpg" src="/risebands-demo/cdn/ext/judgeme-reviews/1781227751__1781227742775-riseband__original.jpg"> </a>  <a class="jdgm-rev__pic-link" target="_blank" rel="noreferrer noopener" href="/risebands-demo/cdn/ext/judgeme-reviews/1781228228__1781228226309-risebandcharger__original.jpg" data-mfp-src="/risebands-demo/cdn/ext/judgeme-reviews/1781228228__1781228226309-risebandcharger__original.jpg" aria-label="Verified customer review photo 2"> <img class="jdgm-rev__pic-img" alt="Verified customer review photo" src="/risebands-demo/cdn/ext/judgeme-reviews/1781228228__1781228226309-risebandcharger__original.jpg" data-src="/risebands-demo/cdn/ext/judgeme-reviews/1781228228__1781228226309-risebandcharger__original.jpg"> </a>  </div> <div class="jdgm-rev__content">   <b class="jdgm-rev__title"></b> <div class="jdgm-rev__body is-truncated" style="overflow-wrap: break-word;"><p style="">I am very happy with my Rise Band alarm purchase. It is comfortable to wear while sleeping and feels nice on my wrist.</p>
 <p style="">One area that could be improved is the band closure. Since I live alone and have some difficulty with my hands, I find it challenging to fasten the band securely around my wrist by myself. I think the design could be made easier to use for people with limited hand dexterity.</p>
-... <p style=""></p><a class="jdgm-rev__body-read-more" tabindex="0" role="button" aria-label="Read more">Read more</a></div><div class="jdgm-rev__custom-form">  </div>   <div class="jdgm-rev__transparency-badge-wrapper">  <div class="jdgm-rev__transparency-badge" data-badge-type="review_collected_via_store_invitation" style="display: inline-flex; align-items: center; padding: 4px 8px; margin-right: 2px; border-radius: 4px; border: 1px solid rgb(230, 230, 230); font-size: 12px; color: rgb(123, 123, 123);">Review collected via store invitation</div>  </div> </div> <div class="jdgm-rev__actions"> <div class="jdgm-rev__social"></div> <div class="jdgm-rev__votes"></div> </div>  </div><div class="jdgm-rev jdgm-divider-top jdgm--done-setup jdgm--leex-done-setup" data-verified-buyer="true" data-review-id="352875c1-343c-428d-bc46-23f1d526ddf1" data-review-language="" data-product-title="Rise Band - Silent Vibrating Alarm for Deaf &amp; HoH" data-product-url="/products/deaf-band" data-thumb-up-count="0" data-thumb-down-count="0"> <div class="jdgm-rev__header"><div class="jdgm-row-product"></div><div class="jdgm-row-rating"><span class="jdgm-rev__rating" data-score="5" tabindex="0" aria-label="5 star review" role="img"> <span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span> </span><time class="jdgm-rev__timestamp" datetime="2026-05-28T08:15:17Z" data-content="2026-05-28 08:15:17 UTC">05/28/2026</time></div><div class="jdgm-row-profile"><div class="jdgm-rev__icon"></div><span class="jdgm-rev__author-wrapper"> <span class="jdgm-rev__author">Anonymous</span>   <span class="jdgm-rev__buyer-badge-wrapper"> <span class="jdgm-rev__buyer-badge"></span> </span></span></div><div class="jdgm-row-extra"><span class="jdgm-rev__location">  </span></div>         <div class="jdgm-rev__br"></div>   </div><div class="jdgm-rev__pics">  <a class="jdgm-rev__pic-link" target="_blank" rel="noreferrer noopener" href="/risebands-demo/cdn/ext/judgeme-reviews/1779956234__1779956225470-image__original.jpg" data-mfp-src="/risebands-demo/cdn/ext/judgeme-reviews/1779956234__1779956225470-image__original.jpg" aria-label="Anonymous review photo 1"> <img class="jdgm-rev__pic-img" alt="Anonymous review photo" data-src="/risebands-demo/cdn/ext/judgeme-reviews/1779956234__1779956225470-image__original.jpg" src="/risebands-demo/cdn/ext/judgeme-reviews/1779956234__1779956225470-image__original.jpg"> </a>  </div> <div class="jdgm-rev__content">   <b class="jdgm-rev__title"></b> <div class="jdgm-rev__body" style="overflow-wrap: break-word;"><p>The silent vibrating alarm help me very much every morning before going to work . Thank you for it for all deaf world. However, I would like having charging plug suitable for Europe. It would be good for us. Thanks .</p><a class="jdgm-rev__body-read-more" tabindex="0" role="button" aria-label="Read more">Read more</a></div><div class="jdgm-rev__custom-form">  </div>   <div class="jdgm-rev__transparency-badge-wrapper">  <div class="jdgm-rev__transparency-badge" data-badge-type="review_collected_via_store_invitation" style="display: inline-flex; align-items: center; padding: 4px 8px; margin-right: 2px; border-radius: 4px; border: 1px solid rgb(230, 230, 230); font-size: 12px; color: rgb(123, 123, 123);">Review collected via store invitation</div>  </div> </div> <div class="jdgm-rev__actions"> <div class="jdgm-rev__social"></div> <div class="jdgm-rev__votes"></div> </div>  </div><div class="jdgm-rev jdgm-divider-top jdgm--done-setup jdgm--leex-done-setup" data-verified-buyer="true" data-review-id="e9a76679-20e9-43fc-8e3a-06b3b2132491" data-review-language="" data-product-title="Rise Band - Silent Vibrating Alarm for Deaf &amp; HoH" data-product-url="/products/deaf-band" data-thumb-up-count="0" data-thumb-down-count="0"> <div class="jdgm-rev__header"><div class="jdgm-row-product"></div><div class="jdgm-row-rating"><span class="jdgm-rev__rating" data-score="5" tabindex="0" aria-label="5 star review" role="img"> <span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span> </span><time class="jdgm-rev__timestamp" datetime="2026-03-21T21:53:02Z" data-content="2026-03-21 21:53:02 UTC">03/21/2026</time></div><div class="jdgm-row-profile"><div class="jdgm-rev__icon"></div><span class="jdgm-rev__author-wrapper"> <span class="jdgm-rev__author">Client vérifié</span>   <span class="jdgm-rev__buyer-badge-wrapper"> <span class="jdgm-rev__buyer-badge"></span> </span></span></div><div class="jdgm-row-extra"><span class="jdgm-rev__location">  </span></div>         <div class="jdgm-rev__br"></div>   </div><div class="jdgm-rev__pics">  <a class="jdgm-rev__pic-link" target="_blank" rel="noreferrer noopener" href="/risebands-demo/cdn/ext/judgeme-reviews/1774130145__1774130099671-image__original.jpg" data-mfp-src="/risebands-demo/cdn/ext/judgeme-reviews/1774130145__1774130099671-image__original.jpg" aria-label="Client vérifié review photo 1"> <img class="jdgm-rev__pic-img" alt="Client vérifié review photo" data-src="/risebands-demo/cdn/ext/judgeme-reviews/1774130145__1774130099671-image__original.jpg" src="/risebands-demo/cdn/ext/judgeme-reviews/1774130145__1774130099671-image__original.jpg"> </a>  </div> <div class="jdgm-rev__content">   <b class="jdgm-rev__title"></b> <div class="jdgm-rev__body" style="overflow-wrap: break-word;"><p>Wow it was awesome!!'when I set up my Rise band remind me had appointment for visit my doctor in the morning. Cuz sometime I was nap miss watch my appointment, but awesome rise keep vibrating make me wake up on time. I really appreciate it and love it so much.</p><a class="jdgm-rev__body-read-more" tabindex="0" role="button" aria-label="Read more">Read more</a></div><div class="jdgm-rev__custom-form">  </div>   <div class="jdgm-rev__transparency-badge-wrapper">  <div class="jdgm-rev__transparency-badge" data-badge-type="review_collected_via_store_invitation" style="display: inline-flex; align-items: center; padding: 4px 8px; margin-right: 2px; border-radius: 4px; border: 1px solid rgb(230, 230, 230); font-size: 12px; color: rgb(123, 123, 123);">Review collected via store invitation</div>  </div> </div> <div class="jdgm-rev__actions"> <div class="jdgm-rev__social"></div> <div class="jdgm-rev__votes"></div> </div>  </div><div class="jdgm-rev jdgm-divider-top jdgm--done-setup jdgm--leex-done-setup" data-verified-buyer="true" data-review-id="649cbf4e-22dd-4342-9677-e224230dee57" data-review-language="" data-product-title="Rise Band - Silent Vibrating Alarm for Deaf &amp; HoH" data-product-url="/products/deaf-band" data-thumb-up-count="0" data-thumb-down-count="0"> <div class="jdgm-rev__header"><div class="jdgm-row-product"></div><div class="jdgm-row-rating"><span class="jdgm-rev__rating" data-score="5" tabindex="0" aria-label="5 star review" role="img"> <span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span> </span><time class="jdgm-rev__timestamp" datetime="2026-03-21T19:56:28Z" data-content="2026-03-21 19:56:28 UTC">03/21/2026</time></div><div class="jdgm-row-profile"><div class="jdgm-rev__icon"></div><span class="jdgm-rev__author-wrapper"> <span class="jdgm-rev__author">Anonymous</span>   <span class="jdgm-rev__buyer-badge-wrapper"> <span class="jdgm-rev__buyer-badge"></span> </span></span></div><div class="jdgm-row-extra"><span class="jdgm-rev__location">  </span></div>         <div class="jdgm-rev__br"></div>   </div><div class="jdgm-rev__pics">  <a class="jdgm-rev__pic-link" target="_blank" rel="noreferrer noopener" href="/risebands-demo/cdn/ext/judgeme-reviews/1774123015__1774123013657-image__original.jpg" data-mfp-src="/risebands-demo/cdn/ext/judgeme-reviews/1774123015__1774123013657-image__original.jpg" aria-label="Anonymous review photo 1"> <img class="jdgm-rev__pic-img" alt="Anonymous review photo" data-src="/risebands-demo/cdn/ext/judgeme-reviews/1774123015__1774123013657-image__original.jpg" src="/risebands-demo/cdn/ext/judgeme-reviews/1774123015__1774123013657-image__original.jpg"> </a>  </div> <div class="jdgm-rev__content">   <b class="jdgm-rev__title"></b> <div class="jdgm-rev__body" style="overflow-wrap: break-word;"><p>I like Rise bands make me wake up</p><a class="jdgm-rev__body-read-more" tabindex="0" role="button" aria-label="Read more">Read more</a></div><div class="jdgm-rev__custom-form">  </div>   <div class="jdgm-rev__transparency-badge-wrapper">  <div class="jdgm-rev__transparency-badge" data-badge-type="review_collected_via_store_invitation" style="display: inline-flex; align-items: center; padding: 4px 8px; margin-right: 2px; border-radius: 4px; border: 1px solid rgb(230, 230, 230); font-size: 12px; color: rgb(123, 123, 123);">Review collected via store invitation</div>  </div> </div> <div class="jdgm-rev__actions"> <div class="jdgm-rev__social"></div> <div class="jdgm-rev__votes"></div> </div>  </div><div class="jdgm-rev jdgm-divider-top jdgm--done-setup jdgm--leex-done-setup" data-verified-buyer="true" data-review-id="f17c87ef-7b7c-455f-9357-efd919e99c8d" data-review-language="" data-product-title="Rise Band - Silent Vibrating Alarm for Deaf &amp; HoH" data-product-url="/products/deaf-band" data-thumb-up-count="0" data-thumb-down-count="0"> <div class="jdgm-rev__header"><div class="jdgm-row-product"></div><div class="jdgm-row-rating"><span class="jdgm-rev__rating" data-score="5" tabindex="0" aria-label="5 star review" role="img"> <span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span> </span><time class="jdgm-rev__timestamp" datetime="2026-03-13T00:20:09Z" data-content="2026-03-13 00:20:09 UTC">03/13/2026</time></div><div class="jdgm-row-profile"><div class="jdgm-rev__icon"></div><span class="jdgm-rev__author-wrapper"> <span class="jdgm-rev__author">Anonymous</span>   <span class="jdgm-rev__buyer-badge-wrapper"> <span class="jdgm-rev__buyer-badge"></span> </span></span></div><div class="jdgm-row-extra"><span class="jdgm-rev__location">  </span></div>         <div class="jdgm-rev__br"></div>   </div><div class="jdgm-rev__pics">  <a class="jdgm-rev__pic-link" target="_blank" rel="noreferrer noopener" href="/risebands-demo/cdn/ext/judgeme-reviews/1773494640__1773494630341-image__original.jpg" data-mfp-src="/risebands-demo/cdn/ext/judgeme-reviews/1773494640__1773494630341-image__original.jpg" aria-label="Anonymous review photo 1"> <img class="jdgm-rev__pic-img" alt="Anonymous review photo" data-src="/risebands-demo/cdn/ext/judgeme-reviews/1773494640__1773494630341-image__original.jpg" src="/risebands-demo/cdn/ext/judgeme-reviews/1773494640__1773494630341-image__original.jpg"> </a>  </div> <div class="jdgm-rev__content">   <b class="jdgm-rev__title"></b> <div class="jdgm-rev__body" style="overflow-wrap: break-word;"><p>Lovely vibration watch band very comfortable thank you</p><a class="jdgm-rev__body-read-more" tabindex="0" role="button" aria-label="Read more">Read more</a></div><div class="jdgm-rev__custom-form">  </div>   <div class="jdgm-rev__transparency-badge-wrapper">  <div class="jdgm-rev__transparency-badge" data-badge-type="review_collected_via_store_invitation" style="display: inline-flex; align-items: center; padding: 4px 8px; margin-right: 2px; border-radius: 4px; border: 1px solid rgb(230, 230, 230); font-size: 12px; color: rgb(123, 123, 123);">Review collected via store invitation</div>  </div> </div> <div class="jdgm-rev__actions"> <div class="jdgm-rev__social"></div> <div class="jdgm-rev__votes"></div> </div>  </div><div class="jdgm-rev jdgm-divider-top jdgm--done-setup jdgm--leex-done-setup" data-verified-buyer="true" data-review-id="4ce37ee7-e25f-472d-b487-11bf13042033" data-review-language="" data-product-title="Original Rise Alarm Band" data-product-url="/products/rise-band" data-thumb-up-count="0" data-thumb-down-count="0"> <div class="jdgm-rev__header"><div class="jdgm-row-product"></div><div class="jdgm-row-rating"><span class="jdgm-rev__rating" data-score="5" tabindex="0" aria-label="5 star review" role="img"> <span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span> </span><time class="jdgm-rev__timestamp" datetime="2026-03-05T19:38:52Z" data-content="2026-03-05 19:38:52 UTC">03/05/2026</time></div><div class="jdgm-row-profile"><div class="jdgm-rev__icon"></div><span class="jdgm-rev__author-wrapper"> <span class="jdgm-rev__author">Client vérifié</span>   <span class="jdgm-rev__buyer-badge-wrapper"> <span class="jdgm-rev__buyer-badge"></span> </span></span></div><div class="jdgm-row-extra"><span class="jdgm-rev__location">  </span></div>         <div class="jdgm-rev__br"></div>   </div><div class="jdgm-rev__pics">  <a class="jdgm-rev__pic-link" target="_blank" rel="noreferrer noopener" href="/risebands-demo/cdn/ext/judgeme-reviews/1772739619__1772739613220-image__original.jpg" data-mfp-src="/risebands-demo/cdn/ext/judgeme-reviews/1772739619__1772739613220-image__original.jpg" aria-label="Client vérifié review photo 1"> <img class="jdgm-rev__pic-img" alt="Client vérifié review photo" data-src="/risebands-demo/cdn/ext/judgeme-reviews/1772739619__1772739613220-image__original.jpg" src="/risebands-demo/cdn/ext/judgeme-reviews/1772739619__1772739613220-image__original.jpg"> </a>  </div> <div class="jdgm-rev__content">   <b class="jdgm-rev__title"></b> <div class="jdgm-rev__body" style="overflow-wrap: break-word;"><p>I am deaf. I ‘m wake up the riseband on vibration. I like an Alarm RiseBand. Thank you 👍😃</p><a class="jdgm-rev__body-read-more" tabindex="0" role="button" aria-label="Read more">Read more</a></div><div class="jdgm-rev__custom-form">  </div>   <div class="jdgm-rev__transparency-badge-wrapper">  <div class="jdgm-rev__transparency-badge" data-badge-type="review_collected_via_store_invitation" style="display: inline-flex; align-items: center; padding: 4px 8px; margin-right: 2px; border-radius: 4px; border: 1px solid rgb(230, 230, 230); font-size: 12px; color: rgb(123, 123, 123);">Review collected via store invitation</div>  </div> </div> <div class="jdgm-rev__actions"> <div class="jdgm-rev__social"></div> <div class="jdgm-rev__votes"></div> </div>  </div><div class="jdgm-rev jdgm-divider-top jdgm--done-setup jdgm--leex-done-setup" data-verified-buyer="true" data-review-id="36f6678c-fb0f-450d-87be-fb89c0e341f2" data-review-language="" data-product-title="Rise Band - Silent Vibrating Alarm for Deaf &amp; HoH" data-product-url="/products/deaf-band" data-thumb-up-count="0" data-thumb-down-count="0"> <div class="jdgm-rev__header"><div class="jdgm-row-product"></div><div class="jdgm-row-rating"><span class="jdgm-rev__rating" data-score="5" tabindex="0" aria-label="5 star review" role="img"> <span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span> </span><time class="jdgm-rev__timestamp" datetime="2026-02-27T20:26:15Z" data-content="2026-02-27 20:26:15 UTC">02/27/2026</time></div><div class="jdgm-row-profile"><div class="jdgm-rev__icon"></div><span class="jdgm-rev__author-wrapper"> <span class="jdgm-rev__author">Client vérifié</span>   <span class="jdgm-rev__buyer-badge-wrapper"> <span class="jdgm-rev__buyer-badge"></span> </span></span></div><div class="jdgm-row-extra"><span class="jdgm-rev__location">  </span></div>         <div class="jdgm-rev__br"></div>   </div><div class="jdgm-rev__pics">  <a class="jdgm-rev__pic-link" target="_blank" rel="noreferrer noopener" href="/risebands-demo/cdn/ext/judgeme-reviews/1772224076__1772224069331-1000027720__original.jpg" data-mfp-src="/risebands-demo/cdn/ext/judgeme-reviews/1772224076__1772224069331-1000027720__original.jpg" aria-label="Client vérifié review photo 1"> <img class="jdgm-rev__pic-img" alt="Client vérifié review photo" data-src="/risebands-demo/cdn/ext/judgeme-reviews/1772224076__1772224069331-1000027720__original.jpg" src="/risebands-demo/cdn/ext/judgeme-reviews/1772224076__1772224069331-1000027720__original.jpg"> </a>  </div> <div class="jdgm-rev__content">   <b class="jdgm-rev__title"></b> <div class="jdgm-rev__body" style="overflow-wrap: break-word;"><p>I love it. Kissfist Rise Band Champ!!!</p><a class="jdgm-rev__body-read-more" tabindex="0" role="button" aria-label="Read more">Read more</a></div><div class="jdgm-rev__custom-form">  </div>   <div class="jdgm-rev__transparency-badge-wrapper">  <div class="jdgm-rev__transparency-badge" data-badge-type="review_collected_via_store_invitation" style="display: inline-flex; align-items: center; padding: 4px 8px; margin-right: 2px; border-radius: 4px; border: 1px solid rgb(230, 230, 230); font-size: 12px; color: rgb(123, 123, 123);">Review collected via store invitation</div>  </div> </div> <div class="jdgm-rev__actions"> <div class="jdgm-rev__social"></div> <div class="jdgm-rev__votes"></div> </div>  </div><div class="jdgm-rev jdgm-divider-top jdgm--done-setup jdgm--leex-done-setup" data-verified-buyer="true" data-review-id="298979dc-cb06-4293-ab96-6a73b3a56eae" data-review-language="" data-product-title="Rise Band - Silent Vibrating Alarm for Deaf &amp; HoH" data-product-url="/products/deaf-band" data-thumb-up-count="0" data-thumb-down-count="0"> <div class="jdgm-rev__header"><div class="jdgm-row-product"></div><div class="jdgm-row-rating"><span class="jdgm-rev__rating" data-score="5" tabindex="0" aria-label="5 star review" role="img"> <span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span> </span><time class="jdgm-rev__timestamp" datetime="2026-02-27T17:12:26Z" data-content="2026-02-27 17:12:26 UTC">02/27/2026</time></div><div class="jdgm-row-profile"><div class="jdgm-rev__icon"></div><span class="jdgm-rev__author-wrapper"> <span class="jdgm-rev__author">Client vérifié</span>   <span class="jdgm-rev__buyer-badge-wrapper"> <span class="jdgm-rev__buyer-badge"></span> </span></span></div><div class="jdgm-row-extra"><span class="jdgm-rev__location">  </span></div>         <div class="jdgm-rev__br"></div>   </div><div class="jdgm-rev__pics">  <a class="jdgm-rev__pic-link" target="_blank" rel="noreferrer noopener" href="/risebands-demo/cdn/ext/judgeme-reviews/1772212411__1772212405519-image__original.jpg" data-mfp-src="/risebands-demo/cdn/ext/judgeme-reviews/1772212411__1772212405519-image__original.jpg" aria-label="Client vérifié review photo 1"> <img class="jdgm-rev__pic-img" alt="Client vérifié review photo" data-src="/risebands-demo/cdn/ext/judgeme-reviews/1772212411__1772212405519-image__original.jpg" src="/risebands-demo/cdn/ext/judgeme-reviews/1772212411__1772212405519-image__original.jpg"> </a>  </div> <div class="jdgm-rev__content">   <b class="jdgm-rev__title"></b> <div class="jdgm-rev__body" style="overflow-wrap: break-word;"><p>I really love it!! It is the best thing I ever had! Normally I don’t wear watches. It is very comfortable and it does alert me in early morning without waking up my spouse. Highly recommended!!</p><a class="jdgm-rev__body-read-more" tabindex="0" role="button" aria-label="Read more">Read more</a></div><div class="jdgm-rev__custom-form">  </div>   <div class="jdgm-rev__transparency-badge-wrapper">  <div class="jdgm-rev__transparency-badge" data-badge-type="review_collected_via_store_invitation" style="display: inline-flex; align-items: center; padding: 4px 8px; margin-right: 2px; border-radius: 4px; border: 1px solid rgb(230, 230, 230); font-size: 12px; color: rgb(123, 123, 123);">Review collected via store invitation</div>  </div> </div> <div class="jdgm-rev__actions"> <div class="jdgm-rev__social"></div> <div class="jdgm-rev__votes"></div> </div>  </div></div> <div class="jdgm-paginate" data-per-page="10" data-url="#"><button type="button" class="jdgm-btn jdgm-btn--solid jdgm-paginate__load-more" data-page="2">Load More</button></div>  </div> <div class="jdgm-rev-widg__paginate-spinner-wrapper"> <div class="jdgm-spinner"></div> </div> </div>
+... <p style=""></p><a class="jdgm-rev__body-read-more" tabindex="0" role="button" aria-label="Read more">Read more</a></div><div class="jdgm-rev__custom-form">  </div>   <div class="jdgm-rev__transparency-badge-wrapper">  <div class="jdgm-rev__transparency-badge" data-badge-type="review_collected_via_store_invitation" style="display: inline-flex; align-items: center; padding: 4px 8px; margin-right: 2px; border-radius: 4px; border: 1px solid rgb(230, 230, 230); font-size: 12px; color: rgb(123, 123, 123);">Review collected via store invitation</div>  </div> </div> <div class="jdgm-rev__actions"> <div class="jdgm-rev__social"></div> <div class="jdgm-rev__votes"></div> </div>  </div><div class="jdgm-rev jdgm-divider-top jdgm--done-setup jdgm--leex-done-setup" data-verified-buyer="true" data-review-id="352875c1-343c-428d-bc46-23f1d526ddf1" data-review-language="" data-product-title="Rise Band - Silent Vibrating Alarm for Deaf &amp; HoH" data-product-url="/products/deaf-band" data-thumb-up-count="0" data-thumb-down-count="0"> <div class="jdgm-rev__header"><div class="jdgm-row-product"></div><div class="jdgm-row-rating"><span class="jdgm-rev__rating" data-score="5" tabindex="0" aria-label="5 star review" role="img"> <span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span> </span><time class="jdgm-rev__timestamp" datetime="2026-05-28T08:15:17Z" data-content="2026-05-28 08:15:17 UTC">05/28/2026</time></div><div class="jdgm-row-profile"><div class="jdgm-rev__icon"></div><span class="jdgm-rev__author-wrapper"> <span class="jdgm-rev__author">Anonymous</span>   <span class="jdgm-rev__buyer-badge-wrapper"> <span class="jdgm-rev__buyer-badge"></span> </span></span></div><div class="jdgm-row-extra"><span class="jdgm-rev__location">  </span></div>         <div class="jdgm-rev__br"></div>   </div><div class="jdgm-rev__pics">  <a class="jdgm-rev__pic-link" target="_blank" rel="noreferrer noopener" href="/risebands-demo/cdn/ext/judgeme-reviews/1779956234__1779956225470-image__original.jpg" data-mfp-src="/risebands-demo/cdn/ext/judgeme-reviews/1779956234__1779956225470-image__original.jpg" aria-label="Anonymous review photo 1"> <img class="jdgm-rev__pic-img" alt="Anonymous review photo" data-src="/risebands-demo/cdn/ext/judgeme-reviews/1779956234__1779956225470-image__original.jpg" src="/risebands-demo/cdn/ext/judgeme-reviews/1779956234__1779956225470-image__original.jpg"> </a>  </div> <div class="jdgm-rev__content">   <b class="jdgm-rev__title"></b> <div class="jdgm-rev__body" style="overflow-wrap: break-word;"><p>The silent vibrating alarm help me very much every morning before going to work . Thank you for it for all deaf world. However, I would like having charging plug suitable for Europe. It would be good for us. Thanks .</p><a class="jdgm-rev__body-read-more" tabindex="0" role="button" aria-label="Read more">Read more</a></div><div class="jdgm-rev__custom-form">  </div>   <div class="jdgm-rev__transparency-badge-wrapper">  <div class="jdgm-rev__transparency-badge" data-badge-type="review_collected_via_store_invitation" style="display: inline-flex; align-items: center; padding: 4px 8px; margin-right: 2px; border-radius: 4px; border: 1px solid rgb(230, 230, 230); font-size: 12px; color: rgb(123, 123, 123);">Review collected via store invitation</div>  </div> </div> <div class="jdgm-rev__actions"> <div class="jdgm-rev__social"></div> <div class="jdgm-rev__votes"></div> </div>  </div><div class="jdgm-rev jdgm-divider-top jdgm--done-setup jdgm--leex-done-setup" data-verified-buyer="true" data-review-id="e9a76679-20e9-43fc-8e3a-06b3b2132491" data-review-language="" data-product-title="Rise Band - Silent Vibrating Alarm for Deaf &amp; HoH" data-product-url="/products/deaf-band" data-thumb-up-count="0" data-thumb-down-count="0"> <div class="jdgm-rev__header"><div class="jdgm-row-product"></div><div class="jdgm-row-rating"><span class="jdgm-rev__rating" data-score="5" tabindex="0" aria-label="5 star review" role="img"> <span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span> </span><time class="jdgm-rev__timestamp" datetime="2026-03-21T21:53:02Z" data-content="2026-03-21 21:53:02 UTC">03/21/2026</time></div><div class="jdgm-row-profile"><div class="jdgm-rev__icon"></div><span class="jdgm-rev__author-wrapper"> <span class="jdgm-rev__author">Verified customer</span>   <span class="jdgm-rev__buyer-badge-wrapper"> <span class="jdgm-rev__buyer-badge"></span> </span></span></div><div class="jdgm-row-extra"><span class="jdgm-rev__location">  </span></div>         <div class="jdgm-rev__br"></div>   </div><div class="jdgm-rev__pics">  <a class="jdgm-rev__pic-link" target="_blank" rel="noreferrer noopener" href="/risebands-demo/cdn/ext/judgeme-reviews/1774130145__1774130099671-image__original.jpg" data-mfp-src="/risebands-demo/cdn/ext/judgeme-reviews/1774130145__1774130099671-image__original.jpg" aria-label="Verified customer review photo 1"> <img class="jdgm-rev__pic-img" alt="Verified customer review photo" data-src="/risebands-demo/cdn/ext/judgeme-reviews/1774130145__1774130099671-image__original.jpg" src="/risebands-demo/cdn/ext/judgeme-reviews/1774130145__1774130099671-image__original.jpg"> </a>  </div> <div class="jdgm-rev__content">   <b class="jdgm-rev__title"></b> <div class="jdgm-rev__body" style="overflow-wrap: break-word;"><p>Wow it was awesome!!'when I set up my Rise band remind me had appointment for visit my doctor in the morning. Cuz sometime I was nap miss watch my appointment, but awesome rise keep vibrating make me wake up on time. I really appreciate it and love it so much.</p><a class="jdgm-rev__body-read-more" tabindex="0" role="button" aria-label="Read more">Read more</a></div><div class="jdgm-rev__custom-form">  </div>   <div class="jdgm-rev__transparency-badge-wrapper">  <div class="jdgm-rev__transparency-badge" data-badge-type="review_collected_via_store_invitation" style="display: inline-flex; align-items: center; padding: 4px 8px; margin-right: 2px; border-radius: 4px; border: 1px solid rgb(230, 230, 230); font-size: 12px; color: rgb(123, 123, 123);">Review collected via store invitation</div>  </div> </div> <div class="jdgm-rev__actions"> <div class="jdgm-rev__social"></div> <div class="jdgm-rev__votes"></div> </div>  </div><div class="jdgm-rev jdgm-divider-top jdgm--done-setup jdgm--leex-done-setup" data-verified-buyer="true" data-review-id="649cbf4e-22dd-4342-9677-e224230dee57" data-review-language="" data-product-title="Rise Band - Silent Vibrating Alarm for Deaf &amp; HoH" data-product-url="/products/deaf-band" data-thumb-up-count="0" data-thumb-down-count="0"> <div class="jdgm-rev__header"><div class="jdgm-row-product"></div><div class="jdgm-row-rating"><span class="jdgm-rev__rating" data-score="5" tabindex="0" aria-label="5 star review" role="img"> <span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span> </span><time class="jdgm-rev__timestamp" datetime="2026-03-21T19:56:28Z" data-content="2026-03-21 19:56:28 UTC">03/21/2026</time></div><div class="jdgm-row-profile"><div class="jdgm-rev__icon"></div><span class="jdgm-rev__author-wrapper"> <span class="jdgm-rev__author">Anonymous</span>   <span class="jdgm-rev__buyer-badge-wrapper"> <span class="jdgm-rev__buyer-badge"></span> </span></span></div><div class="jdgm-row-extra"><span class="jdgm-rev__location">  </span></div>         <div class="jdgm-rev__br"></div>   </div><div class="jdgm-rev__pics">  <a class="jdgm-rev__pic-link" target="_blank" rel="noreferrer noopener" href="/risebands-demo/cdn/ext/judgeme-reviews/1774123015__1774123013657-image__original.jpg" data-mfp-src="/risebands-demo/cdn/ext/judgeme-reviews/1774123015__1774123013657-image__original.jpg" aria-label="Anonymous review photo 1"> <img class="jdgm-rev__pic-img" alt="Anonymous review photo" data-src="/risebands-demo/cdn/ext/judgeme-reviews/1774123015__1774123013657-image__original.jpg" src="/risebands-demo/cdn/ext/judgeme-reviews/1774123015__1774123013657-image__original.jpg"> </a>  </div> <div class="jdgm-rev__content">   <b class="jdgm-rev__title"></b> <div class="jdgm-rev__body" style="overflow-wrap: break-word;"><p>I like Rise bands make me wake up</p><a class="jdgm-rev__body-read-more" tabindex="0" role="button" aria-label="Read more">Read more</a></div><div class="jdgm-rev__custom-form">  </div>   <div class="jdgm-rev__transparency-badge-wrapper">  <div class="jdgm-rev__transparency-badge" data-badge-type="review_collected_via_store_invitation" style="display: inline-flex; align-items: center; padding: 4px 8px; margin-right: 2px; border-radius: 4px; border: 1px solid rgb(230, 230, 230); font-size: 12px; color: rgb(123, 123, 123);">Review collected via store invitation</div>  </div> </div> <div class="jdgm-rev__actions"> <div class="jdgm-rev__social"></div> <div class="jdgm-rev__votes"></div> </div>  </div><div class="jdgm-rev jdgm-divider-top jdgm--done-setup jdgm--leex-done-setup" data-verified-buyer="true" data-review-id="f17c87ef-7b7c-455f-9357-efd919e99c8d" data-review-language="" data-product-title="Rise Band - Silent Vibrating Alarm for Deaf &amp; HoH" data-product-url="/products/deaf-band" data-thumb-up-count="0" data-thumb-down-count="0"> <div class="jdgm-rev__header"><div class="jdgm-row-product"></div><div class="jdgm-row-rating"><span class="jdgm-rev__rating" data-score="5" tabindex="0" aria-label="5 star review" role="img"> <span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span> </span><time class="jdgm-rev__timestamp" datetime="2026-03-13T00:20:09Z" data-content="2026-03-13 00:20:09 UTC">03/13/2026</time></div><div class="jdgm-row-profile"><div class="jdgm-rev__icon"></div><span class="jdgm-rev__author-wrapper"> <span class="jdgm-rev__author">Anonymous</span>   <span class="jdgm-rev__buyer-badge-wrapper"> <span class="jdgm-rev__buyer-badge"></span> </span></span></div><div class="jdgm-row-extra"><span class="jdgm-rev__location">  </span></div>         <div class="jdgm-rev__br"></div>   </div><div class="jdgm-rev__pics">  <a class="jdgm-rev__pic-link" target="_blank" rel="noreferrer noopener" href="/risebands-demo/cdn/ext/judgeme-reviews/1773494640__1773494630341-image__original.jpg" data-mfp-src="/risebands-demo/cdn/ext/judgeme-reviews/1773494640__1773494630341-image__original.jpg" aria-label="Anonymous review photo 1"> <img class="jdgm-rev__pic-img" alt="Anonymous review photo" data-src="/risebands-demo/cdn/ext/judgeme-reviews/1773494640__1773494630341-image__original.jpg" src="/risebands-demo/cdn/ext/judgeme-reviews/1773494640__1773494630341-image__original.jpg"> </a>  </div> <div class="jdgm-rev__content">   <b class="jdgm-rev__title"></b> <div class="jdgm-rev__body" style="overflow-wrap: break-word;"><p>Lovely vibration watch band very comfortable thank you</p><a class="jdgm-rev__body-read-more" tabindex="0" role="button" aria-label="Read more">Read more</a></div><div class="jdgm-rev__custom-form">  </div>   <div class="jdgm-rev__transparency-badge-wrapper">  <div class="jdgm-rev__transparency-badge" data-badge-type="review_collected_via_store_invitation" style="display: inline-flex; align-items: center; padding: 4px 8px; margin-right: 2px; border-radius: 4px; border: 1px solid rgb(230, 230, 230); font-size: 12px; color: rgb(123, 123, 123);">Review collected via store invitation</div>  </div> </div> <div class="jdgm-rev__actions"> <div class="jdgm-rev__social"></div> <div class="jdgm-rev__votes"></div> </div>  </div><div class="jdgm-rev jdgm-divider-top jdgm--done-setup jdgm--leex-done-setup" data-verified-buyer="true" data-review-id="4ce37ee7-e25f-472d-b487-11bf13042033" data-review-language="" data-product-title="Original Rise Alarm Band" data-product-url="/products/rise-band" data-thumb-up-count="0" data-thumb-down-count="0"> <div class="jdgm-rev__header"><div class="jdgm-row-product"></div><div class="jdgm-row-rating"><span class="jdgm-rev__rating" data-score="5" tabindex="0" aria-label="5 star review" role="img"> <span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span> </span><time class="jdgm-rev__timestamp" datetime="2026-03-05T19:38:52Z" data-content="2026-03-05 19:38:52 UTC">03/05/2026</time></div><div class="jdgm-row-profile"><div class="jdgm-rev__icon"></div><span class="jdgm-rev__author-wrapper"> <span class="jdgm-rev__author">Verified customer</span>   <span class="jdgm-rev__buyer-badge-wrapper"> <span class="jdgm-rev__buyer-badge"></span> </span></span></div><div class="jdgm-row-extra"><span class="jdgm-rev__location">  </span></div>         <div class="jdgm-rev__br"></div>   </div><div class="jdgm-rev__pics">  <a class="jdgm-rev__pic-link" target="_blank" rel="noreferrer noopener" href="/risebands-demo/cdn/ext/judgeme-reviews/1772739619__1772739613220-image__original.jpg" data-mfp-src="/risebands-demo/cdn/ext/judgeme-reviews/1772739619__1772739613220-image__original.jpg" aria-label="Verified customer review photo 1"> <img class="jdgm-rev__pic-img" alt="Verified customer review photo" data-src="/risebands-demo/cdn/ext/judgeme-reviews/1772739619__1772739613220-image__original.jpg" src="/risebands-demo/cdn/ext/judgeme-reviews/1772739619__1772739613220-image__original.jpg"> </a>  </div> <div class="jdgm-rev__content">   <b class="jdgm-rev__title"></b> <div class="jdgm-rev__body" style="overflow-wrap: break-word;"><p>I am deaf. I ‘m wake up the riseband on vibration. I like an Alarm RiseBand. Thank you 👍😃</p><a class="jdgm-rev__body-read-more" tabindex="0" role="button" aria-label="Read more">Read more</a></div><div class="jdgm-rev__custom-form">  </div>   <div class="jdgm-rev__transparency-badge-wrapper">  <div class="jdgm-rev__transparency-badge" data-badge-type="review_collected_via_store_invitation" style="display: inline-flex; align-items: center; padding: 4px 8px; margin-right: 2px; border-radius: 4px; border: 1px solid rgb(230, 230, 230); font-size: 12px; color: rgb(123, 123, 123);">Review collected via store invitation</div>  </div> </div> <div class="jdgm-rev__actions"> <div class="jdgm-rev__social"></div> <div class="jdgm-rev__votes"></div> </div>  </div><div class="jdgm-rev jdgm-divider-top jdgm--done-setup jdgm--leex-done-setup" data-verified-buyer="true" data-review-id="36f6678c-fb0f-450d-87be-fb89c0e341f2" data-review-language="" data-product-title="Rise Band - Silent Vibrating Alarm for Deaf &amp; HoH" data-product-url="/products/deaf-band" data-thumb-up-count="0" data-thumb-down-count="0"> <div class="jdgm-rev__header"><div class="jdgm-row-product"></div><div class="jdgm-row-rating"><span class="jdgm-rev__rating" data-score="5" tabindex="0" aria-label="5 star review" role="img"> <span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span> </span><time class="jdgm-rev__timestamp" datetime="2026-02-27T20:26:15Z" data-content="2026-02-27 20:26:15 UTC">02/27/2026</time></div><div class="jdgm-row-profile"><div class="jdgm-rev__icon"></div><span class="jdgm-rev__author-wrapper"> <span class="jdgm-rev__author">Verified customer</span>   <span class="jdgm-rev__buyer-badge-wrapper"> <span class="jdgm-rev__buyer-badge"></span> </span></span></div><div class="jdgm-row-extra"><span class="jdgm-rev__location">  </span></div>         <div class="jdgm-rev__br"></div>   </div><div class="jdgm-rev__pics">  <a class="jdgm-rev__pic-link" target="_blank" rel="noreferrer noopener" href="/risebands-demo/cdn/ext/judgeme-reviews/1772224076__1772224069331-1000027720__original.jpg" data-mfp-src="/risebands-demo/cdn/ext/judgeme-reviews/1772224076__1772224069331-1000027720__original.jpg" aria-label="Verified customer review photo 1"> <img class="jdgm-rev__pic-img" alt="Verified customer review photo" data-src="/risebands-demo/cdn/ext/judgeme-reviews/1772224076__1772224069331-1000027720__original.jpg" src="/risebands-demo/cdn/ext/judgeme-reviews/1772224076__1772224069331-1000027720__original.jpg"> </a>  </div> <div class="jdgm-rev__content">   <b class="jdgm-rev__title"></b> <div class="jdgm-rev__body" style="overflow-wrap: break-word;"><p>I love it. Kissfist Rise Band Champ!!!</p><a class="jdgm-rev__body-read-more" tabindex="0" role="button" aria-label="Read more">Read more</a></div><div class="jdgm-rev__custom-form">  </div>   <div class="jdgm-rev__transparency-badge-wrapper">  <div class="jdgm-rev__transparency-badge" data-badge-type="review_collected_via_store_invitation" style="display: inline-flex; align-items: center; padding: 4px 8px; margin-right: 2px; border-radius: 4px; border: 1px solid rgb(230, 230, 230); font-size: 12px; color: rgb(123, 123, 123);">Review collected via store invitation</div>  </div> </div> <div class="jdgm-rev__actions"> <div class="jdgm-rev__social"></div> <div class="jdgm-rev__votes"></div> </div>  </div><div class="jdgm-rev jdgm-divider-top jdgm--done-setup jdgm--leex-done-setup" data-verified-buyer="true" data-review-id="298979dc-cb06-4293-ab96-6a73b3a56eae" data-review-language="" data-product-title="Rise Band - Silent Vibrating Alarm for Deaf &amp; HoH" data-product-url="/products/deaf-band" data-thumb-up-count="0" data-thumb-down-count="0"> <div class="jdgm-rev__header"><div class="jdgm-row-product"></div><div class="jdgm-row-rating"><span class="jdgm-rev__rating" data-score="5" tabindex="0" aria-label="5 star review" role="img"> <span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span><span class="jdgm-star jdgm--on"></span> </span><time class="jdgm-rev__timestamp" datetime="2026-02-27T17:12:26Z" data-content="2026-02-27 17:12:26 UTC">02/27/2026</time></div><div class="jdgm-row-profile"><div class="jdgm-rev__icon"></div><span class="jdgm-rev__author-wrapper"> <span class="jdgm-rev__author">Verified customer</span>   <span class="jdgm-rev__buyer-badge-wrapper"> <span class="jdgm-rev__buyer-badge"></span> </span></span></div><div class="jdgm-row-extra"><span class="jdgm-rev__location">  </span></div>         <div class="jdgm-rev__br"></div>   </div><div class="jdgm-rev__pics">  <a class="jdgm-rev__pic-link" target="_blank" rel="noreferrer noopener" href="/risebands-demo/cdn/ext/judgeme-reviews/1772212411__1772212405519-image__original.jpg" data-mfp-src="/risebands-demo/cdn/ext/judgeme-reviews/1772212411__1772212405519-image__original.jpg" aria-label="Verified customer review photo 1"> <img class="jdgm-rev__pic-img" alt="Verified customer review photo" data-src="/risebands-demo/cdn/ext/judgeme-reviews/1772212411__1772212405519-image__original.jpg" src="/risebands-demo/cdn/ext/judgeme-reviews/1772212411__1772212405519-image__original.jpg"> </a>  </div> <div class="jdgm-rev__content">   <b class="jdgm-rev__title"></b> <div class="jdgm-rev__body" style="overflow-wrap: break-word;"><p>I really love it!! It is the best thing I ever had! Normally I don’t wear watches. It is very comfortable and it does alert me in early morning without waking up my spouse. Highly recommended!!</p><a class="jdgm-rev__body-read-more" tabindex="0" role="button" aria-label="Read more">Read more</a></div><div class="jdgm-rev__custom-form">  </div>   <div class="jdgm-rev__transparency-badge-wrapper">  <div class="jdgm-rev__transparency-badge" data-badge-type="review_collected_via_store_invitation" style="display: inline-flex; align-items: center; padding: 4px 8px; margin-right: 2px; border-radius: 4px; border: 1px solid rgb(230, 230, 230); font-size: 12px; color: rgb(123, 123, 123);">Review collected via store invitation</div>  </div> </div> <div class="jdgm-rev__actions"> <div class="jdgm-rev__social"></div> <div class="jdgm-rev__votes"></div> </div>  </div></div> <div class="jdgm-paginate" data-per-page="10" data-url="#"><button type="button" class="jdgm-btn jdgm-btn--solid jdgm-paginate__load-more" data-page="2">Load More</button></div>  </div> <div class="jdgm-rev-widg__paginate-spinner-wrapper"> <div class="jdgm-spinner"></div> </div> </div>
       </div>
 </div>
 </div>
