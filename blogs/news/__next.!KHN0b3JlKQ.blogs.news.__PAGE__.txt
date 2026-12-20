@@ -1,0 +1,110 @@
+1:"$Sreact.fragment"
+2:Te57,
+      <section id="shopify-section-template--32421931090252__main" class="shopify-section section">
+<style data-shopify>.section-template--32421931090252__main-padding {
+    padding-top: 0px;
+    padding-bottom: 48px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-template--32421931090252__main-padding {
+      padding-top: 0px;
+      padding-bottom: 64px;
+    }
+  }</style><div class="main-blog page-width section-template--32421931090252__main-padding content-for-grouping always-display">
+    <h1 class="title--primary">News</h1>
+    <div class="blog-articles "></div></div>
+</section><section id="shopify-section-template--32421931090252__newsletter" class="shopify-section section"><style data-shopify>.section-template--32421931090252__newsletter-padding {
+    padding-top: 51px;
+    padding-bottom: 39px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-template--32421931090252__newsletter-padding {
+      padding-top: 68px;
+      padding-bottom: 52px;
+    }
+  }
+  .color-scheme-template--32421931090252__newsletter.color-custom {
+    --color-background: 255, 255, 255;
+    --gradient-background: #FFFFFF;
+    --color-foreground: 46, 42, 57;
+    --color-button: 221, 29, 29;
+    --color-button-text: 255, 255, 255;
+  }
+</style><div class="newsletter center  content-for-grouping animate-section animate--hidden always-display">
+  <div class="newsletter__wrapper color-scheme-template--32421931090252__newsletter color-background-2 gradient content-container isolate content-container--full-width section-template--32421931090252__newsletter-padding"><h2
+            class="h1 title-with-highlight animate-item animate-item--child"
+            style="--hightlight-color:#6D388B;--index:1;"
+          >
+            Subscribe to our emails
+          </h2><div
+            class="newsletter__subheading rte animate-item animate-item--child"
+            style="--index:2;"
+          >
+            <p>Join our email list for exclusive offers and the latest news. </p>
+          </div><div
+            class="animate-item animate-item--child"
+            style="--index:3;"
+          >
+            <form method="post" action="/risebands-demo/contact#contact_form" id="contact_form" accept-charset="UTF-8" class="newsletter-form"><input type="hidden" name="form_type" value="customer" /><input type="hidden" name="utf8" value="✓" />
+              <input type="hidden" name="contact[tags]" value="newsletter">
+              <div class="newsletter-form__field-wrapper">
+                <div class="field">
+                  <input
+                    id="NewsletterForm--template--32421931090252__newsletter"
+                    type="email"
+                    name="contact[email]"
+                    class="field__input"
+                    value=""
+                    aria-required="true"
+                    autocorrect="off"
+                    autocapitalize="off"
+                    autocomplete="email"
+                    placeholder="Email"
+                    required
+                  >
+                  <label class="field__label" for="NewsletterForm--template--32421931090252__newsletter">
+                    Email
+                  </label>
+                </div>
+                  <button
+                    type="submit"
+                    class="button newsletter__solid-btn button--full-width"
+                    name="commit"
+                    id="Subscribe"
+                    aria-label="Subscribe"
+                  >
+                    Sign up
+                  </button>
+</div></form>
+          </div></div>
+</div>
+</section>
+    8:X
+d:X
+d:C
+0:{"buildId":"XMZb8cPPoD5Q0o1X5E-Wz","data":[{"rsc":["$","$1","c",{"children":[[false,["$","div",null,{"id":"blog-news","className":"theme-html","style":{"display":"contents"},"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"],["$L4","$L5"],"$L6"]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":"$L9","isPartial":"$@a","staleTime":"$8","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$8","varyParams":"$d"},{"rsc":"$Le","isPartial":"$@f","staleTime":"$8","varyParams":"$d"}],"isUpgradeableISRFallback":false,"a":"$@10","rootVaryParams":null,"needsRuntimeRequest":"$@11"}
+12:I[28645,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js","/risebands-demo/_next/static/chunks/12xnk2emubq6r.js"],"ContentBehaviors"]
+13:I[97367,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"OutletBoundary"]
+14:"$Sreact.suspense"
+16:I[97367,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"ViewportBoundary"]
+17:I[97367,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"MetadataBoundary"]
+18:I[27201,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"IconMark"]
+19:I[39756,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"default"]
+1a:I[37457,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"default"]
+:HL["/risebands-demo/_next/static/chunks/0r_8dl-byjw_p.css","style"]
+3:["$","$L12",null,{"rootId":"blog-news"}]
+4:["$","link","0",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/0r_8dl-byjw_p.css","precedence":"next"}]
+5:["$","script","script-0",{"src":"/risebands-demo/_next/static/chunks/12xnk2emubq6r.js","async":true}]
+6:["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]
+9:["$","$1","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L17",null,{"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"News – RISE"}],["$","meta","1",{"name":"description","content":"RISE Band – silent vibrating alarm for Deaf & Hard of Hearing people and deep sleepers. Front-end recreation (portfolio demo)."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/risebands-demo/icon.png?icon.1bupss4yokqdv.png","sizes":"64x64","type":"image/png"}],["$","$L18","4",{}]]}]}]}],null]}]
+b:["$","$1","c",{"children":[null,["$","$L19",null,{"parallelRouterKey":"children","template":["$","$L1a",null,{}]}]]}]
+e:["$","$1","c",{"children":[null,["$","$L19",null,{"parallelRouterKey":"children","template":["$","$L1a",null,{}]}]]}]
+11:true
+15:null
+8:300
+8:C
+10:0
+a:"$undefined"
+c:"$undefined"
+f:"$undefined"
+7:"$undefined"

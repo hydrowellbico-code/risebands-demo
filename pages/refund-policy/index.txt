@@ -1,0 +1,265 @@
+1:"$Sreact.fragment"
+2:I[46207,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"CartProvider"]
+3:I[39756,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"default"]
+4:I[37457,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"default"]
+5:I[1857,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js"],"ShellProvider"]
+17:I[68027,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"default",1]
+:HL["/risebands-demo/_next/static/chunks/3rhvbs-5ubd8s.css","style"]
+:HL["/risebands-demo/_next/static/chunks/0drkrtdp1pgum.css","style"]
+:HL["/risebands-demo/_next/static/chunks/3iu7fv-um8_xk.css","style"]
+:HL["/risebands-demo/_next/static/chunks/2twdaanc1c4wt.css","style"]
+:HL["/risebands-demo/_next/static/chunks/02-v_vm0-yl-h.css","style"]
+:HL["/risebands-demo/_next/static/chunks/0s994-j0_-25s.css","style"]
+:HL["/risebands-demo/_next/static/chunks/1eua89oqy7igh.css","style"]
+15:X
+0:{"P":null,"c":["","pages","refund-policy",""],"q":"","i":false,"f":[[["",{"children":["(store)",{"children":["pages",{"children":[["handle","refund-policy","d",["general-listicle","listicle-v1","listicle-v3","listicle-v4","listicle-v5","listicle-v6"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/3rhvbs-5ubd8s.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/0drkrtdp1pgum.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/3iu7fv-um8_xk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"className":"gradient link-btns--glow action-btns--center","children":[["$","div",null,{"role":"note","translate":"no","style":{"position":"relative","zIndex":50,"display":"flex","flexWrap":"wrap","justifyContent":"center","alignItems":"center","gap":"0.35rem 1rem","padding":"6px 12px","background":"#111","color":"#f5f0e8","font":"500 12px/1.4 system-ui, -apple-system, Segoe UI, sans-serif","textAlign":"center","letterSpacing":0,"textTransform":"none"},"children":[["$","span",null,{"children":"Reproduction réalisée pour mon portfolio — ce n'est pas le site officiel de la marque. Aucun achat possible."}],["$","a",null,{"href":"https://github.com/hydrowellbico-code/risebands-demo","target":"_blank","rel":"noopener","style":{"color":"inherit","textDecoration":"underline"},"children":"Voir le code"}],["$","a",null,{"href":"https://hydrowellbico-code.github.io/","style":{"color":"inherit","textDecoration":"underline"},"children":"← Portfolio"}]]}],["$","$L2",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L5",null,{"children":[["$","a",null,{"className":"skip-to-content-link button visually-hidden","href":"#MainContent","children":"Skip to content"}],["$","div",null,{"id":"shopify-section-sections--32421932630348__1766874332c3f30598","className":"shopify-section shopify-section-group-header-group","children":["$","ticker-bar-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb",null,{"className":"ai-ticker-bar-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":["$","div",null,{"className":"ai-ticker-bar-wrapper-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":[["$","div","0",{"className":"ai-ticker-bar-content-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","aria-hidden":"$undefined","children":[["$","span","Proudly Supporting Deaf Charities",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"Proudly Supporting Deaf Charities"}],["$","span","100-Night Risk-Free Trial",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"100-Night Risk-Free Trial"}],["$","span","50,267+ Deaf & HoH Customers",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"50,267+ Deaf & HoH Customers"}]]}],["$","div","1",{"className":"ai-ticker-bar-content-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","aria-hidden":"true","children":[["$","span","Proudly Supporting Deaf Charities",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"Proudly Supporting Deaf Charities"}],["$","span","100-Night Risk-Free Trial",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"100-Night Risk-Free Trial"}],["$","span","50,267+ Deaf & HoH Customers",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"50,267+ Deaf & HoH Customers"}]]}],["$","div","2",{"className":"ai-ticker-bar-content-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","aria-hidden":"true","children":[["$","span","Proudly Supporting Deaf Charities",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"Proudly Supporting Deaf Charities"}],"$L6","$L7"]}],"$L8"]}]}]}],"$L9","$La","$Lb","$Lc","$Ld","$Le","$Lf"]}],["$L10"]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]}]]}],{"children":["$L11",{"children":["$L12",{"children":["$L13",{"children":["$L14",{},null,false,null]},null,false,"$15"]},null,false,"$15"]},null,false,null]},null,false,null],"$L16",false]],"m":"$undefined","G":["$17",["$L18","$L19","$L1a"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"XMZb8cPPoD5Q0o1X5E-Wz"}
+1b:I[47048,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js"],"Header"]
+1c:I[85777,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js"],"CartDrawer"]
+1f:I[58721,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js"],"ScrollToTop"]
+20:I[25204,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js"],"Footer"]
+21:I[52801,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js"],"PromoPopup"]
+29:I[97367,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"OutletBoundary"]
+2a:"$Sreact.suspense"
+2c:I[97367,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"ViewportBoundary"]
+2e:I[97367,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"MetadataBoundary"]
+6:["$","span","100-Night Risk-Free Trial",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"100-Night Risk-Free Trial"}]
+7:["$","span","50,267+ Deaf & HoH Customers",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"50,267+ Deaf & HoH Customers"}]
+8:["$","div","3",{"className":"ai-ticker-bar-content-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","aria-hidden":"true","children":[["$","span","Proudly Supporting Deaf Charities",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"Proudly Supporting Deaf Charities"}],["$","span","100-Night Risk-Free Trial",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"100-Night Risk-Free Trial"}],["$","span","50,267+ Deaf & HoH Customers",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"50,267+ Deaf & HoH Customers"}]]}]
+9:["$","$L1b",null,{}]
+a:["$","$L1c",null,{}]
+1d:Te04,
+      <div id="shopify-section-template--32421931024716__main" class="shopify-section"><style type="text/css">
+  .template-404 .title + * {
+    margin-top: 1rem;
+  }
+  @media screen and (min-width: 750px) {
+    .template-404 .title + * {
+      margin-top: 2rem;
+    }
+  }
+</style>
+<div class="template-404 page-width page-margin center">
+  <p>
+    404
+  </p>
+  <h1 class="title">
+    Page not found
+  </h1>
+  <a href="/risebands-demo/collections/all" class="button">
+    Continue shopping
+  </a>
+</div>
+</div><section id="shopify-section-template--32421931024716__newsletter" class="shopify-section section"><style data-shopify>.section-template--32421931024716__newsletter-padding {
+    padding-top: 51px;
+    padding-bottom: 39px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-template--32421931024716__newsletter-padding {
+      padding-top: 68px;
+      padding-bottom: 52px;
+    }
+  }
+  .color-scheme-template--32421931024716__newsletter.color-custom {
+    --color-background: 255, 255, 255;
+    --gradient-background: #FFFFFF;
+    --color-foreground: 46, 42, 57;
+    --color-button: 221, 29, 29;
+    --color-button-text: 255, 255, 255;
+  }
+</style><div class="newsletter center  content-for-grouping animate-section animate--hidden always-display">
+  <div class="newsletter__wrapper color-scheme-template--32421931024716__newsletter color-background-2 gradient content-container isolate content-container--full-width section-template--32421931024716__newsletter-padding"><h2
+            class="h1 title-with-highlight animate-item animate-item--child"
+            style="--hightlight-color:#6D388B;--index:1;"
+          >
+            Subscribe to our emails
+          </h2><div
+            class="newsletter__subheading rte animate-item animate-item--child"
+            style="--index:2;"
+          >
+            <p>Join our email list for exclusive offers and the latest news. </p>
+          </div><div
+            class="animate-item animate-item--child"
+            style="--index:3;"
+          >
+            <form method="post" action="/risebands-demo/contact#contact_form" id="contact_form" accept-charset="UTF-8" class="newsletter-form"><input type="hidden" name="form_type" value="customer" /><input type="hidden" name="utf8" value="✓" />
+              <input type="hidden" name="contact[tags]" value="newsletter">
+              <div class="newsletter-form__field-wrapper">
+                <div class="field">
+                  <input
+                    id="NewsletterForm--template--32421931024716__newsletter"
+                    type="email"
+                    name="contact[email]"
+                    class="field__input"
+                    value=""
+                    aria-required="true"
+                    autocorrect="off"
+                    autocapitalize="off"
+                    autocomplete="email"
+                    placeholder="Email"
+                    required
+                  >
+                  <label class="field__label" for="NewsletterForm--template--32421931024716__newsletter">
+                    Email
+                  </label>
+                </div>
+                  <button
+                    type="submit"
+                    class="button newsletter__solid-btn button--full-width"
+                    name="commit"
+                    id="Subscribe"
+                    aria-label="Subscribe"
+                  >
+                    Sign up
+                  </button>
+</div></form>
+          </div></div>
+</div>
+</section>
+    b:["$","main",null,{"id":"MainContent","className":"content-for-layout focus-none","role":"main","tabIndex":-1,"children":[["$","title",null,{"children":"404 Not Found – RISE"}],[false,["$","div",null,{"id":"not-found","className":"theme-html","style":{"display":"contents"},"dangerouslySetInnerHTML":{"__html":"$1d"}}],"$L1e"]]}]
+c:["$","div",null,{"id":"shopify-section-promo-popup","className":"shopify-section"}]
+d:["$","$L1f",null,{}]
+e:["$","$L20",null,{}]
+f:["$","$L21",null,{}]
+10:["$","link","0",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/2twdaanc1c4wt.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+22:Te04,
+      <div id="shopify-section-template--32421931024716__main" class="shopify-section"><style type="text/css">
+  .template-404 .title + * {
+    margin-top: 1rem;
+  }
+  @media screen and (min-width: 750px) {
+    .template-404 .title + * {
+      margin-top: 2rem;
+    }
+  }
+</style>
+<div class="template-404 page-width page-margin center">
+  <p>
+    404
+  </p>
+  <h1 class="title">
+    Page not found
+  </h1>
+  <a href="/risebands-demo/collections/all" class="button">
+    Continue shopping
+  </a>
+</div>
+</div><section id="shopify-section-template--32421931024716__newsletter" class="shopify-section section"><style data-shopify>.section-template--32421931024716__newsletter-padding {
+    padding-top: 51px;
+    padding-bottom: 39px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-template--32421931024716__newsletter-padding {
+      padding-top: 68px;
+      padding-bottom: 52px;
+    }
+  }
+  .color-scheme-template--32421931024716__newsletter.color-custom {
+    --color-background: 255, 255, 255;
+    --gradient-background: #FFFFFF;
+    --color-foreground: 46, 42, 57;
+    --color-button: 221, 29, 29;
+    --color-button-text: 255, 255, 255;
+  }
+</style><div class="newsletter center  content-for-grouping animate-section animate--hidden always-display">
+  <div class="newsletter__wrapper color-scheme-template--32421931024716__newsletter color-background-2 gradient content-container isolate content-container--full-width section-template--32421931024716__newsletter-padding"><h2
+            class="h1 title-with-highlight animate-item animate-item--child"
+            style="--hightlight-color:#6D388B;--index:1;"
+          >
+            Subscribe to our emails
+          </h2><div
+            class="newsletter__subheading rte animate-item animate-item--child"
+            style="--index:2;"
+          >
+            <p>Join our email list for exclusive offers and the latest news. </p>
+          </div><div
+            class="animate-item animate-item--child"
+            style="--index:3;"
+          >
+            <form method="post" action="/risebands-demo/contact#contact_form" id="contact_form" accept-charset="UTF-8" class="newsletter-form"><input type="hidden" name="form_type" value="customer" /><input type="hidden" name="utf8" value="✓" />
+              <input type="hidden" name="contact[tags]" value="newsletter">
+              <div class="newsletter-form__field-wrapper">
+                <div class="field">
+                  <input
+                    id="NewsletterForm--template--32421931024716__newsletter"
+                    type="email"
+                    name="contact[email]"
+                    class="field__input"
+                    value=""
+                    aria-required="true"
+                    autocorrect="off"
+                    autocapitalize="off"
+                    autocomplete="email"
+                    placeholder="Email"
+                    required
+                  >
+                  <label class="field__label" for="NewsletterForm--template--32421931024716__newsletter">
+                    Email
+                  </label>
+                </div>
+                  <button
+                    type="submit"
+                    class="button newsletter__solid-btn button--full-width"
+                    name="commit"
+                    id="Subscribe"
+                    aria-label="Subscribe"
+                  >
+                    Sign up
+                  </button>
+</div></form>
+          </div></div>
+</div>
+</section>
+    11:["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/2twdaanc1c4wt.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js","async":true,"nonce":"$undefined"}]],["$","$L5",null,{"children":[["$","a",null,{"className":"skip-to-content-link button visually-hidden","href":"#MainContent","children":"Skip to content"}],["$","div",null,{"id":"shopify-section-sections--32421932630348__1766874332c3f30598","className":"shopify-section shopify-section-group-header-group","children":["$","ticker-bar-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb",null,{"className":"ai-ticker-bar-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":["$","div",null,{"className":"ai-ticker-bar-wrapper-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":[["$","div","0",{"className":"ai-ticker-bar-content-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","aria-hidden":"$undefined","children":[["$","span","Proudly Supporting Deaf Charities",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"Proudly Supporting Deaf Charities"}],["$","span","100-Night Risk-Free Trial",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"100-Night Risk-Free Trial"}],["$","span","50,267+ Deaf & HoH Customers",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"50,267+ Deaf & HoH Customers"}]]}],["$","div","1",{"className":"ai-ticker-bar-content-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","aria-hidden":"true","children":[["$","span","Proudly Supporting Deaf Charities",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"Proudly Supporting Deaf Charities"}],["$","span","100-Night Risk-Free Trial",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"100-Night Risk-Free Trial"}],["$","span","50,267+ Deaf & HoH Customers",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"50,267+ Deaf & HoH Customers"}]]}],["$","div","2",{"className":"ai-ticker-bar-content-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","aria-hidden":"true","children":[["$","span","Proudly Supporting Deaf Charities",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"Proudly Supporting Deaf Charities"}],["$","span","100-Night Risk-Free Trial",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"100-Night Risk-Free Trial"}],["$","span","50,267+ Deaf & HoH Customers",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"50,267+ Deaf & HoH Customers"}]]}],["$","div","3",{"className":"ai-ticker-bar-content-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","aria-hidden":"true","children":[["$","span","Proudly Supporting Deaf Charities",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"Proudly Supporting Deaf Charities"}],["$","span","100-Night Risk-Free Trial",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"100-Night Risk-Free Trial"}],["$","span","50,267+ Deaf & HoH Customers",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"50,267+ Deaf & HoH Customers"}]]}]]}]}]}],["$","$L1b",null,{}],["$","$L1c",null,{}],["$","main",null,{"id":"MainContent","className":"content-for-layout focus-none","role":"main","tabIndex":-1,"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404 Not Found – RISE"}],[false,["$","div",null,{"id":"not-found","className":"theme-html","style":{"display":"contents"},"dangerouslySetInnerHTML":{"__html":"$22"}}],"$L23"]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],"$L24","$L25","$L26","$L27"]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+13:["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+14:["$","$1","c",{"children":["$L28",[["$","link","0",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/02-v_vm0-yl-h.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/0s994-j0_-25s.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/1eua89oqy7igh.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/risebands-demo/_next/static/chunks/3g9dxv0t9i_fx.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/risebands-demo/_next/static/chunks/30jasthx6vp21.js","async":true,"nonce":"$undefined"}]],["$","$L29",null,{"children":["$","$2a",null,{"name":"Next.MetadataOutlet","children":"$@2b"}]}]]}]
+16:["$","$1","h",{"children":[null,["$","$L2c",null,{"children":"$L2d"}],["$","div",null,{"hidden":true,"children":["$","$L2e",null,{"children":["$","$2a",null,{"name":"Next.Metadata","children":"$L2f"}]}]}],null]}]
+18:["$","link","0",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/3rhvbs-5ubd8s.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+19:["$","link","1",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/0drkrtdp1pgum.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+1a:["$","link","2",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/3iu7fv-um8_xk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+30:I[28645,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js","/risebands-demo/_next/static/chunks/3g9dxv0t9i_fx.js","/risebands-demo/_next/static/chunks/30jasthx6vp21.js"],"ContentBehaviors"]
+15:C
+1e:["$","$L30",null,{"rootId":"not-found"}]
+23:["$","$L30",null,{"rootId":"not-found"}]
+24:["$","div",null,{"id":"shopify-section-promo-popup","className":"shopify-section"}]
+25:["$","$L1f",null,{}]
+26:["$","$L20",null,{}]
+27:["$","$L21",null,{}]
+31:Tfe4,
+      <section id="shopify-section-template--32421932106060__main" class="shopify-section section"><style data-shopify>.section-template--32421932106060__main-padding {
+    padding-top: 27px;
+    padding-bottom: 27px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-template--32421932106060__main-padding {
+      padding-top: 36px;
+      padding-bottom: 36px;
+    }
+  }</style><div class="page-width page-width--narrow section-template--32421932106060__main-padding">
+  <h1 class="main-page-title page-title h0">
+    Refund Policy
+  </h1>
+  <div class="rte">
+    <p class="" data-end="185" data-start="169"><strong data-end="185" data-start="169">Cancellation</strong></p>
+<p class="" data-end="386" data-start="187">We accept order cancellations before the product is shipped or produced. If the order is cancelled, you will receive a full refund. We cannot cancel the order if the product has already been shipped.</p>
+<p class="" data-end="415" data-start="388"><strong data-end="415" data-start="388">Returns (if applicable)</strong></p>
+<p class="" data-end="527" data-start="417">We accept returns on products. Customers have the right to request a return within <strong data-end="526" data-start="500">100 days after placing the order</strong>.</p>
+<p class="" data-end="815" data-start="529">To be eligible for a return, your item must be <strong data-end="615" data-start="576">undamaged and in the same condition</strong> that you received it. It must also be in the <strong data-end="683" data-start="661">original packaging</strong>. To complete your return, we require a <strong data-end="755" data-start="723">receipt or proof of purchase</strong>. Please do not send your purchase back to the manufacturer.</p>
+<p class="" data-end="961" data-start="817">Customers are responsible for the <strong data-end="869" data-start="851">shipping costs</strong> for any return. <strong data-end="907" data-start="886">No restocking fee</strong> will be charged to consumers for returning a product.</p>
+<p class="" data-end="990" data-start="963"><strong data-end="990" data-start="963">Refunds (if applicable)</strong></p>
+<p class="" data-end="1426" data-start="992">Once your return is received and inspected, we will send you an email to notify you that we have received your returned item. We will also notify you of the approval or rejection of your refund.<br data-end="1189" data-start="1186">If approved, your refund will be processed, and a <strong data-end="1279" data-start="1239">credit will automatically be applied</strong> to your original method of payment within 5 days.<br></p>
+<p class="" data-end="1460" data-start="1428"><strong data-end="1460" data-start="1428">Non-Refundable Digital Items</strong></p>
+<p class="" data-end="1825" data-start="1462">Digital items and bonuses are <strong data-end="1544" data-start="1492">not eligible for refunds under any circumstances</strong>. This includes digital guides, eBooks, instructional materials, downloadable content, and any online access to exclusive content or membership perks. If you have any questions about digital purchases, feel free to reach out to us at support@risebands.com before making a purchase.</p>
+<p class="" data-end="1870" data-start="1827"><strong data-end="1870" data-start="1827">Late or Missing Refunds (if applicable)</strong></p>
+<p class="" data-end="2106" data-start="2049">If you haven’t received a refund yet, first check your bank account again. Then contact your credit card company, as it may take some time before your refund is officially posted. If the issue persists, contact your bank, since processing time may delay the refund.</p>
+<p class="" data-end="2224" data-start="2108">If you’ve done all of the above and still have not received your refund, please contact us at <strong>support@risebands.com</strong></p>
+<p class="" data-end="2313" data-start="2226">Please contact our Customer Service at <strong>support@risebands.com</strong> to get the return address.</p>
+  </div>
+</div>
+</section>
+    28:[false,["$","div",null,{"id":"page-refund-policy","className":"theme-html","style":{"display":"contents"},"dangerouslySetInnerHTML":{"__html":"$31"}}],"$L32"]
+32:["$","$L30",null,{"rootId":"page-refund-policy"}]
+2d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+33:I[27201,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"IconMark"]
+2b:null
+2f:[["$","title","0",{"children":"Refund Policy – RISE"}],["$","meta","1",{"name":"description","content":"RISE Band – silent vibrating alarm for Deaf & Hard of Hearing people and deep sleepers. Front-end recreation (portfolio demo)."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/risebands-demo/icon.png?icon.1bupss4yokqdv.png","sizes":"64x64","type":"image/png"}],["$","$L33","4",{}]]

@@ -1,0 +1,75 @@
+1:"$Sreact.fragment"
+2:T12ca,
+      <section id="shopify-section-template--32421932106060__main" class="shopify-section section"><style data-shopify>.section-template--32421932106060__main-padding {
+    padding-top: 27px;
+    padding-bottom: 27px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-template--32421932106060__main-padding {
+      padding-top: 36px;
+      padding-bottom: 36px;
+    }
+  }</style><div class="page-width page-width--narrow section-template--32421932106060__main-padding">
+  <h1 class="main-page-title page-title h0">
+    Shipping Information
+  </h1>
+  <div class="rte">
+    <p data-start="153" data-end="199" class=""><strong data-start="153" data-end="199">Shipping times:</strong></p>
+<p data-start="201" data-end="285" class=""><span><strong>US</strong>: USPS Standard Shipping</span> (2-5 days): 3.95 USD<br></p>
+<p data-start="332" data-end="416" class=""><span><strong>CA</strong>: Canada Post Standard Shipping </span>(8-15 days): 3.95 USD</p>
+<p data-start="332" data-end="416" class=""><strong>UK</strong>: <span>Royal Mail </span>(7-12 days): 2.95 GBP</p>
+<p data-start="332" data-end="416" class=""><strong>AU &amp; NZ</strong>: <span>Australia/New Zealand Post Standard Shipping </span>(7-12 days): 3.95 USD</p>
+<p data-start="332" data-end="416" class=""><strong>Europe</strong>: Standard Shipping (7-12 days): 4.95 EUR</p>
+<p data-start="332" data-end="416" class=""><strong>Other</strong>: Worldwide Shipping (6-15 days): 3.95 USD</p>
+<p data-start="418" data-end="592" class=""><em data-start="418" data-end="592">Note: Please understand that these delivery times are estimates. Some orders may be faster or slower depending on the location of the recipient and fulfillment center used.</em></p>
+<p data-start="594" data-end="675" class="">None of our deliveries are subject to import charges, regardless of your country.</p>
+<p data-start="677" data-end="697" class=""><strong data-start="677" data-end="697">Processing Times</strong></p>
+<p data-start="699" data-end="840" class="">We want you to get your items as quickly as possible! Orders take 1–2 business days to process after the order is placed before shipping out.</p>
+<p data-start="842" data-end="882" class=""><strong data-start="842" data-end="882">Where Can I Find My Tracking Number?</strong></p>
+<p data-start="884" data-end="1009" class="">When your items are shipped out, you should receive an automatic notification via email providing you with a tracking number.</p>
+<p data-start="1011" data-end="1123" class="">If you need more detailed information, please shoot us an email at support@risebands.com and we'll help you out!</p>
+<p data-start="1125" data-end="1137" class=""><strong data-start="1125" data-end="1137">Delivery</strong></p>
+<p data-start="1139" data-end="1415" class="">Depending on your area, most orders will be delivered by your local post service, so the package will be in your regular mail. If you are not home when a delivery is made, a notice card may be left by the postal service to advise on how and where your parcel can be collected.</p>
+<p data-start="1417" data-end="1438" class=""><strong data-start="1417" data-end="1438">Unexpected Delays</strong></p>
+<p data-start="1440" data-end="1741" class="">In some instances, the delivery may take longer than the standard shipping times stated above. Most of these delays are caused by international customs processing that we cannot control. Please contact us if your package is taking too long to arrive and we will work with you to resolve any situation.</p>
+<p data-start="1743" data-end="1762" class=""><strong data-start="1743" data-end="1762">Failed Delivery</strong></p>
+<p data-start="1764" data-end="2247" class="">If the package cannot be delivered to the given shipping address due to causes ascribable to the absent cooperation of the customer (wrong or incorrect shipping address, absent receiver), or if the customer refuses to collect the package, the package will be returned to the sender (<strong data-start="2047" data-end="2059">RISE</strong>) at the customer's expense. The expense includes shipping costs and any other costs the package may have incurred; this amount will be deducted from the total of the order to be refunded.</p>
+<p data-start="2249" data-end="2300" class=""><strong data-start="2249" data-end="2300">Items Not Received But Tracking Shows Delivered</strong></p>
+<p data-start="2302" data-end="2612" class="">Please note we do not refund or replace items that are tracked as being delivered. For this reason, we always recommend that you get items delivered to a secure address. If you have not received your item and it says delivered, please contact us at support@risebands.com and we will do our best to investigate.</p>
+  </div>
+</div>
+</section>
+    b:X
+10:X
+10:C
+0:{"buildId":"XMZb8cPPoD5Q0o1X5E-Wz","data":[{"rsc":["$","$1","c",{"children":[[false,["$","div",null,{"id":"page-shipping-information","className":"theme-html","style":{"display":"contents"},"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"],["$L4","$L5","$L6","$L7","$L8"],"$L9"]}],"isPartial":"$@a","staleTime":"$b","varyParams":null},{"rsc":"$Lc","isPartial":"$@d","staleTime":"$b","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$b","varyParams":"$10"},{"rsc":"$L11","isPartial":"$@12","staleTime":"$b","varyParams":"$10"}],"isUpgradeableISRFallback":false,"a":"$@13","rootVaryParams":null,"needsRuntimeRequest":"$@14"}
+15:I[28645,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js","/risebands-demo/_next/static/chunks/3g9dxv0t9i_fx.js","/risebands-demo/_next/static/chunks/30jasthx6vp21.js"],"ContentBehaviors"]
+16:I[97367,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"ViewportBoundary"]
+1a:I[97367,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"MetadataBoundary"]
+1b:I[27201,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"IconMark"]
+1c:I[39756,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"default"]
+1d:I[37457,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"default"]
+:HL["/risebands-demo/_next/static/chunks/02-v_vm0-yl-h.css","style"]
+:HL["/risebands-demo/_next/static/chunks/0s994-j0_-25s.css","style"]
+:HL["/risebands-demo/_next/static/chunks/1eua89oqy7igh.css","style"]
+3:["$","$L15",null,{"rootId":"page-shipping-information"}]
+4:["$","link","0",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/02-v_vm0-yl-h.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/0s994-j0_-25s.css","precedence":"next"}]
+6:["$","link","2",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/1eua89oqy7igh.css","precedence":"next"}]
+7:["$","script","script-0",{"src":"/risebands-demo/_next/static/chunks/3g9dxv0t9i_fx.js","async":true}]
+8:["$","script","script-1",{"src":"/risebands-demo/_next/static/chunks/30jasthx6vp21.js","async":true}]
+9:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+c:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Shipping Information – RISE"}],["$","meta","1",{"name":"description","content":"RISE Band – silent vibrating alarm for Deaf & Hard of Hearing people and deep sleepers. Front-end recreation (portfolio demo)."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/risebands-demo/icon.png?icon.1bupss4yokqdv.png","sizes":"64x64","type":"image/png"}],["$","$L1b","4",{}]]}]}]}],null]}]
+e:["$","$1","c",{"children":[null,["$","$L1c",null,{"parallelRouterKey":"children","template":["$","$L1d",null,{}]}]]}]
+11:["$","$1","c",{"children":[null,["$","$L1c",null,{"parallelRouterKey":"children","template":["$","$L1d",null,{}]}]]}]
+14:true
+18:null
+b:300
+b:C
+13:0
+d:"$undefined"
+f:"$undefined"
+12:"$undefined"
+a:"$undefined"

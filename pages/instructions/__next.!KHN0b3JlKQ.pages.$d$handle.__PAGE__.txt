@@ -1,0 +1,705 @@
+1:"$Sreact.fragment"
+2:T6e8c,
+      <section id="shopify-section-template--32421932073292__rich_text_g3yTXy" class="shopify-section section"><style data-shopify>.section-template--32421932073292__rich_text_g3yTXy-padding {
+    padding-top: 18px;
+    padding-bottom: 18px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-template--32421932073292__rich_text_g3yTXy-padding {
+      padding-top: 24px;
+      padding-bottom: 24px;
+    }
+  }
+  .color-scheme-template--32421932073292__rich_text_g3yTXy.color-custom {
+    --color-background: 255, 255, 255;
+    --gradient-background: #ffffff;
+    --color-foreground: 46, 42, 57;
+    --color-button: 221, 29, 29;
+    --color-button-text: 255, 255, 255;
+    --color-base-outline-button-labels: 221, 29, 29;
+  }
+</style><div class="isolate content-for-grouping animate-section animate--hidden always-display">
+  <div class="rich-text content-container color-background-1 color-scheme-template--32421932073292__rich_text_g3yTXy gradient rich-text--full-width content-container--full-width section-template--32421932073292__rich_text_g3yTXy-padding">
+    <div class="rich-text__wrapper rich-text__wrapper--center page-width">
+      <div class="rich-text__blocks center mobile-center animate-item block-margins">
+<style>
+</style>
+<h2
+  class="
+    heading heading-AT3U4YmFuWTluend3N__heading_i3C9Ep
+    h1
+      title-with-highlight-1--color
+      title-with-highlight-2--italic
+    always-display
+  "
+  style="
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+      --hightlight-1--color:#6d388b;
+    --hightlight-1--underline-thickness:2px;
+    --hightlight-2--underline-thickness:2px;
+  "
+  role="region"
+  aria-label="Instructions"
+>
+  Instructions
+</h2>
+      </div>
+    </div>
+  </div>
+</div>
+</section><div id="shopify-section-template--32421932073292__17759208722092d8e5" class="shopify-section">
+<style data-shopify>
+  .ai-collapsible-video-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr {
+    display: block;
+    width: 90%;
+    max-width: 100%;
+    padding-left: 0px;
+    padding-right: 0px;
+    margin: 0 auto;
+  }
+  .ai-collapsible-video-container-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr {
+    padding-top: 0px;
+    padding-bottom: 0px;
+    border-radius: 10px;
+    background-color: #ffffff;
+  }
+  .ai-collapsible-video-row-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr {
+    border-bottom: 1px solid #e0e0e0;
+  }
+  .ai-collapsible-video-row-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr:last-child {
+    border-bottom: none;
+  }
+  .ai-collapsible-video-header-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 16px 20px 16px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    width: 100%;
+    text-align: left;
+    transition: background-color 0.3s ease;
+  }
+  .ai-collapsible-video-header-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr:hover {
+    background-color: #f9f9f9;
+  }
+  .ai-collapsible-video-title-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr {
+    font-family: Inter, sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+    color: #13294b;
+    margin: 0;
+    flex-grow: 1;
+  }
+  .ai-collapsible-video-icon-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+    color: #13294b;
+  }
+  .ai-collapsible-video-icon-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr.active {
+    transform: rotate(180deg);
+  }
+  .ai-collapsible-video-content-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+  }
+  .ai-collapsible-video-content-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr.active {
+    max-height: 1000px;
+  }
+  .ai-collapsible-video-inner-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr {
+    padding: 0 16px 20px 16px;
+  }
+  .ai-collapsible-video-player-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr {
+    width: 100%;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .ai-collapsible-video-player-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr video {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .ai-collapsible-video-empty-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr {
+    padding: 40px 20px;
+    text-align: center;
+    background-color: #f4f4f4;
+    border-radius: 8px;
+    color: #666;
+    font-size: 14px;
+  }
+</style>
+<collapsible-video-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr
+  class="ai-collapsible-video-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr"
+>
+  <div class="ai-collapsible-video-container-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr">
+        <div class="ai-collapsible-video-row-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr">
+          <button
+            class="ai-collapsible-video-header-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr"
+            aria-expanded="false"
+            data-row="1"
+          >
+            <h3 class="ai-collapsible-video-title-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr">TIME AND DATE SETUP</h3>
+            <svg
+              class="ai-collapsible-video-icon-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr"
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="ai-collapsible-video-content-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr" data-content="1">
+            <div class="ai-collapsible-video-inner-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr">
+                <div class="ai-collapsible-video-player-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr">
+                  <video playsinline="playsinline" controls="controls" preload="metadata" poster="/risebands-demo/cdn/shop/files/preview_images/2b82f95dd3b74bc08ec4f77242535def.thumbnail.0000000000_small.jpg"><source src="/risebands-demo/cdn/shop/videos/c/vp/2b82f95dd3b74bc08ec4f77242535def/2b82f95dd3b74bc08ec4f77242535def.HD-1080p-2.5Mbps-66535270.mp4" type="video/mp4"><img src="/risebands-demo/cdn/shop/files/preview_images/2b82f95dd3b74bc08ec4f77242535def.thumbnail.0000000000_small.jpg"></video>
+                </div>
+            </div>
+          </div>
+        </div>
+        <div class="ai-collapsible-video-row-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr">
+          <button
+            class="ai-collapsible-video-header-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr"
+            aria-expanded="false"
+            data-row="2"
+          >
+            <h3 class="ai-collapsible-video-title-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr">ALARM SETUP</h3>
+            <svg
+              class="ai-collapsible-video-icon-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr"
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="ai-collapsible-video-content-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr" data-content="2">
+            <div class="ai-collapsible-video-inner-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr">
+                <div class="ai-collapsible-video-player-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr">
+                  <video playsinline="playsinline" controls="controls" preload="metadata" poster="/risebands-demo/cdn/shop/files/preview_images/152e1421e4aa491ca8e0cb918035872c.thumbnail.0000000000_small.jpg"><source src="/risebands-demo/cdn/shop/videos/c/vp/152e1421e4aa491ca8e0cb918035872c/152e1421e4aa491ca8e0cb918035872c.HD-1080p-2.5Mbps-66547379.mp4" type="video/mp4"><img src="/risebands-demo/cdn/shop/files/preview_images/152e1421e4aa491ca8e0cb918035872c.thumbnail.0000000000_small.jpg"></video>
+                </div>
+            </div>
+          </div>
+        </div>
+        <div class="ai-collapsible-video-row-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr">
+          <button
+            class="ai-collapsible-video-header-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr"
+            aria-expanded="false"
+            data-row="3"
+          >
+            <h3 class="ai-collapsible-video-title-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr">TIMER SETUP</h3>
+            <svg
+              class="ai-collapsible-video-icon-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr"
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="ai-collapsible-video-content-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr" data-content="3">
+            <div class="ai-collapsible-video-inner-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr">
+                <div class="ai-collapsible-video-player-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr">
+                  <video playsinline="playsinline" controls="controls" preload="metadata" poster="/risebands-demo/cdn/shop/files/preview_images/07c7bef66479430282c94d371a73af83.thumbnail.0000000000_small.jpg"><source src="/risebands-demo/cdn/shop/videos/c/vp/07c7bef66479430282c94d371a73af83/07c7bef66479430282c94d371a73af83.HD-1080p-2.5Mbps-66547502.mp4" type="video/mp4"><img src="/risebands-demo/cdn/shop/files/preview_images/07c7bef66479430282c94d371a73af83.thumbnail.0000000000_small.jpg"></video>
+                </div>
+            </div>
+          </div>
+        </div>
+        <div class="ai-collapsible-video-row-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr">
+          <button
+            class="ai-collapsible-video-header-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr"
+            aria-expanded="false"
+            data-row="4"
+          >
+            <h3 class="ai-collapsible-video-title-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr">VIBRATION LEVELS SETUP</h3>
+            <svg
+              class="ai-collapsible-video-icon-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr"
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="ai-collapsible-video-content-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr" data-content="4">
+            <div class="ai-collapsible-video-inner-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr">
+                <div class="ai-collapsible-video-player-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr">
+                  <video playsinline="playsinline" controls="controls" preload="metadata" poster="/risebands-demo/cdn/shop/files/preview_images/7a7d1b3ec8434a4095cbe176971dd9fd.thumbnail.0000000000_small.jpg"><source src="/risebands-demo/cdn/shop/videos/c/vp/7a7d1b3ec8434a4095cbe176971dd9fd/7a7d1b3ec8434a4095cbe176971dd9fd.HD-1080p-2.5Mbps-66547578.mp4" type="video/mp4"><img src="/risebands-demo/cdn/shop/files/preview_images/7a7d1b3ec8434a4095cbe176971dd9fd.thumbnail.0000000000_small.jpg"></video>
+                </div>
+            </div>
+          </div>
+        </div>
+  </div>
+</collapsible-video-at3yyk3i5lzhnzmjwwaigenblocke0e4c1bplcmwr>
+</div><section id="shopify-section-template--32421932073292__rich_text_rwKRxJ" class="shopify-section section"><style data-shopify>.section-template--32421932073292__rich_text_rwKRxJ-padding {
+    padding-top: 30px;
+    padding-bottom: 9px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-template--32421932073292__rich_text_rwKRxJ-padding {
+      padding-top: 40px;
+      padding-bottom: 12px;
+    }
+  }
+  .color-scheme-template--32421932073292__rich_text_rwKRxJ.color-custom {
+    --color-background: 255, 255, 255;
+    --gradient-background: #ffffff;
+    --color-foreground: 46, 42, 57;
+    --color-button: 221, 29, 29;
+    --color-button-text: 255, 255, 255;
+    --color-base-outline-button-labels: 221, 29, 29;
+  }
+</style><div class="isolate content-for-grouping animate-section animate--hidden desktop-hidden">
+  <div class="rich-text content-container color-background-1 color-scheme-template--32421932073292__rich_text_rwKRxJ gradient rich-text--full-width content-container--full-width section-template--32421932073292__rich_text_rwKRxJ-padding">
+    <div class="rich-text__wrapper rich-text__wrapper--center page-width">
+      <div class="rich-text__blocks center mobile-center animate-item block-margins">
+<style>
+</style>
+<h2
+  class="
+    heading heading-AL3hzZzRJVDRuYmJPd__heading_MgFJTP
+    h1
+      title-with-highlight-1--color
+      title-with-highlight-2--italic
+    always-display
+  "
+  style="
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+      --hightlight-1--color:#6d388b;
+    --hightlight-1--underline-thickness:2px;
+    --hightlight-2--underline-thickness:2px;
+  "
+  role="region"
+  aria-label="Basic Information"
+>
+  Basic Information
+</h2>
+      </div>
+    </div>
+  </div>
+</div>
+</section><section id="shopify-section-template--32421932073292__contact_form_ma6EYb" class="shopify-section section"><style data-shopify>.section-template--32421932073292__contact_form_ma6EYb-padding {
+    padding-top: 27px;
+    padding-bottom: 27px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-template--32421932073292__contact_form_ma6EYb-padding {
+      padding-top: 36px;
+      padding-bottom: 36px;
+    }
+  }
+  #ContactForm-template--32421932073292__contact_form_ma6EYb .contact-from__errors-container,
+  #ContactForm-template--32421932073292__contact_form_ma6EYb .contact__field-error {
+    --color-foreground: 255, 0, 0;
+    color: rgb(var(--color-foreground));
+  }
+  #ContactForm-template--32421932073292__contact_form_ma6EYb .contact-from__success-container {
+    --color-foreground: 40, 193, 0;
+    color: rgb(var(--color-foreground));
+  }
+  .color-scheme-template--32421932073292__contact_form_ma6EYb.color-custom {
+    --color-background: 255, 255, 255;
+    --gradient-background: #ffffff;
+    --color-foreground: 46, 42, 57;
+    --color-button: 221, 29, 29;
+    --color-button-text: 255, 255, 255;
+  }
+</style><div class="color-scheme-template--32421932073292__contact_form_ma6EYb color-background-1 gradient content-for-grouping animate-section animate--hidden always-display">
+  <contact-form
+    class="contact page-width page-width--narrow section-template--32421932073292__contact_form_ma6EYb-padding display-block"
+    id="ContactForm-template--32421932073292__contact_form_ma6EYb"
+  >
+<h2
+  class="
+    title title-wrapper--no-top-margin
+    heading heading-template--32421932073292__contact_form_ma6EYb center
+      animate-item animate-item--child index-0
+    h1  
+      title-with-highlight-1--color
+      title-with-highlight-2--italic
+  "
+  style="
+      --hightlight-1--color:#6d388b;
+    --hightlight-1--underline-thickness:2px;
+    --hightlight-2--underline-thickness:2px;
+  "
+  role="region"
+  aria-label="Contact form"
+>
+  Contact form
+</h2>
+<form method="post" action="/risebands-demo/contact#ContactForm" id="ContactForm" accept-charset="UTF-8" class="isolate animate-item animate-item--child index-1" novalidate="novalidate"><input type="hidden" name="form_type" value="contact" /><input type="hidden" name="utf8" value="✓" />
+                <div class="contact__fields">
+                <div class="field-wrapper" data-required="false">
+                  <div class="field">
+                    <input
+                      class="field__input"
+                      type="text"
+                      id="ContactForm-field_row_Tca4Tt-input1"
+                        name="contact[Name]"
+                        autocomplete="name"
+                      placeholder="Name"
+                    >
+                    <label class="field__label" for="ContactForm-field_row_Tca4Tt-input1">Name</label>
+                  </div>
+                  <small class="contact__field-error field-wrapper__error-msg hidden">
+                    <span class="visually-hidden">Error</span>
+                    <span class="form__message">
+                      This field is required
+                    </span>
+                  </small>
+                </div>
+                <div class="field-wrapper" data-required="true">
+                  <div class="field">
+                    <input
+                      class="field__input"
+                      type="email"
+                      id="ContactForm-field_row_Tca4Tt-input2"
+                        name="contact[email]"
+                        autocomplete="email"
+                        autocapitalize="off"
+                        spellcheck="false"
+                        aria-required="true"
+                      placeholder="Email"
+                    >
+                    <label class="field__label" for="ContactForm-field_row_Tca4Tt-input2">Email</label>
+                  </div>
+                  <small class="contact__field-error field-wrapper__error-msg hidden">
+                    <span class="visually-hidden">Error</span>
+                    <span class="form__message">
+                      This field is required
+                    </span>
+                  </small>
+                </div>
+                </div>
+                <div class="field-wrapper" data-required="false">
+                  <div class="field">
+                    <input
+                      class="field__input"
+                      type="tel"
+                      id="ContactForm-field_row_yYwXxc-input1"
+                        name="contact[Phone number]"
+                        autocomplete="tel"
+                        pattern="[0-9\-]*"
+                      placeholder="Phone number"
+                    >
+                    <label class="field__label" for="ContactForm-field_row_yYwXxc-input1">Phone number</label>
+                  </div>
+                  <small class="contact__field-error field-wrapper__error-msg hidden">
+                    <span class="visually-hidden">Error</span>
+                    <span class="form__message">
+                      This field is required
+                    </span>
+                  </small>
+                </div>
+              <div
+                class="field-wrapper"
+              >
+                <div class="field">
+                  <textarea
+                    rows="10"
+                    id="ContactForm-textarea_fwe7WW-textarea"
+                    class="text-area field__input"
+                    name="contact[Comment]"
+                    placeholder="Comment"
+                  ></textarea>
+                  <label class="form__label field__label" for="ContactForm-textarea_fwe7WW-textarea">
+                    Comment
+                  </label>
+                </div>
+                <small class="contact__field-error field-wrapper__error-msg hidden">
+                  <span class="visually-hidden">Error</span>
+                  <span class="form__message">
+                    This field is required
+                  </span>
+                </small>
+              </div>
+      <div
+        class="tnc-checkbox-warning tnc-checkbox-warning-template--32421932073292__contact_form_ma6EYb tnc-checkbox-warning--above-button-template--32421932073292__contact_form_ma6EYb hidden"
+        style="margin-bottom: 0.6em;"
+      ></div>
+      <div class="contact__button">
+        <button
+          id="SubmitBtn-template--32421932073292__contact_form_ma6EYb"
+          type="submit"
+          class="button button--full-width"
+        >
+          Send
+          <div class="loading-overlay__spinner hidden">
+            <svg
+              aria-hidden="true"
+              focusable="false"
+              class="spinner"
+              viewBox="0 0 66 66"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <circle class="path" fill="none" stroke-width="6" cx="33" cy="33" r="30"></circle>
+            </svg>
+          </div>
+        </button>
+      </div>
+      <div
+        class="tnc-checkbox-warning tnc-checkbox-warning-template--32421932073292__contact_form_ma6EYb tnc-checkbox-warning--under-button-template--32421932073292__contact_form_ma6EYb hidden"
+        style="margin-top: 0.6em;"
+      ></div></form></contact-form>
+</div>
+</section><section id="shopify-section-template--32421932073292__rich_text_XPGci4" class="shopify-section section"><style data-shopify>.section-template--32421932073292__rich_text_XPGci4-padding {
+    padding-top: 30px;
+    padding-bottom: 9px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-template--32421932073292__rich_text_XPGci4-padding {
+      padding-top: 40px;
+      padding-bottom: 12px;
+    }
+  }
+  .color-scheme-template--32421932073292__rich_text_XPGci4.color-custom {
+    --color-background: 255, 255, 255;
+    --gradient-background: #ffffff;
+    --color-foreground: 46, 42, 57;
+    --color-button: 221, 29, 29;
+    --color-button-text: 255, 255, 255;
+    --color-base-outline-button-labels: 221, 29, 29;
+  }
+</style><div class="isolate content-for-grouping animate-section animate--hidden desktop-hidden">
+  <div class="rich-text content-container color-background-1 color-scheme-template--32421932073292__rich_text_XPGci4 gradient rich-text--full-width content-container--full-width section-template--32421932073292__rich_text_XPGci4-padding">
+    <div class="rich-text__wrapper rich-text__wrapper--center page-width">
+      <div class="rich-text__blocks center mobile-center animate-item block-margins">
+<style>
+</style>
+<h2
+  class="
+    heading heading-ASWhLVUQvbnRaQnNra__heading_h3Pkce
+    h1
+      title-with-highlight-1--color
+      title-with-highlight-2--italic
+    always-display
+  "
+  style="
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+      --hightlight-1--color:#6d388b;
+    --hightlight-1--underline-thickness:2px;
+    --hightlight-2--underline-thickness:2px;
+  "
+  role="region"
+  aria-label="Basic Information"
+>
+  Basic Information
+</h2>
+      </div>
+    </div>
+  </div>
+</div>
+</section><section id="shopify-section-template--32421932073292__rich_text_dgrQJB" class="shopify-section section"><style data-shopify>.section-template--32421932073292__rich_text_dgrQJB-padding {
+    padding-top: 30px;
+    padding-bottom: 39px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-template--32421932073292__rich_text_dgrQJB-padding {
+      padding-top: 40px;
+      padding-bottom: 52px;
+    }
+  }
+  .color-scheme-template--32421932073292__rich_text_dgrQJB.color-custom {
+    --color-background: 255, 255, 255;
+    --gradient-background: #FFFFFF;
+    --color-foreground: 46, 42, 57;
+    --color-button: 221, 29, 29;
+    --color-button-text: 255, 255, 255;
+    --color-base-outline-button-labels: 221, 29, 29;
+  }
+</style><div class="isolate content-for-grouping animate-section animate--hidden always-display">
+  <div class="rich-text content-container color-background-1 color-scheme-template--32421932073292__rich_text_dgrQJB gradient rich-text--full-width content-container--full-width section-template--32421932073292__rich_text_dgrQJB-padding">
+    <div class="rich-text__wrapper rich-text__wrapper--left page-width">
+      <div class="rich-text__blocks left mobile-left animate-item block-margins">
+        <p
+  class="caption-with-letter-spacing caption-with-letter-spacing--large always-display"
+  style="
+    margin-top: 0.0rem;
+    margin-bottom: 0.9rem;
+  "
+>
+  Button Location
+</p>
+<style>
+  .rich-text-block-AZkVDTVQzSHNLTi96K__text_DNH3Bn p {
+    font-size: 1.4rem;
+  }
+</style>
+<div
+  class="
+    rich-text-block rich-text-block-AZkVDTVQzSHNLTi96K__text_DNH3Bn rte
+    always-display
+  "
+  style="
+    margin-top: 0.9rem;
+    margin-bottom: 1.5rem;
+  "
+>
+  <p>The button is located beside the display - marked by 5 small cuts on the silicone band.</p><p><em>You don’t have to take the control unit out of the silicone band to use it.</em></p>
+</div>
+<p
+  class="caption-with-letter-spacing caption-with-letter-spacing--large always-display"
+  style="
+    margin-top: 3.0rem;
+    margin-bottom: 0.9rem;
+  "
+>
+  Main Functions
+</p>
+<style>
+  .rich-text-block-ASStZeVVweEYzV21DT__text_FTmKBb p {
+    font-size: 1.4rem;
+  }
+</style>
+<div
+  class="
+    rich-text-block rich-text-block-ASStZeVVweEYzV21DT__text_FTmKBb rte
+    always-display
+  "
+  style="
+    margin-top: 0.9rem;
+    margin-bottom: 1.5rem;
+  "
+>
+  <p>- Watch (time display)<br/>- Up to 5 vibration alarms<br/>- Timer & Stopwatch<br/>- Adjustable vibration intensity<br/>- Battery life: ~15 days<br/>- Charging time: ~45 min</p>
+</div>
+<p
+  class="caption-with-letter-spacing caption-with-letter-spacing--large always-display"
+  style="
+    margin-top: 3.0rem;
+    margin-bottom: 0.9rem;
+  "
+>
+  Charging
+</p>
+<style>
+  .rich-text-block-AMHROL3IrOGRzSkY5d__text_qLLrCz p {
+    font-size: 1.4rem;
+  }
+</style>
+<div
+  class="
+    rich-text-block rich-text-block-AMHROL3IrOGRzSkY5d__text_qLLrCz rte
+    always-display
+  "
+  style="
+    margin-top: 0.9rem;
+    margin-bottom: 1.5rem;
+  "
+>
+  <p>A) Pull module out of the strap<br/>B) Plug directly into USB port<br/>C) Charging time ≈ 45 min</p><p><em>Keep connector clean and dry. Avoid exposing device to water during charging.</em></p>
+</div>
+<p
+  class="caption-with-letter-spacing caption-with-letter-spacing--large always-display"
+  style="
+    margin-top: 3.0rem;
+    margin-bottom: 0.9rem;
+  "
+>
+  Product Parameters
+</p>
+<style>
+  .rich-text-block-AWFp3b3Y0SDJCNStVV__text_AUWzUx p {
+    font-size: 1.4rem;
+  }
+</style>
+<div
+  class="
+    rich-text-block rich-text-block-AWFp3b3Y0SDJCNStVV__text_AUWzUx rte
+    always-display
+  "
+  style="
+    margin-top: 0.9rem;
+    margin-bottom: 1.5rem;
+  "
+>
+  <p><strong>Material: </strong>Food-grade, environmentally friendly silicone<br/><strong>Display: </strong>LED numeric display<br/><strong>Charging:  </strong>USB-A direct charge (no cable required)<br/><strong>Rated Voltage: </strong>DC 3.7V<br/><strong>Battery Capacity: </strong>55 mAh<br/><strong>Weight: </strong>Approx. 19 g<br/><strong>Dimensions: </strong>250 × 17 × 8 mm (L×W×H)<br/><strong>Operating Pressure Range: </strong>860 hPa – 1060 hPa</p>
+</div>
+<p
+  class="caption-with-letter-spacing caption-with-letter-spacing--large always-display"
+  style="
+    margin-top: 3.0rem;
+    margin-bottom: 0.9rem;
+  "
+>
+  Warranty &amp; Support
+</p>
+<style>
+  .rich-text-block-AV0xsNW9MZXEvd1BHb__text_yHrrNb p {
+    font-size: 1.4rem;
+  }
+</style>
+<div
+  class="
+    rich-text-block rich-text-block-AV0xsNW9MZXEvd1BHb__text_yHrrNb rte
+    always-display
+  "
+  style="
+    margin-top: 0.9rem;
+    margin-bottom: 1.5rem;
+  "
+>
+  <p>Rise provides a <strong>2-year warranty</strong> for the Rise Alarm Band. For help with a warranty claim, please contact our team at <strong>support@risebands.com</strong>.</p><p>Try the Rise Alarm Band completely risk-free for <strong>100 days</strong>. If you’re not satisfied for any reason within that time, you can return it for a full refund. To initiate a return, simply reach out to our support team with your order number. Please note that return shipping costs are the responsibility of the customer.</p><p>If you have questions, need troubleshooting help, or wish to start a warranty or return request, please contact us at:<br/>📧 support@risebands.com<br/>🌐 risebands.com/pages/contact</p>
+</div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+    b:X
+10:X
+10:C
+0:{"buildId":"XMZb8cPPoD5Q0o1X5E-Wz","data":[{"rsc":["$","$1","c",{"children":[[false,["$","div",null,{"id":"page-instructions","className":"theme-html","style":{"display":"contents"},"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"],["$L4","$L5","$L6","$L7","$L8"],"$L9"]}],"isPartial":"$@a","staleTime":"$b","varyParams":null},{"rsc":"$Lc","isPartial":"$@d","staleTime":"$b","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$b","varyParams":"$10"},{"rsc":"$L11","isPartial":"$@12","staleTime":"$b","varyParams":"$10"}],"isUpgradeableISRFallback":false,"a":"$@13","rootVaryParams":null,"needsRuntimeRequest":"$@14"}
+15:I[28645,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js","/risebands-demo/_next/static/chunks/3g9dxv0t9i_fx.js","/risebands-demo/_next/static/chunks/30jasthx6vp21.js"],"ContentBehaviors"]
+16:I[97367,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"ViewportBoundary"]
+1a:I[97367,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"MetadataBoundary"]
+1b:I[27201,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"IconMark"]
+1c:I[39756,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"default"]
+1d:I[37457,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"default"]
+:HL["/risebands-demo/_next/static/chunks/02-v_vm0-yl-h.css","style"]
+:HL["/risebands-demo/_next/static/chunks/0s994-j0_-25s.css","style"]
+:HL["/risebands-demo/_next/static/chunks/1eua89oqy7igh.css","style"]
+3:["$","$L15",null,{"rootId":"page-instructions"}]
+4:["$","link","0",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/02-v_vm0-yl-h.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/0s994-j0_-25s.css","precedence":"next"}]
+6:["$","link","2",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/1eua89oqy7igh.css","precedence":"next"}]
+7:["$","script","script-0",{"src":"/risebands-demo/_next/static/chunks/3g9dxv0t9i_fx.js","async":true}]
+8:["$","script","script-1",{"src":"/risebands-demo/_next/static/chunks/30jasthx6vp21.js","async":true}]
+9:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+c:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Instructions – RISE"}],["$","meta","1",{"name":"description","content":"RISE Band – silent vibrating alarm for Deaf & Hard of Hearing people and deep sleepers. Front-end recreation (portfolio demo)."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/risebands-demo/icon.png?icon.1bupss4yokqdv.png","sizes":"64x64","type":"image/png"}],["$","$L1b","4",{}]]}]}]}],null]}]
+e:["$","$1","c",{"children":[null,["$","$L1c",null,{"parallelRouterKey":"children","template":["$","$L1d",null,{}]}]]}]
+11:["$","$1","c",{"children":[null,["$","$L1c",null,{"parallelRouterKey":"children","template":["$","$L1d",null,{}]}]]}]
+14:true
+18:null
+b:300
+b:C
+13:0
+d:"$undefined"
+f:"$undefined"
+12:"$undefined"
+a:"$undefined"

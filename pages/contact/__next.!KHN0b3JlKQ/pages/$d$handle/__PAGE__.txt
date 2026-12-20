@@ -1,0 +1,215 @@
+1:"$Sreact.fragment"
+2:T1f90,
+      <section id="shopify-section-template--32421931811148__contact_form_U9ptC4" class="shopify-section section"><style data-shopify>.section-template--32421931811148__contact_form_U9ptC4-padding {
+    padding-top: 27px;
+    padding-bottom: 27px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-template--32421931811148__contact_form_U9ptC4-padding {
+      padding-top: 36px;
+      padding-bottom: 36px;
+    }
+  }
+  #ContactForm-template--32421931811148__contact_form_U9ptC4 .contact-from__errors-container,
+  #ContactForm-template--32421931811148__contact_form_U9ptC4 .contact__field-error {
+    --color-foreground: 255, 0, 0;
+    color: rgb(var(--color-foreground));
+  }
+  #ContactForm-template--32421931811148__contact_form_U9ptC4 .contact-from__success-container {
+    --color-foreground: 40, 193, 0;
+    color: rgb(var(--color-foreground));
+  }
+  .color-scheme-template--32421931811148__contact_form_U9ptC4.color-custom {
+    --color-background: 255, 255, 255;
+    --gradient-background: #ffffff;
+    --color-foreground: 46, 42, 57;
+    --color-button: 221, 29, 29;
+    --color-button-text: 255, 255, 255;
+  }
+</style><div class="color-scheme-template--32421931811148__contact_form_U9ptC4 color-background-1 gradient content-for-grouping animate-section animate--hidden always-display">
+  <contact-form
+    class="contact page-width page-width--narrow section-template--32421931811148__contact_form_U9ptC4-padding display-block"
+    id="ContactForm-template--32421931811148__contact_form_U9ptC4"
+  >
+<h2
+  class="
+    title title-wrapper--no-top-margin
+    heading heading-template--32421931811148__contact_form_U9ptC4 center
+      animate-item animate-item--child index-0
+    h1  
+      title-with-highlight-1--color
+      title-with-highlight-2--italic
+  "
+  style="
+      --hightlight-1--color:#6D388B;
+    --hightlight-1--underline-thickness:2px;
+    --hightlight-2--underline-thickness:2px;
+  "
+  role="region"
+  aria-label="Get in touch"
+>
+  Get in touch
+</h2>
+<form method="post" action="/risebands-demo/contact#ContactForm" id="ContactForm" accept-charset="UTF-8" class="isolate animate-item animate-item--child index-1" novalidate="novalidate"><input type="hidden" name="form_type" value="contact" /><input type="hidden" name="utf8" value="✓" />
+                <div class="contact__fields">
+                <div class="field-wrapper" data-required="false">
+                  <div class="field">
+                    <input
+                      class="field__input"
+                      type="text"
+                      id="ContactForm-field_row_B7EVcM-input1"
+                        name="contact[Name]"
+                        autocomplete="name"
+                      placeholder="Name"
+                    >
+                    <label class="field__label" for="ContactForm-field_row_B7EVcM-input1">Name</label>
+                  </div>
+                  <small class="contact__field-error field-wrapper__error-msg hidden">
+                    <span class="visually-hidden">Error</span>
+                    <span class="form__message">
+                      This field is required
+                    </span>
+                  </small>
+                </div>
+                <div class="field-wrapper" data-required="true">
+                  <div class="field">
+                    <input
+                      class="field__input"
+                      type="email"
+                      id="ContactForm-field_row_B7EVcM-input2"
+                        name="contact[email]"
+                        autocomplete="email"
+                        autocapitalize="off"
+                        spellcheck="false"
+                        aria-required="true"
+                      placeholder="Email"
+                    >
+                    <label class="field__label" for="ContactForm-field_row_B7EVcM-input2">Email</label>
+                  </div>
+                  <small class="contact__field-error field-wrapper__error-msg hidden">
+                    <span class="visually-hidden">Error</span>
+                    <span class="form__message">
+                      This field is required
+                    </span>
+                  </small>
+                </div>
+                </div>
+                <div class="field-wrapper" data-required="false">
+                  <div class="field">
+                    <input
+                      class="field__input"
+                      type="tel"
+                      id="ContactForm-field_row_HX8WGh-input1"
+                        name="contact[Phone number]"
+                        autocomplete="tel"
+                        pattern="[0-9\-]*"
+                      placeholder="Phone number"
+                    >
+                    <label class="field__label" for="ContactForm-field_row_HX8WGh-input1">Phone number</label>
+                  </div>
+                  <small class="contact__field-error field-wrapper__error-msg hidden">
+                    <span class="visually-hidden">Error</span>
+                    <span class="form__message">
+                      This field is required
+                    </span>
+                  </small>
+                </div>
+              <div
+                class="field-wrapper"
+              >
+                <div class="field">
+                  <textarea
+                    rows="10"
+                    id="ContactForm-textarea_trVaGc-textarea"
+                    class="text-area field__input"
+                    name="contact[Comment]"
+                    placeholder="Comment"
+                  ></textarea>
+                  <label class="form__label field__label" for="ContactForm-textarea_trVaGc-textarea">
+                    Comment
+                  </label>
+                </div>
+                <small class="contact__field-error field-wrapper__error-msg hidden">
+                  <span class="visually-hidden">Error</span>
+                  <span class="form__message">
+                    This field is required
+                  </span>
+                </small>
+              </div>
+      <div
+        class="tnc-checkbox-warning tnc-checkbox-warning-template--32421931811148__contact_form_U9ptC4 tnc-checkbox-warning--above-button-template--32421931811148__contact_form_U9ptC4 hidden"
+        style="margin-bottom: 0.6em;"
+      ></div>
+      <div class="contact__button">
+        <button
+          id="SubmitBtn-template--32421931811148__contact_form_U9ptC4"
+          type="submit"
+          class="button button--full-width"
+        >
+          Send
+          <div class="loading-overlay__spinner hidden">
+            <svg
+              aria-hidden="true"
+              focusable="false"
+              class="spinner"
+              viewBox="0 0 66 66"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <circle class="path" fill="none" stroke-width="6" cx="33" cy="33" r="30"></circle>
+            </svg>
+          </div>
+        </button>
+      </div>
+      <div
+        class="tnc-checkbox-warning tnc-checkbox-warning-template--32421931811148__contact_form_U9ptC4 tnc-checkbox-warning--under-button-template--32421931811148__contact_form_U9ptC4 hidden"
+        style="margin-top: 0.6em;"
+      ></div></form></contact-form>
+</div>
+</section><section id="shopify-section-template--32421931811148__custom_liquid_4pKGfY" class="shopify-section section"><style data-shopify>.section-template--32421931811148__custom_liquid_4pKGfY-padding {
+    padding-top: calc(0px * 0.75);
+    padding-bottom: calc(0px  * 0.75);
+  }
+  @media screen and (min-width: 750px) {
+    .section-template--32421931811148__custom_liquid_4pKGfY-padding {
+      padding-top: 0px;
+      padding-bottom: 0px;
+    }
+  }</style><div class="color-background-1 gradient content-for-grouping always-display">
+  <div class="section-template--32421931811148__custom_liquid_4pKGfY-padding">
+  </div>
+</div>
+</section>
+    b:X
+10:X
+10:C
+0:{"buildId":"XMZb8cPPoD5Q0o1X5E-Wz","data":[{"rsc":["$","$1","c",{"children":[[false,["$","div",null,{"id":"page-contact","className":"theme-html","style":{"display":"contents"},"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"],["$L4","$L5","$L6","$L7","$L8"],"$L9"]}],"isPartial":"$@a","staleTime":"$b","varyParams":null},{"rsc":"$Lc","isPartial":"$@d","staleTime":"$b","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$b","varyParams":"$10"},{"rsc":"$L11","isPartial":"$@12","staleTime":"$b","varyParams":"$10"}],"isUpgradeableISRFallback":false,"a":"$@13","rootVaryParams":null,"needsRuntimeRequest":"$@14"}
+15:I[28645,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js","/risebands-demo/_next/static/chunks/3g9dxv0t9i_fx.js","/risebands-demo/_next/static/chunks/30jasthx6vp21.js"],"ContentBehaviors"]
+16:I[97367,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"ViewportBoundary"]
+1a:I[97367,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"MetadataBoundary"]
+1b:I[27201,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"IconMark"]
+1c:I[39756,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"default"]
+1d:I[37457,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"default"]
+:HL["/risebands-demo/_next/static/chunks/02-v_vm0-yl-h.css","style"]
+:HL["/risebands-demo/_next/static/chunks/0s994-j0_-25s.css","style"]
+:HL["/risebands-demo/_next/static/chunks/1eua89oqy7igh.css","style"]
+3:["$","$L15",null,{"rootId":"page-contact"}]
+4:["$","link","0",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/02-v_vm0-yl-h.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/0s994-j0_-25s.css","precedence":"next"}]
+6:["$","link","2",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/1eua89oqy7igh.css","precedence":"next"}]
+7:["$","script","script-0",{"src":"/risebands-demo/_next/static/chunks/3g9dxv0t9i_fx.js","async":true}]
+8:["$","script","script-1",{"src":"/risebands-demo/_next/static/chunks/30jasthx6vp21.js","async":true}]
+9:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+c:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Contact – RISE"}],["$","meta","1",{"name":"description","content":"RISE Band – silent vibrating alarm for Deaf & Hard of Hearing people and deep sleepers. Front-end recreation (portfolio demo)."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/risebands-demo/icon.png?icon.1bupss4yokqdv.png","sizes":"64x64","type":"image/png"}],["$","$L1b","4",{}]]}]}]}],null]}]
+e:["$","$1","c",{"children":[null,["$","$L1c",null,{"parallelRouterKey":"children","template":["$","$L1d",null,{}]}]]}]
+11:["$","$1","c",{"children":[null,["$","$L1c",null,{"parallelRouterKey":"children","template":["$","$L1d",null,{}]}]]}]
+14:true
+18:null
+b:300
+b:C
+13:0
+d:"$undefined"
+f:"$undefined"
+12:"$undefined"
+a:"$undefined"

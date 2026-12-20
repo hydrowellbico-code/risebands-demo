@@ -1,0 +1,328 @@
+1:"$Sreact.fragment"
+2:I[46207,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"CartProvider"]
+3:I[39756,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"default"]
+4:I[37457,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"default"]
+5:I[1857,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js"],"ShellProvider"]
+17:I[68027,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"default",1]
+:HL["/risebands-demo/_next/static/chunks/3rhvbs-5ubd8s.css","style"]
+:HL["/risebands-demo/_next/static/chunks/0drkrtdp1pgum.css","style"]
+:HL["/risebands-demo/_next/static/chunks/3iu7fv-um8_xk.css","style"]
+:HL["/risebands-demo/_next/static/chunks/2twdaanc1c4wt.css","style"]
+:HL["/risebands-demo/_next/static/chunks/02-v_vm0-yl-h.css","style"]
+:HL["/risebands-demo/_next/static/chunks/0s994-j0_-25s.css","style"]
+:HL["/risebands-demo/_next/static/chunks/1eua89oqy7igh.css","style"]
+15:X
+0:{"P":null,"c":["","pages","terms-of-service",""],"q":"","i":false,"f":[[["",{"children":["(store)",{"children":["pages",{"children":[["handle","terms-of-service","d",["general-listicle","listicle-v1","listicle-v3","listicle-v4","listicle-v5","listicle-v6"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/3rhvbs-5ubd8s.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/0drkrtdp1pgum.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/3iu7fv-um8_xk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"className":"gradient link-btns--glow action-btns--center","children":[["$","div",null,{"role":"note","translate":"no","style":{"position":"relative","zIndex":50,"display":"flex","flexWrap":"wrap","justifyContent":"center","alignItems":"center","gap":"0.35rem 1rem","padding":"6px 12px","background":"#111","color":"#f5f0e8","font":"500 12px/1.4 system-ui, -apple-system, Segoe UI, sans-serif","textAlign":"center","letterSpacing":0,"textTransform":"none"},"children":[["$","span",null,{"children":"Reproduction réalisée pour mon portfolio — ce n'est pas le site officiel de la marque. Aucun achat possible."}],["$","a",null,{"href":"https://github.com/hydrowellbico-code/risebands-demo","target":"_blank","rel":"noopener","style":{"color":"inherit","textDecoration":"underline"},"children":"Voir le code"}],["$","a",null,{"href":"https://hydrowellbico-code.github.io/","style":{"color":"inherit","textDecoration":"underline"},"children":"← Portfolio"}]]}],["$","$L2",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L5",null,{"children":[["$","a",null,{"className":"skip-to-content-link button visually-hidden","href":"#MainContent","children":"Skip to content"}],["$","div",null,{"id":"shopify-section-sections--32421932630348__1766874332c3f30598","className":"shopify-section shopify-section-group-header-group","children":["$","ticker-bar-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb",null,{"className":"ai-ticker-bar-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":["$","div",null,{"className":"ai-ticker-bar-wrapper-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":[["$","div","0",{"className":"ai-ticker-bar-content-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","aria-hidden":"$undefined","children":[["$","span","Proudly Supporting Deaf Charities",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"Proudly Supporting Deaf Charities"}],["$","span","100-Night Risk-Free Trial",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"100-Night Risk-Free Trial"}],["$","span","50,267+ Deaf & HoH Customers",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"50,267+ Deaf & HoH Customers"}]]}],["$","div","1",{"className":"ai-ticker-bar-content-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","aria-hidden":"true","children":[["$","span","Proudly Supporting Deaf Charities",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"Proudly Supporting Deaf Charities"}],["$","span","100-Night Risk-Free Trial",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"100-Night Risk-Free Trial"}],["$","span","50,267+ Deaf & HoH Customers",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"50,267+ Deaf & HoH Customers"}]]}],["$","div","2",{"className":"ai-ticker-bar-content-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","aria-hidden":"true","children":[["$","span","Proudly Supporting Deaf Charities",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"Proudly Supporting Deaf Charities"}],"$L6","$L7"]}],"$L8"]}]}]}],"$L9","$La","$Lb","$Lc","$Ld","$Le","$Lf"]}],["$L10"]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]}]]}],{"children":["$L11",{"children":["$L12",{"children":["$L13",{"children":["$L14",{},null,false,null]},null,false,"$15"]},null,false,"$15"]},null,false,null]},null,false,null],"$L16",false]],"m":"$undefined","G":["$17",["$L18","$L19","$L1a"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"XMZb8cPPoD5Q0o1X5E-Wz"}
+1b:I[47048,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js"],"Header"]
+1c:I[85777,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js"],"CartDrawer"]
+1f:I[58721,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js"],"ScrollToTop"]
+20:I[25204,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js"],"Footer"]
+21:I[52801,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js"],"PromoPopup"]
+29:I[97367,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"OutletBoundary"]
+2a:"$Sreact.suspense"
+2c:I[97367,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"ViewportBoundary"]
+2e:I[97367,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"MetadataBoundary"]
+6:["$","span","100-Night Risk-Free Trial",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"100-Night Risk-Free Trial"}]
+7:["$","span","50,267+ Deaf & HoH Customers",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"50,267+ Deaf & HoH Customers"}]
+8:["$","div","3",{"className":"ai-ticker-bar-content-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","aria-hidden":"true","children":[["$","span","Proudly Supporting Deaf Charities",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"Proudly Supporting Deaf Charities"}],["$","span","100-Night Risk-Free Trial",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"100-Night Risk-Free Trial"}],["$","span","50,267+ Deaf & HoH Customers",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"50,267+ Deaf & HoH Customers"}]]}]
+9:["$","$L1b",null,{}]
+a:["$","$L1c",null,{}]
+1d:Te04,
+      <div id="shopify-section-template--32421931024716__main" class="shopify-section"><style type="text/css">
+  .template-404 .title + * {
+    margin-top: 1rem;
+  }
+  @media screen and (min-width: 750px) {
+    .template-404 .title + * {
+      margin-top: 2rem;
+    }
+  }
+</style>
+<div class="template-404 page-width page-margin center">
+  <p>
+    404
+  </p>
+  <h1 class="title">
+    Page not found
+  </h1>
+  <a href="/risebands-demo/collections/all" class="button">
+    Continue shopping
+  </a>
+</div>
+</div><section id="shopify-section-template--32421931024716__newsletter" class="shopify-section section"><style data-shopify>.section-template--32421931024716__newsletter-padding {
+    padding-top: 51px;
+    padding-bottom: 39px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-template--32421931024716__newsletter-padding {
+      padding-top: 68px;
+      padding-bottom: 52px;
+    }
+  }
+  .color-scheme-template--32421931024716__newsletter.color-custom {
+    --color-background: 255, 255, 255;
+    --gradient-background: #FFFFFF;
+    --color-foreground: 46, 42, 57;
+    --color-button: 221, 29, 29;
+    --color-button-text: 255, 255, 255;
+  }
+</style><div class="newsletter center  content-for-grouping animate-section animate--hidden always-display">
+  <div class="newsletter__wrapper color-scheme-template--32421931024716__newsletter color-background-2 gradient content-container isolate content-container--full-width section-template--32421931024716__newsletter-padding"><h2
+            class="h1 title-with-highlight animate-item animate-item--child"
+            style="--hightlight-color:#6D388B;--index:1;"
+          >
+            Subscribe to our emails
+          </h2><div
+            class="newsletter__subheading rte animate-item animate-item--child"
+            style="--index:2;"
+          >
+            <p>Join our email list for exclusive offers and the latest news. </p>
+          </div><div
+            class="animate-item animate-item--child"
+            style="--index:3;"
+          >
+            <form method="post" action="/risebands-demo/contact#contact_form" id="contact_form" accept-charset="UTF-8" class="newsletter-form"><input type="hidden" name="form_type" value="customer" /><input type="hidden" name="utf8" value="✓" />
+              <input type="hidden" name="contact[tags]" value="newsletter">
+              <div class="newsletter-form__field-wrapper">
+                <div class="field">
+                  <input
+                    id="NewsletterForm--template--32421931024716__newsletter"
+                    type="email"
+                    name="contact[email]"
+                    class="field__input"
+                    value=""
+                    aria-required="true"
+                    autocorrect="off"
+                    autocapitalize="off"
+                    autocomplete="email"
+                    placeholder="Email"
+                    required
+                  >
+                  <label class="field__label" for="NewsletterForm--template--32421931024716__newsletter">
+                    Email
+                  </label>
+                </div>
+                  <button
+                    type="submit"
+                    class="button newsletter__solid-btn button--full-width"
+                    name="commit"
+                    id="Subscribe"
+                    aria-label="Subscribe"
+                  >
+                    Sign up
+                  </button>
+</div></form>
+          </div></div>
+</div>
+</section>
+    b:["$","main",null,{"id":"MainContent","className":"content-for-layout focus-none","role":"main","tabIndex":-1,"children":[["$","title",null,{"children":"404 Not Found – RISE"}],[false,["$","div",null,{"id":"not-found","className":"theme-html","style":{"display":"contents"},"dangerouslySetInnerHTML":{"__html":"$1d"}}],"$L1e"]]}]
+c:["$","div",null,{"id":"shopify-section-promo-popup","className":"shopify-section"}]
+d:["$","$L1f",null,{}]
+e:["$","$L20",null,{}]
+f:["$","$L21",null,{}]
+10:["$","link","0",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/2twdaanc1c4wt.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+22:Te04,
+      <div id="shopify-section-template--32421931024716__main" class="shopify-section"><style type="text/css">
+  .template-404 .title + * {
+    margin-top: 1rem;
+  }
+  @media screen and (min-width: 750px) {
+    .template-404 .title + * {
+      margin-top: 2rem;
+    }
+  }
+</style>
+<div class="template-404 page-width page-margin center">
+  <p>
+    404
+  </p>
+  <h1 class="title">
+    Page not found
+  </h1>
+  <a href="/risebands-demo/collections/all" class="button">
+    Continue shopping
+  </a>
+</div>
+</div><section id="shopify-section-template--32421931024716__newsletter" class="shopify-section section"><style data-shopify>.section-template--32421931024716__newsletter-padding {
+    padding-top: 51px;
+    padding-bottom: 39px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-template--32421931024716__newsletter-padding {
+      padding-top: 68px;
+      padding-bottom: 52px;
+    }
+  }
+  .color-scheme-template--32421931024716__newsletter.color-custom {
+    --color-background: 255, 255, 255;
+    --gradient-background: #FFFFFF;
+    --color-foreground: 46, 42, 57;
+    --color-button: 221, 29, 29;
+    --color-button-text: 255, 255, 255;
+  }
+</style><div class="newsletter center  content-for-grouping animate-section animate--hidden always-display">
+  <div class="newsletter__wrapper color-scheme-template--32421931024716__newsletter color-background-2 gradient content-container isolate content-container--full-width section-template--32421931024716__newsletter-padding"><h2
+            class="h1 title-with-highlight animate-item animate-item--child"
+            style="--hightlight-color:#6D388B;--index:1;"
+          >
+            Subscribe to our emails
+          </h2><div
+            class="newsletter__subheading rte animate-item animate-item--child"
+            style="--index:2;"
+          >
+            <p>Join our email list for exclusive offers and the latest news. </p>
+          </div><div
+            class="animate-item animate-item--child"
+            style="--index:3;"
+          >
+            <form method="post" action="/risebands-demo/contact#contact_form" id="contact_form" accept-charset="UTF-8" class="newsletter-form"><input type="hidden" name="form_type" value="customer" /><input type="hidden" name="utf8" value="✓" />
+              <input type="hidden" name="contact[tags]" value="newsletter">
+              <div class="newsletter-form__field-wrapper">
+                <div class="field">
+                  <input
+                    id="NewsletterForm--template--32421931024716__newsletter"
+                    type="email"
+                    name="contact[email]"
+                    class="field__input"
+                    value=""
+                    aria-required="true"
+                    autocorrect="off"
+                    autocapitalize="off"
+                    autocomplete="email"
+                    placeholder="Email"
+                    required
+                  >
+                  <label class="field__label" for="NewsletterForm--template--32421931024716__newsletter">
+                    Email
+                  </label>
+                </div>
+                  <button
+                    type="submit"
+                    class="button newsletter__solid-btn button--full-width"
+                    name="commit"
+                    id="Subscribe"
+                    aria-label="Subscribe"
+                  >
+                    Sign up
+                  </button>
+</div></form>
+          </div></div>
+</div>
+</section>
+    11:["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/2twdaanc1c4wt.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js","async":true,"nonce":"$undefined"}]],["$","$L5",null,{"children":[["$","a",null,{"className":"skip-to-content-link button visually-hidden","href":"#MainContent","children":"Skip to content"}],["$","div",null,{"id":"shopify-section-sections--32421932630348__1766874332c3f30598","className":"shopify-section shopify-section-group-header-group","children":["$","ticker-bar-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb",null,{"className":"ai-ticker-bar-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":["$","div",null,{"className":"ai-ticker-bar-wrapper-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":[["$","div","0",{"className":"ai-ticker-bar-content-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","aria-hidden":"$undefined","children":[["$","span","Proudly Supporting Deaf Charities",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"Proudly Supporting Deaf Charities"}],["$","span","100-Night Risk-Free Trial",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"100-Night Risk-Free Trial"}],["$","span","50,267+ Deaf & HoH Customers",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"50,267+ Deaf & HoH Customers"}]]}],["$","div","1",{"className":"ai-ticker-bar-content-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","aria-hidden":"true","children":[["$","span","Proudly Supporting Deaf Charities",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"Proudly Supporting Deaf Charities"}],["$","span","100-Night Risk-Free Trial",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"100-Night Risk-Free Trial"}],["$","span","50,267+ Deaf & HoH Customers",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"50,267+ Deaf & HoH Customers"}]]}],["$","div","2",{"className":"ai-ticker-bar-content-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","aria-hidden":"true","children":[["$","span","Proudly Supporting Deaf Charities",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"Proudly Supporting Deaf Charities"}],["$","span","100-Night Risk-Free Trial",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"100-Night Risk-Free Trial"}],["$","span","50,267+ Deaf & HoH Customers",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"50,267+ Deaf & HoH Customers"}]]}],["$","div","3",{"className":"ai-ticker-bar-content-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","aria-hidden":"true","children":[["$","span","Proudly Supporting Deaf Charities",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"Proudly Supporting Deaf Charities"}],["$","span","100-Night Risk-Free Trial",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"100-Night Risk-Free Trial"}],["$","span","50,267+ Deaf & HoH Customers",{"className":"ai-ticker-bar-message-av2zobgpezgo5lzq1naigenblock8e0ab549xnzzb","children":"50,267+ Deaf & HoH Customers"}]]}]]}]}]}],["$","$L1b",null,{}],["$","$L1c",null,{}],["$","main",null,{"id":"MainContent","className":"content-for-layout focus-none","role":"main","tabIndex":-1,"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404 Not Found – RISE"}],[false,["$","div",null,{"id":"not-found","className":"theme-html","style":{"display":"contents"},"dangerouslySetInnerHTML":{"__html":"$22"}}],"$L23"]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],"$L24","$L25","$L26","$L27"]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+13:["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+14:["$","$1","c",{"children":["$L28",[["$","link","0",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/02-v_vm0-yl-h.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/0s994-j0_-25s.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/1eua89oqy7igh.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/risebands-demo/_next/static/chunks/3g9dxv0t9i_fx.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/risebands-demo/_next/static/chunks/30jasthx6vp21.js","async":true,"nonce":"$undefined"}]],["$","$L29",null,{"children":["$","$2a",null,{"name":"Next.MetadataOutlet","children":"$@2b"}]}]]}]
+16:["$","$1","h",{"children":[null,["$","$L2c",null,{"children":"$L2d"}],["$","div",null,{"hidden":true,"children":["$","$L2e",null,{"children":["$","$2a",null,{"name":"Next.Metadata","children":"$L2f"}]}]}],null]}]
+18:["$","link","0",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/3rhvbs-5ubd8s.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+19:["$","link","1",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/0drkrtdp1pgum.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+1a:["$","link","2",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/3iu7fv-um8_xk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+30:I[28645,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js","/risebands-demo/_next/static/chunks/3g9dxv0t9i_fx.js","/risebands-demo/_next/static/chunks/30jasthx6vp21.js"],"ContentBehaviors"]
+15:C
+1e:["$","$L30",null,{"rootId":"not-found"}]
+23:["$","$L30",null,{"rootId":"not-found"}]
+24:["$","div",null,{"id":"shopify-section-promo-popup","className":"shopify-section"}]
+25:["$","$L1f",null,{}]
+26:["$","$L20",null,{}]
+27:["$","$L21",null,{}]
+31:T5ecf,
+      <section id="shopify-section-template--32421932106060__main" class="shopify-section section"><style data-shopify>.section-template--32421932106060__main-padding {
+    padding-top: 27px;
+    padding-bottom: 27px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-template--32421932106060__main-padding {
+      padding-top: 36px;
+      padding-bottom: 36px;
+    }
+  }</style><div class="page-width page-width--narrow section-template--32421932106060__main-padding">
+  <h1 class="main-page-title page-title h0">
+    Terms of Service
+  </h1>
+  <div class="rte">
+    <p data-start="159" data-end="171" class=""><strong data-start="159" data-end="171">OVERVIEW</strong></p>
+<p data-start="173" data-end="496" class="">This website is operated by RISE. Throughout the site, the terms “we,” “us,” and “our” refer to RISE. RISE offers this website, including all information, tools, and services available from this site to you, the user, conditioned upon your acceptance of all terms, conditions, policies, and notices stated here.</p>
+<p data-start="498" data-end="957" class="">By visiting our site and/or purchasing something from us, you engage in our “Service” and agree to be bound by the following terms and conditions (“Terms of Service,” “Terms”), including those additional terms and conditions and policies referenced herein and/or available by hyperlink. These Terms of Service apply to all users of the site, including, without limitation, users who are browsers, vendors, customers, merchants, and/or contributors of content.</p>
+<p data-start="959" data-end="1373" class="">Please read these Terms of Service carefully before accessing or using our website. By accessing or using any part of the site, you agree to be bound by these Terms of Service. If you do not agree to all the terms and conditions of this agreement, then you may not access the website or use any services. If these Terms of Service are considered an offer, acceptance is expressly limited to these Terms of Service.</p>
+<p data-start="1375" data-end="1896" class="">Any new features or tools added to the current store shall also be subject to the Terms of Service. You can review the most current version of the Terms of Service at any time on this page. We reserve the right to update, change, or replace any part of these Terms of Service by posting updates and/or changes to our website. It is your responsibility to check this page periodically for changes. Your continued use of or access to the website following the posting of any changes constitutes acceptance of those changes.</p>
+<p data-start="1898" data-end="2042" class="">Our store is hosted on Shopify Inc. They provide us with the online e-commerce platform that allows us to sell our products and services to you.</p>
+<p data-start="2044" data-end="2078" class=""><strong data-start="2044" data-end="2078">SECTION 1 - ONLINE STORE TERMS</strong></p>
+<p data-start="2080" data-end="2380" class="">By agreeing to these Terms of Service, you represent that you are at least the age of majority in your state or province of residence, or that you are the age of majority in your state or province of residence and you have given us your consent to allow any of your minor dependents to use this site.</p>
+<p data-start="2382" data-end="2576" class="">You may not use our products for any illegal or unauthorized purpose, nor may you, in the use of the Service, violate any laws in your jurisdiction (including but not limited to copyright laws).</p>
+<p data-start="2578" data-end="2657" class="">You must not transmit any worms or viruses or any code of a destructive nature.</p>
+<p data-start="2659" data-end="2758" class="">A breach or violation of any of the Terms will result in an immediate termination of your Services.</p>
+<p data-start="2760" data-end="2794" class=""><strong data-start="2760" data-end="2794">SECTION 2 - GENERAL CONDITIONS</strong></p>
+<p data-start="2796" data-end="2872" class="">We reserve the right to refuse service to anyone for any reason at any time.</p>
+<p data-start="2874" data-end="3202" class="">You understand that your content (not including credit card information) may be transferred unencrypted and involve (a) transmissions over various networks and (b) changes to conform and adapt to technical requirements of connecting networks or devices. Credit card information is always encrypted during transfer over networks.</p>
+<p data-start="3204" data-end="3456" class="">You agree not to reproduce, duplicate, copy, sell, resell, or exploit any portion of the Service, use of the Service, or access to the Service or any contact on the website through which the service is provided without express written permission by us.</p>
+<p data-start="3458" data-end="3579" class="">The headings used in this agreement are included for convenience only and will not limit or otherwise affect these Terms.</p>
+<p data-start="3581" data-end="3650" class=""><strong data-start="3581" data-end="3650">SECTION 3 - ACCURACY, COMPLETENESS, AND TIMELINESS OF INFORMATION</strong></p>
+<p data-start="3652" data-end="4060" class="">We are not responsible if information made available on this site is not accurate, complete, or current. The material on this site is provided for general information only and should not be relied upon or used as the sole basis for making decisions without consulting primary, more accurate, more complete, or more timely sources of information. Any reliance on the material on this site is at your own risk.</p>
+<p data-start="4062" data-end="4416" class="">This site may contain certain historical information. Historical information, necessarily, is not current and is provided for your reference only. We reserve the right to modify the contents of this site at any time, but we have no obligation to update any information on our site. You agree that it is your responsibility to monitor changes to our site.</p>
+<p data-start="4418" data-end="4473" class=""><strong data-start="4418" data-end="4473">SECTION 4 - MODIFICATIONS TO THE SERVICE AND PRICES</strong></p>
+<p data-start="4475" data-end="4536" class="">Prices for our products are subject to change without notice.</p>
+<p data-start="4538" data-end="4656" class="">We reserve the right at any time to modify or discontinue the Service (or any part or content thereof) without notice.</p>
+<p data-start="4658" data-end="4788" class="">We shall not be liable to you or any third party for any modification, price change, suspension, or discontinuance of the Service.</p>
+<p data-start="4790" data-end="4842" class=""><strong data-start="4790" data-end="4842">SECTION 5 - PRODUCTS OR SERVICES (IF APPLICABLE)</strong></p>
+<p data-start="4844" data-end="5059" class="">Certain products or services may be available exclusively online through the website. These products or services may have limited quantities and are subject to return or exchange only according to our Return Policy.</p>
+<p data-start="5061" data-end="5275" class="">We have made every effort to display as accurately as possible the colors and images of our products that appear in the store. We cannot guarantee that your computer monitor’s display of any color will be accurate.</p>
+<p data-start="5277" data-end="5822" class="">We reserve the right, but are not obligated, to limit the sales of our products or Services to any person, geographic region, or jurisdiction. We may exercise this right on a case-by-case basis. We reserve the right to limit the quantities of any products or services that we offer. All descriptions of products or product pricing are subject to change at any time without notice at our sole discretion. We reserve the right to discontinue any product at any time. Any offer for any product or service made on this site is void where prohibited.</p>
+<p data-start="5824" data-end="6027" class="">We do not warrant that the quality of any products, services, information, or other material purchased or obtained by you will meet your expectations, or that any errors in the Service will be corrected.</p>
+<p data-start="6029" data-end="6088" class=""><strong data-start="6029" data-end="6088">SECTION 6 - ACCURACY OF BILLING AND ACCOUNT INFORMATION</strong></p>
+<p data-start="6090" data-end="6756" class="">We reserve the right to refuse any order you place with us. We may, at our sole discretion, limit or cancel quantities purchased per person, per household, or per order. These restrictions may include orders placed by or under the same customer account, the same credit card, and/or orders that use the same billing and/or shipping address. In the event that we make a change to or cancel an order, we may attempt to notify you by contacting the e-mail and/or billing address/phone number provided at the time the order was made. We reserve the right to limit or prohibit orders that, in our sole judgment, appear to be placed by dealers, resellers, or distributors.</p>
+<p data-start="6758" data-end="7089" class="">You agree to provide current, complete, and accurate purchase and account information for all purchases made at our store. You agree to promptly update your account and other information, including your email address and credit card numbers and expiration dates, so that we can complete your transactions and contact you as needed.</p>
+<p data-start="7091" data-end="7141" class="">For more detail, please review our Returns Policy.</p>
+<p data-start="7143" data-end="7173" class=""><strong data-start="7143" data-end="7173">SECTION 7 - OPTIONAL TOOLS</strong></p>
+<p data-start="7175" data-end="7288" class="">We may provide you with access to third-party tools over which we neither monitor nor have any control nor input.</p>
+<p data-start="7290" data-end="7581" class="">You acknowledge and agree that we provide access to such tools “as is” and “as available” without any warranties, representations, or conditions of any kind and without any endorsement. We shall have no liability whatsoever arising from or relating to your use of optional third-party tools.</p>
+<p data-start="7583" data-end="7828" class="">Any use by you of optional tools offered through the site is entirely at your own risk and discretion, and you should ensure that you are familiar with and approve of the terms on which tools are provided by the relevant third-party provider(s).</p>
+<p data-start="7830" data-end="8047" class="">We may also, in the future, offer new services and/or features through the website (including the release of new tools and resources). Such new features and/or services shall also be subject to these Terms of Service.</p>
+<p data-start="8049" data-end="8082" class=""><strong data-start="8049" data-end="8082">SECTION 8 - THIRD-PARTY LINKS</strong></p>
+<p data-start="8084" data-end="8191" class="">Certain content, products, and services available via our Service may include materials from third parties.</p>
+<p data-start="8193" data-end="8554" class="">Third-party links on this site may direct you to third-party websites that are not affiliated with us. We are not responsible for examining or evaluating the content or accuracy, and we do not warrant and will not have any liability or responsibility for any third-party materials or websites, or for any other materials, products, or services of third parties.</p>
+<p data-start="8556" data-end="8994" class="">We are not liable for any harm or damages related to the purchase or use of goods, services, resources, content, or any other transactions made in connection with any third-party websites. Please review carefully the third-party’s policies and practices and make sure you understand them before you engage in any transaction. Complaints, claims, concerns, or questions regarding third-party products should be directed to the third party.</p>
+<p data-start="8996" data-end="9058" class=""><strong data-start="8996" data-end="9058">SECTION 9 - USER COMMENTS, FEEDBACK, AND OTHER SUBMISSIONS</strong></p>
+<p data-start="9060" data-end="9667" class="">If, at our request, you send certain specific submissions (for example, contest entries) or without a request from us you send creative ideas, suggestions, proposals, plans, or other materials, whether online, by email, by postal mail, or otherwise (collectively, ‘comments’), you agree that we may, at any time, without restriction, edit, copy, publish, distribute, translate, and otherwise use in any medium any comments that you forward to us. We are and shall be under no obligation (1) to maintain any comments in confidence; (2) to pay compensation for any comments; or (3) to respond to any comments.</p>
+<p data-start="9669" data-end="9960" class="">We may, but have no obligation to, monitor, edit, or remove content that we determine in our sole discretion are unlawful, offensive, threatening, libelous, defamatory, pornographic, obscene, or otherwise objectionable or violates any party’s intellectual property or these Terms of Service.</p>
+<p data-start="9962" data-end="10708" class="">You agree that your comments will not violate any right of any third party, including copyright, trademark, privacy, personality, or other personal or proprietary right. You further agree that your comments will not contain libelous or otherwise unlawful, abusive, or obscene material, or contain any computer virus or other malware that could in any way affect the operation of the Service or any related website. You may not use a false e-mail address, pretend to be someone other than yourself, or otherwise mislead us or third parties as to the origin of any comments. You are solely responsible for any comments you make and their accuracy. We take no responsibility and assume no liability for any comments posted by you or any third party.</p>
+<p data-start="10710" data-end="10747" class=""><strong data-start="10710" data-end="10747">SECTION 10 - PERSONAL INFORMATION</strong></p>
+<p data-start="10749" data-end="10881" class="">Your submission of personal information through the store is governed by our Privacy Policy. To view our Privacy Policy, click here.</p>
+<p data-start="10883" data-end="10935" class=""><strong data-start="10883" data-end="10935">SECTION 11 - ERRORS, INACCURACIES, AND OMISSIONS</strong></p>
+<p data-start="10937" data-end="11477" class="">Occasionally there may be information on our site or in the Service that contains typographical errors, inaccuracies, or omissions that may relate to product descriptions, pricing, promotions, offers, product shipping charges, transit times, and availability. We reserve the right to correct any errors, inaccuracies, or omissions, and to change or update information or cancel orders if any information in the Service or on any related website is inaccurate at any time without prior notice (including after you have submitted your order).</p>
+<p data-start="11479" data-end="11872" class="">We undertake no obligation to update, amend, or clarify information in the Service or on any related website, including, without limitation, pricing information, except as required by law. No specified update or refresh date applied in the Service or on any related website should be taken to indicate that all information in the Service or on any related website has been modified or updated.</p>
+<p data-start="11874" data-end="11906" class=""><strong data-start="11874" data-end="11906">SECTION 12 - PROHIBITED USES</strong></p>
+<p data-start="11908" data-end="13244" class="">In addition to other prohibitions as set forth in the Terms of Service, you are prohibited from using the site or its content: (a) for any unlawful purpose; (b) to solicit others to perform or participate in any unlawful acts; (c) to violate any international, federal, provincial, or state regulations, rules, laws, or local ordinances; (d) to infringe upon or violate our intellectual property rights or the intellectual property rights of others; (e) to harass, abuse, insult, harm, defame, slander, disparage, intimidate, or discriminate based on gender, sexual orientation, religion, ethnicity, race, age, national origin, or disability; (f) to submit false or misleading information; (g) to upload or transmit viruses or any other type of malicious code that will or may be used in any way that will affect the functionality or operation of the Service or of any related website, other websites, or the Internet; (h) to collect or track the personal information of others; (i) to spam, phish, pharm, pretext, spider, crawl, or scrape; (j) for any obscene or immoral purpose; or (k) to interfere with or circumvent the security features of the Service or any related website, other websites, or the Internet. We reserve the right to terminate your use of the Service or any related website for violating any of the prohibited uses.</p>
+<p data-start="13246" data-end="13312" class=""><strong data-start="13246" data-end="13312">SECTION 13 - DISCLAIMER OF WARRANTIES; LIMITATION OF LIABILITY</strong></p>
+<p data-start="13314" data-end="13439" class="">We do not guarantee, represent, or warrant that your use of our service will be uninterrupted, timely, secure, or error-free.</p>
+<p data-start="13441" data-end="13554" class="">We do not warrant that the results that may be obtained from the use of the service will be accurate or reliable.</p>
+<p data-start="13556" data-end="13703" class="">You agree that from time to time we may remove the service for indefinite periods of time or cancel the service at any time, without notice to you.</p>
+<p data-start="13705" data-end="14223" class="">You expressly agree that your use of, or inability to use, the service is at your sole risk. The service and all products and services delivered to you through the service are (except as expressly stated by us) provided ‘as is’ and ‘as available’ for your use, without any representation, warranties, or conditions of any kind, either express or implied, including all implied warranties or conditions of merchantability, merchantable quality, fitness for a particular purpose, durability, title, and non-infringement.</p>
+<p data-start="14225" data-end="15420" class="">In no case shall RISE, our directors, officers, employees, affiliates, agents, contractors, interns, suppliers, service providers, or licensors be liable for any injury, loss, claim, or any direct, indirect, incidental, punitive, special, or consequential damages of any kind, including, without limitation, lost profits, lost revenue, lost savings, loss of data, replacement costs, or any similar damages, whether based in contract, tort (including negligence), strict liability, or otherwise, arising from your use of any of the service or any products procured using the service, or for any other claim related in any way to your use of the service or any product, including, but not limited to, any errors or omissions in any content, or any loss or damage of any kind incurred as a result of the use of the service or any content (or product) posted, transmitted, or otherwise made available via the service, even if advised of their possibility. Because some states or jurisdictions do not allow the exclusion or the limitation of liability for consequential or incidental damages, in such states or jurisdictions, our liability shall be limited to the maximum extent permitted by law.</p>
+<p data-start="15422" data-end="15454" class=""><strong data-start="15422" data-end="15454">SECTION 14 - INDEMNIFICATION</strong></p>
+<p data-start="15456" data-end="15948" class="">You agree to indemnify, defend, and hold harmless RISE and our parent, subsidiaries, affiliates, partners, officers, directors, agents, contractors, licensors, service providers, subcontractors, suppliers, interns, and employees from any claim or demand, including reasonable attorneys’ fees, made by any third party due to or arising out of your breach of these Terms of Service or the documents they incorporate by reference, or your violation of any law or the rights of a third party.</p>
+<p data-start="15950" data-end="15979" class=""><strong data-start="15950" data-end="15979">SECTION 15 - SEVERABILITY</strong></p>
+<p data-start="15981" data-end="16383" class="">In the event that any provision of these Terms of Service is determined to be unlawful, void, or unenforceable, such provision shall nonetheless be enforceable to the fullest extent permitted by applicable law, and the unenforceable portion shall be deemed to be severed from these Terms of Service. Such determination shall not affect the validity and enforceability of any other remaining provisions.</p>
+<p data-start="16385" data-end="16413" class=""><strong data-start="16385" data-end="16413">SECTION 16 - TERMINATION</strong></p>
+<p data-start="16415" data-end="16566" class="">The obligations and liabilities of the parties incurred prior to the termination date shall survive the termination of this agreement for all purposes.</p>
+<p data-start="16568" data-end="16800" class="">These Terms of Service are effective unless and until terminated by either you or us. You may terminate these Terms of Service at any time by notifying us that you no longer wish to use our Services or when you cease using our site.</p>
+<p data-start="16802" data-end="17172" class="">If, in our sole judgment, you fail, or we suspect that you have failed, to comply with any term or provision of these Terms of Service, we also may terminate this agreement at any time without notice, and you will remain liable for all amounts due up to and including the date of termination; and/or accordingly may deny you access to our Services (or any part thereof).</p>
+<p data-start="17174" data-end="17207" class=""><strong data-start="17174" data-end="17207">SECTION 17 - ENTIRE AGREEMENT</strong></p>
+<p data-start="17209" data-end="17356" class="">The failure of us to exercise or enforce any right or provision of these Terms of Service shall not constitute a waiver of such right or provision.</p>
+<p data-start="17358" data-end="17781" class="">These Terms of Service and any policies or operating rules posted by us on this site or in respect to the Service constitute the entire agreement and understanding between you and us and govern your use of the Service, superseding any prior or contemporaneous agreements, communications, and proposals, whether oral or written, between you and us (including, but not limited to, any prior versions of the Terms of Service).</p>
+<p data-start="17783" data-end="17897" class="">Any ambiguities in the interpretation of these Terms of Service shall not be construed against the drafting party.</p>
+<p data-start="17899" data-end="17929" class=""><strong data-start="17899" data-end="17929">SECTION 18 - GOVERNING LAW</strong></p>
+<p data-start="17931" data-end="18089" class="">These Terms of Service and any separate agreements whereby we provide you Services shall be governed by and construed in accordance with the laws of the United States of America.</p>
+<p data-start="18091" data-end="18135" class=""><strong data-start="18091" data-end="18135">SECTION 19 - CHANGES TO TERMS OF SERVICE</strong></p>
+<p data-start="18137" data-end="18226" class="">You can review the most current version of the Terms of Service at any time on this page.</p>
+<p data-start="18228" data-end="18624" class="">We reserve the right, at our sole discretion, to update, change, or replace any part of these Terms of Service by posting updates and changes to our website. It is your responsibility to check our website periodically for changes. Your continued use of or access to our website or the Service following the posting of any changes to these Terms of Service constitutes acceptance of those changes.</p>
+<p data-start="18626" data-end="18662" class=""><strong data-start="18626" data-end="18662">SECTION 20 - CONTACT INFORMATION</strong></p>
+<p data-start="18664" data-end="18748" class="">Questions about the Terms of Service should be sent to us at<br data-start="18724" data-end="18727"><strong data-start="18727" data-end="18748">info@risebands.com</strong></p>
+  </div>
+</div>
+</section>
+    33:I[27201,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"IconMark"]
+28:[false,["$","div",null,{"id":"page-terms-of-service","className":"theme-html","style":{"display":"contents"},"dangerouslySetInnerHTML":{"__html":"$31"}}],"$L32"]
+32:["$","$L30",null,{"rootId":"page-terms-of-service"}]
+2d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+2b:null
+2f:[["$","title","0",{"children":"Terms of Service – RISE"}],["$","meta","1",{"name":"description","content":"RISE Band – silent vibrating alarm for Deaf & Hard of Hearing people and deep sleepers. Front-end recreation (portfolio demo)."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/risebands-demo/icon.png?icon.1bupss4yokqdv.png","sizes":"64x64","type":"image/png"}],["$","$L33","4",{}]]

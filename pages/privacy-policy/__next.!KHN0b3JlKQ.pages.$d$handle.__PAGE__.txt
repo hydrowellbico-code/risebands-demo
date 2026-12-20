@@ -1,0 +1,69 @@
+1:"$Sreact.fragment"
+2:Tde3,
+      <section id="shopify-section-template--32421932106060__main" class="shopify-section section"><style data-shopify>.section-template--32421932106060__main-padding {
+    padding-top: 27px;
+    padding-bottom: 27px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-template--32421932106060__main-padding {
+      padding-top: 36px;
+      padding-bottom: 36px;
+    }
+  }</style><div class="page-width page-width--narrow section-template--32421932106060__main-padding">
+  <h1 class="main-page-title page-title h0">
+    Privacy Policy
+  </h1>
+  <div class="rte">
+    <p class="p1">At <b>RISE</b>, we understand the importance of protecting your privacy and personal information. This Privacy Policy outlines how we collect, use, and safeguard the information you provide to us when using our website.</p>
+<p class="p1"><b>Information Collection</b><b></b></p>
+<p class="p1">When you visit our website, we may collect certain information about your device, including your IP address, browser type, and operating system. We may also collect information about your browsing behavior, such as the pages you visit and the links you click on.</p>
+<p class="p1"><b>Use of Information</b><b></b></p>
+<p class="p1">We use the information we collect to improve our website and provide you with a better browsing experience. This includes analyzing trends, administering the site, and gathering demographic information. We may also use your information to personalize your experience and show you targeted advertisements.</p>
+<p class="p1"><b>Information Sharing</b><b></b></p>
+<p class="p1">We do not sell, trade, or rent your personal information to third parties. However, we may share your information with trusted partners who assist us in operating our website, conducting our business, or servicing you. These partners are obligated to keep your information confidential and are prohibited from using your personal information for any other purpose.</p>
+<p class="p1"><b>Security</b><b></b></p>
+<p class="p1">We take the security of your personal information seriously and have implemented measures to protect it from unauthorized access, disclosure, alteration, or destruction. However, no method of transmission over the internet or electronic storage is 100% secure, and we cannot guarantee absolute security.</p>
+<p class="p1"><b>Cookies</b><b></b></p>
+<p class="p1">We use cookies to enhance your browsing experience and provide personalized content. Cookies are small files stored on your device that allow us to recognize you and remember your preferences. You can disable cookies in your browser settings, but this may limit certain features of our website.</p>
+<p class="p1"><b>Third-Party Links</b><b></b></p>
+<p class="p1">Our website may contain links to third-party websites. These websites have their own privacy policies, and we are not responsible for their practices. We encourage you to review the privacy policies of these websites before providing any personal information.</p>
+<p class="p1"><b>Changes to this Privacy Policy</b><b></b></p>
+<p class="p1">We may update this Privacy Policy from time to time. Any changes will be posted on this page, and the revised version will be effective immediately upon posting. We encourage you to review this Privacy Policy periodically to stay informed about how we are protecting your information.</p>
+<p class="p1">If you have any questions or concerns about our Privacy Policy, please contact us at info@risebands.com</p>
+  </div>
+</div>
+</section>
+    b:X
+10:X
+10:C
+0:{"buildId":"XMZb8cPPoD5Q0o1X5E-Wz","data":[{"rsc":["$","$1","c",{"children":[[false,["$","div",null,{"id":"page-privacy-policy","className":"theme-html","style":{"display":"contents"},"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"],["$L4","$L5","$L6","$L7","$L8"],"$L9"]}],"isPartial":"$@a","staleTime":"$b","varyParams":null},{"rsc":"$Lc","isPartial":"$@d","staleTime":"$b","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$b","varyParams":"$10"},{"rsc":"$L11","isPartial":"$@12","staleTime":"$b","varyParams":"$10"}],"isUpgradeableISRFallback":false,"a":"$@13","rootVaryParams":null,"needsRuntimeRequest":"$@14"}
+15:I[28645,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js","/risebands-demo/_next/static/chunks/3g9dxv0t9i_fx.js","/risebands-demo/_next/static/chunks/30jasthx6vp21.js"],"ContentBehaviors"]
+16:I[97367,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"ViewportBoundary"]
+1a:I[97367,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"MetadataBoundary"]
+1b:I[27201,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"IconMark"]
+1c:I[39756,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"default"]
+1d:I[37457,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"default"]
+:HL["/risebands-demo/_next/static/chunks/02-v_vm0-yl-h.css","style"]
+:HL["/risebands-demo/_next/static/chunks/0s994-j0_-25s.css","style"]
+:HL["/risebands-demo/_next/static/chunks/1eua89oqy7igh.css","style"]
+3:["$","$L15",null,{"rootId":"page-privacy-policy"}]
+4:["$","link","0",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/02-v_vm0-yl-h.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/0s994-j0_-25s.css","precedence":"next"}]
+6:["$","link","2",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/1eua89oqy7igh.css","precedence":"next"}]
+7:["$","script","script-0",{"src":"/risebands-demo/_next/static/chunks/3g9dxv0t9i_fx.js","async":true}]
+8:["$","script","script-1",{"src":"/risebands-demo/_next/static/chunks/30jasthx6vp21.js","async":true}]
+9:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+c:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Privacy Policy – RISE"}],["$","meta","1",{"name":"description","content":"RISE Band – silent vibrating alarm for Deaf & Hard of Hearing people and deep sleepers. Front-end recreation (portfolio demo)."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/risebands-demo/icon.png?icon.1bupss4yokqdv.png","sizes":"64x64","type":"image/png"}],["$","$L1b","4",{}]]}]}]}],null]}]
+e:["$","$1","c",{"children":[null,["$","$L1c",null,{"parallelRouterKey":"children","template":["$","$L1d",null,{}]}]]}]
+11:["$","$1","c",{"children":[null,["$","$L1c",null,{"parallelRouterKey":"children","template":["$","$L1d",null,{}]}]]}]
+14:true
+18:null
+b:300
+b:C
+13:0
+d:"$undefined"
+f:"$undefined"
+12:"$undefined"
+a:"$undefined"

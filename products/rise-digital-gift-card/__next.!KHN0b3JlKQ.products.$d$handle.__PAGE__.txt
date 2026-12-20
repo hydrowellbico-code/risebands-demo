@@ -1,0 +1,1573 @@
+1:"$Sreact.fragment"
+2:I[66917,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js","/risebands-demo/_next/static/chunks/0il89l_xe1u0p.js"],"ProductProvider"]
+3:I[69505,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js","/risebands-demo/_next/static/chunks/0il89l_xe1u0p.js"],"MediaGallery"]
+:HL["https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200","style"]
+21:X
+26:X
+26:C
+0:{"buildId":"XMZb8cPPoD5Q0o1X5E-Wz","data":[{"rsc":["$","$1","c",{"children":[[["$","link",null,{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200","precedence":"default"}],["$","$L2",null,{"product":{"id":15462380929356,"handle":"rise-digital-gift-card","title":"RISE Digital Gift Card","vendor":"RISE","type":"","tags":[],"bodyHtml":"","options":[{"name":"Denominations","values":["$$65.00","$$115.00","$$165.00"]}],"variants":[{"id":56256775717196,"title":"$$65.00","options":["$$65.00"],"price":65,"compareAtPrice":null,"available":true,"sku":null,"image":null},{"id":56256775749964,"title":"$$115.00","options":["$$115.00"],"price":115,"compareAtPrice":null,"available":true,"sku":null,"image":null},{"id":56256775782732,"title":"$$165.00","options":["$$165.00"],"price":165,"compareAtPrice":null,"available":true,"sku":null,"image":null}],"images":[{"src":"/risebands-demo/cdn/shop/files/Group2085666979.png","width":911,"height":654,"alt":"RISE Digital Gift Card","originalSrc":"https://cdn.shopify.com/s/files/1/0982/3757/9596/files/Group2085666979.png?v=1765922635"}]},"kaching":null,"children":["$","section",null,{"id":"shopify-section-template--32421932532044__main","className":"shopify-section section main-product-section","children":[["$","section",null,{"id":"MainProduct-template--32421932532044__main","className":"color-background-1 gradient section-template--32421932532044__main-padding","data-section":"template--32421932532044__main","children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":".section-template--32421932532044__main-padding {\n      padding-top: 0px;\n      padding-bottom: 16px;\n    }\n\n    @media screen and (min-width: 750px) {\n      .section-template--32421932532044__main-padding {\n        padding-top: 36px;\n        padding-bottom: 36px;\n      }\n    }\n    \n\n    #MediaGallery-template--32421932532044__main,\n    #MediaGallery-template--32421932532044__main-duplicate {\n      --desktop-thumbnails: 5;\n      --desktop-vertical-thumbnails-width: 16%;\n      --mobile-thumbnails: 5;\n      --mobile-vertical-thumbnails-width: 22%;\n    }\n    @media screen and (max-width: 749px) {\n      #MediaGallery-template--32421932532044__main,\n      #MediaGallery-template--32421932532044__main-duplicate {\n        --media-radius: 8px;\n        --grid-mobile-horizontal-spacing: 0px;\n        --mobile-scroll-padding: calc(0% + 0px);\n        --slide-container-percentage-width: 100%;\n        --slide-inner-percentage-width: 100%;\n      }\n    }"}}],["$","div",null,{"className":"page-width","children":["$","div",null,{"className":"product product--medium product--left product--thumbnail_slider grid grid--1-col grid--2-col-tablet","children":[["$","div",null,{"className":"grid__item product__media-wrapper product__column-sticky","children":["$","$L3",null,{"sectionId":"template--32421932532044__main","className":"media-gallery--desktop-thumbnails-bottom media-gallery--mobile-thumbnails-bottom media-gallery--single-media","slides":[{"id":"69637819597132","alt":"RISE Digital Gift Card","src":"/risebands-demo/cdn/shop/files/Group2085666979.png","width":1946,"height":1397,"ratio":1.392966360856269}],"title":"RISE Digital Gift Card"}]}],["$","div",null,{"className":"product__info-wrapper grid__item product__column-sticky product__info-wrapper--top-padding","children":["$","product-info",null,{"id":"ProductInfo-template--32421932532044__main","data-section":"template--32421932532044__main","data-url":"/products/rise-digital-gift-card","className":"product__info-container main-product__info-container block-margins","data-pdp":"","children":[["$","div","0",{"className":"product__title product__title-AYmo5cGpNaEFLL1dFd__title","style":{"marginTop":"0.9rem","marginBottom":"0.9rem"},"suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"\n  <h1 class=\" left mobile-left\">\n    RISE Digital Gift Card\n  </h1>\n  <a href=\"/risebands-demo/products/rise-digital-gift-card\" class=\"product__title\">\n    <h2 class=\"h1\">\n      RISE Digital Gift Card\n    </h2>\n  </a>\n  <style>\n    .product__title-AYmo5cGpNaEFLL1dFd__title h1 {\n      font-size: 3.6rem;\n    }\n    @media screen and (max-width: 749px) {\n      .product__title-AYmo5cGpNaEFLL1dFd__title h1 {\n        font-size: 2.5846153846153848rem;\n      }\n    }\n  </style>\n"}}],"$L4","$L5","$L6","$L7","$L8","$L9","$La","$Lb","$Lc","$Ld","$Le","$Lf"]}]}]]}]}]]}],"$L10"]}]}],["$L11","$L12","$L13","$L14","$L15","$L16","$L17",null,"$L18"],"$L19"],["$L1a","$L1b","$L1c","$L1d","$L1e"],"$L1f"]}],"isPartial":"$@20","staleTime":"$21","varyParams":null},{"rsc":"$L22","isPartial":"$@23","staleTime":"$21","varyParams":null},{"rsc":"$L24","isPartial":"$@25","staleTime":"$21","varyParams":"$26"},{"rsc":"$L27","isPartial":"$@28","staleTime":"$21","varyParams":"$26"}],"isUpgradeableISRFallback":false,"a":"$@29","rootVaryParams":null,"needsRuntimeRequest":"$@2a"}
+2c:I[46151,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js","/risebands-demo/_next/static/chunks/0il89l_xe1u0p.js"],"VariantPicker"]
+2d:I[46151,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js","/risebands-demo/_next/static/chunks/0il89l_xe1u0p.js"],"BuyButtons"]
+38:I[54905,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js","/risebands-demo/_next/static/chunks/0il89l_xe1u0p.js"],"PdpRuntime"]
+39:I[97367,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"OutletBoundary"]
+3a:"$Sreact.suspense"
+3c:I[97367,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"ViewportBoundary"]
+3d:I[97367,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"MetadataBoundary"]
+3e:I[27201,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"IconMark"]
+3f:I[39756,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"default"]
+40:I[37457,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"default"]
+:HL["/risebands-demo/_next/static/chunks/1vba5b6zo3_sk.css","style"]
+:HL["/risebands-demo/_next/static/chunks/02-v_vm0-yl-h.css","style"]
+:HL["/risebands-demo/_next/static/chunks/17s04o_cx1oee.css","style"]
+:HL["/risebands-demo/_next/static/chunks/14bd5vcyn_0-0.css","style"]
+2b:T589,
+      <p
+        class="
+          product__text product__text-left
+          product__text-mobile-left
+          product__text--solid
+          product__text-icon--solid
+        "
+        style="
+                --text-color:#121212;
+                --icon-color:#121212;
+        "
+      >
+          <span class="material-icon material-symbols-outlined">
+  alarm
+</span>
+        <span
+          class="text"
+        >Wakes up every heavy sleeper silently</span>
+      </p>
+      <p
+        class="
+          product__text product__text-left
+          product__text-mobile-left
+          product__text--solid
+          product__text-icon--solid
+        "
+        style="
+                --text-color:#121212;
+                --icon-color:#121212;
+        "
+      >
+          <span class="material-icon material-symbols-outlined">
+  favorite
+</span>
+        <span
+          class="text"
+        >Doesn't wake up your partner</span>
+      </p>
+      <p
+        class="
+          product__text product__text-left
+          product__text-mobile-left
+          product__text--solid
+          product__text-icon--solid
+        "
+        style="
+                --text-color:#121212;
+                --icon-color:#121212;
+        "
+      >
+          <span class="material-icon material-symbols-outlined">
+  light_mode
+</span>
+        <span
+          class="text"
+        >100% Guaranteed Happier Mornings</span>
+      </p>
+4:["$","div","1",{"className":"product__text-container product__text-container-AWjVBaEZLNFlHck5Na__text_WjgjbU always-display product__text-container--left product__text-container--vertical product__text-container--100% product__text-container--styling-container product__text-container--mobile-left text-with-icon-block product__text-container--multiple","style":{"marginTop":"0.0rem","marginBottom":"1.5rem","--item-count":"3","--mobile-text-size":"1.4rem","--desktop-text-size":"1.6rem","--icon-scale":"1.2","--column-gap":"1.5em","--row-gap":"0.6em","--mobile-width":"","--desktop-width":"","background":"none","--shadow-color":"transparent","--shadow-offset-x":"0px","--shadow-offset-y":"0px","--shadow-blur":"0px","--shadow-spread":"0px","boxShadow":"none","--border-radius":"0","--border-width":"0px","--border-style":"solid","--border-color":"rgba(183, 183, 183, 1.0)","border":"var(--border-width) var(--border-style) var(--border-color)","--padding-y--mobile":"0","--padding-x--mobile":"0","--padding-y--desktop":"0","--padding-x--desktop":"0"},"suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$2b"}}]
+5:["$","$L2c","2",{"sectionId":"template--32421932532044__main","props":{"id":"variant-selects-template--32421932532044__main","className":"no-js-hidden","data-section":"template--32421932532044__main","data-url":"/products/rise-digital-gift-card","data-skip-non-existent":"true","data-skip-unavailable":"false","style":{"marginTop":"1.5rem","marginBottom":"1.5rem"}}}]
+6:["$","style","3",{"dangerouslySetInnerHTML":{"__html":"\n  #ProductSubmitButton-template--32421932532044__main,\n  #SectionAtcBtn-template--32421932532044__main {\n    --icon-scale: 1.2em;\n    --icon-spacing: 10px;\n  }\n  \n    #ProductSubmitButton-template--32421932532044__main {\n      --color-button: 180, 111, 49;\n      --color-button-text: 255, 255, 255;\n    }\n  \n  \n  \n  \n  \n  \n  \n"}}]
+7:["$","$L2d","4",{"sectionId":"template--32421932532044__main","props":{"style":{"marginTop":"1.5rem","marginBottom":"0.9rem"}},"productId":15462380929356}]
+8:["$","div","5",{"className":"product__text-container product__text-container-AQTVWYjNBNW5TczVhN__text_kCrWfL always-display product__text-container--center product__text-container--vertical product__text-container--100% product__text-container--styling-container product__text-container--mobile-center text-with-icon-block","style":{"marginTop":"0.3rem","marginBottom":"0.3rem","--item-count":"1","--mobile-text-size":"1.4rem","--desktop-text-size":"1.6rem","--icon-scale":"1.2","--column-gap":"1.5em","--row-gap":"0.6em","--mobile-width":"","--desktop-width":"","background":"none","--shadow-color":"transparent","--shadow-offset-x":"0px","--shadow-offset-y":"0px","--shadow-blur":"0px","--shadow-spread":"0px","boxShadow":"none","--border-radius":"0","--border-width":"0px","--border-style":"solid","--border-color":"rgba(183, 183, 183, 1.0)","border":"var(--border-width) var(--border-style) var(--border-color)","--padding-y--mobile":"0","--padding-x--mobile":"0","--padding-y--desktop":"0","--padding-x--desktop":"0"},"suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"\n      <p\n        class=\"\n          product__text product__text-center\n          product__text-mobile-center\n          product__text--solid\n          product__text-icon--solid\n        \"\n        style=\"\n                --text-color:#13294b;\n                --icon-color:#13294b;\n        \"\n      >\n          <span class=\"material-icon material-symbols-outlined\">\n  verified_user\n</span>\n        <span\n          class=\"text\"\n        >100 Nights Risk-Free Trial</span>\n      </p>\n"}}]
+2e:T328f,
+    <splide-component
+      data-type='loop'
+      data-autoplay='true'
+      data-autoplay-speed='5'
+      data-gap-desktop="45"
+      data-gap-mobile="45"
+      data-side-padding-desktop="15"
+      data-side-padding-mobile="15"
+      data-slides-desktop="1"
+      data-slides-mobile="1"
+      style="--columns-desktop:1;--columns-mobile:1;--gap-desktop:45px;--gap-mobile:45px;--padding-desktop:15px;--padding-mobile:15px;"
+    >
+      <div class='splide splide--precalc-width splide--precalc-padding splide--small-pagination splide--desktop-dots-hidden splide--mobile-dots-hidden splide--desktop-arrows-hidden splide--mobile-arrows-hidden' data-desktop-adaptive-height="true" data-mobile-adaptive-height="true">
+        <div class='splide__track'>
+          <ul class="splide__list">
+        <li class="splide__slide">
+          <div class="splide__slide__container">
+          <div class="review-item review-item--top custom-border-radius custom-border-hex color-background-1"><div class="review-item__image media media--transparent custom-border-radius" style='--border-radius: 4.0rem;'>
+                <img
+                  src="/risebands-demo/cdn/shop/files/couple.png"
+                  alt="files/couple.png"
+                  width="auto"
+                  height="auto"
+                  loading="lazy"
+                >
+              </div><div class="review-item__right">
+              <div class="review-item__text">
+                <p>These Rise bands are really great. My girlfriend and I use them so we don't wake each other up. They also fit very comfortably, after a few days, I barely noticed I was wearing it.</p>
+              </div><div class="review-item__author">
+                  Client vérifié 
+  <div class='rating-stars__container' style='transform: translateY(0%);font-size: 0.9em; color: var(--star-color);'>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" fill='currentColor'>
+      <path d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z"/>
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" fill='currentColor'>
+      <path d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z"/>
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" fill='currentColor'>
+      <path d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z"/>
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" fill='currentColor'>
+      <path d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z"/>
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" fill='currentColor'>
+      <path d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z"/>
+    </svg>
+  </div>
+<svg xmlns="http://www.w3.org/2000/svg" class='verified-icon' viewBox="0 0 122.88 116.87">
+  <polygon fill='currentColor' fill-rule="evenodd" points="61.37 8.24 80.43 0 90.88 17.79 111.15 22.32 109.15 42.85 122.88 58.43 109.2 73.87 111.15 94.55 91 99 80.43 116.87 61.51 108.62 42.45 116.87 32 99.08 11.73 94.55 13.73 74.01 0 58.43 13.68 42.99 11.73 22.32 31.88 17.87 42.45 0 61.37 8.24 61.37 8.24"/>
+  <path fill='#ffffff' d="M37.92,65c-6.07-6.53,3.25-16.26,10-10.1,2.38,2.17,5.84,5.34,8.24,7.49L74.66,39.66C81.1,33,91.27,42.78,84.91,49.48L61.67,77.2a7.13,7.13,0,0,1-9.9.44C47.83,73.89,42.05,68.5,37.92,65Z"/>
+</svg>
+                </div></div>
+          </div>
+        </div>
+      </li>
+        <li class="splide__slide">
+          <div class="splide__slide__container">
+          <div class="review-item review-item--top custom-border-radius custom-border-hex color-background-1"><div class="review-item__image media media--transparent custom-border-radius" style='--border-radius: 4.0rem;'>
+                <img
+                  src="/risebands-demo/cdn/shop/files/pill_fiend.png"
+                  alt="files/pill_fiend.png"
+                  width="auto"
+                  height="auto"
+                  loading="lazy"
+                >
+              </div><div class="review-item__right">
+              <div class="review-item__text">
+                <p>Easy to use. Doesn't attract attention. So helpful to my memory to take daily medication. I've been in less pain because I remember to take my prescriptions on time!</p>
+              </div><div class="review-item__author">
+                  Client vérifié 
+  <div class='rating-stars__container' style='transform: translateY(0%);font-size: 0.9em; color: var(--star-color);'>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" fill='currentColor'>
+      <path d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z"/>
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" fill='currentColor'>
+      <path d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z"/>
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" fill='currentColor'>
+      <path d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z"/>
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" fill='currentColor'>
+      <path d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z"/>
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" fill='currentColor'>
+      <path d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z"/>
+    </svg>
+  </div>
+<svg xmlns="http://www.w3.org/2000/svg" class='verified-icon' viewBox="0 0 122.88 116.87">
+  <polygon fill='currentColor' fill-rule="evenodd" points="61.37 8.24 80.43 0 90.88 17.79 111.15 22.32 109.15 42.85 122.88 58.43 109.2 73.87 111.15 94.55 91 99 80.43 116.87 61.51 108.62 42.45 116.87 32 99.08 11.73 94.55 13.73 74.01 0 58.43 13.68 42.99 11.73 22.32 31.88 17.87 42.45 0 61.37 8.24 61.37 8.24"/>
+  <path fill='#ffffff' d="M37.92,65c-6.07-6.53,3.25-16.26,10-10.1,2.38,2.17,5.84,5.34,8.24,7.49L74.66,39.66C81.1,33,91.27,42.78,84.91,49.48L61.67,77.2a7.13,7.13,0,0,1-9.9.44C47.83,73.89,42.05,68.5,37.92,65Z"/>
+</svg>
+                </div></div>
+          </div>
+        </div>
+      </li>
+        <li class="splide__slide">
+          <div class="splide__slide__container">
+          <div class="review-item review-item--top custom-border-radius custom-border-hex color-background-1"><div class="review-item__image media media--transparent custom-border-radius" style='--border-radius: 4.0rem;'>
+                <img
+                  src="/risebands-demo/cdn/shop/files/solo_dude.png"
+                  alt="files/solo_dude.png"
+                  width="auto"
+                  height="auto"
+                  loading="lazy"
+                >
+              </div><div class="review-item__right">
+              <div class="review-item__text">
+                <p>Just got it last night. This morning, waking up was easy and felt so goood :)</p>
+              </div><div class="review-item__author">
+                  Client vérifié 
+  <div class='rating-stars__container' style='transform: translateY(0%);font-size: 0.9em; color: var(--star-color);'>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" fill='currentColor'>
+      <path d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z"/>
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" fill='currentColor'>
+      <path d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z"/>
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" fill='currentColor'>
+      <path d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z"/>
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" fill='currentColor'>
+      <path d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z"/>
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" fill='currentColor'>
+      <path d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z"/>
+    </svg>
+  </div>
+<svg xmlns="http://www.w3.org/2000/svg" class='verified-icon' viewBox="0 0 122.88 116.87">
+  <polygon fill='currentColor' fill-rule="evenodd" points="61.37 8.24 80.43 0 90.88 17.79 111.15 22.32 109.15 42.85 122.88 58.43 109.2 73.87 111.15 94.55 91 99 80.43 116.87 61.51 108.62 42.45 116.87 32 99.08 11.73 94.55 13.73 74.01 0 58.43 13.68 42.99 11.73 22.32 31.88 17.87 42.45 0 61.37 8.24 61.37 8.24"/>
+  <path fill='#ffffff' d="M37.92,65c-6.07-6.53,3.25-16.26,10-10.1,2.38,2.17,5.84,5.34,8.24,7.49L74.66,39.66C81.1,33,91.27,42.78,84.91,49.48L61.67,77.2a7.13,7.13,0,0,1-9.9.44C47.83,73.89,42.05,68.5,37.92,65Z"/>
+</svg>
+                </div></div>
+          </div>
+        </div>
+      </li>
+          </ul>
+        </div>
+        <div class='splide__dots-and-arrows'>
+          <ul class="splide__pagination"></ul>
+          <div class="splide__arrows"></div>
+        </div>
+      </div>
+    </splide-component>
+9:["$","div","6",{"className":"review-items-container side-margins-negative always-display","style":{"--star-color":"#13294b","--checkmark-color":"#13294b","--bg-color":"#f2f2f2","--border-radius":"1.2rem","--border-thickness":"0px","--border-color":"#b7b7b7","marginTop":"2.4rem","marginBottom":"2.4rem"},"suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$2e"}}]
+a:["$","ul","7",{"className":"icon-with-text icon-with-text--icon- icon-with-text--horizontal list-unstyled always-display","style":{"--desktop-icon-size":"4.8rem","--desktop-spacing":"1.2rem","--desktop-text-size":"1.8rem","--mobile-icon-size":"4.0rem","--mobile-spacing":"1.0rem","--mobile-text-size":"1.4rem","marginTop":"2.4rem","marginBottom":"2.4rem"},"suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"<li class=\"icon-with-text__item\"><img\n          src=\"/risebands-demo/cdn/shop/files/medal_1.webp\"\n            role=\"presentation\"\n          height=\"auto\"\n          width=\"auto\"\n          loading=\"lazy\"\n        ><span class=\"h4\">2-year warranty</span>\n    </li><li class=\"icon-with-text__item\"><img\n          src=\"/risebands-demo/cdn/shop/files/rating_1_2_c5a1d267-205e-4738-94fd-da8c25a7c433.webp\"\n            role=\"presentation\"\n          height=\"auto\"\n          width=\"auto\"\n          loading=\"lazy\"\n        ><span class=\"h4\">125,000+ Happy customers</span>\n    </li><li class=\"icon-with-text__item\"><img\n          src=\"/risebands-demo/cdn/shop/files/global-distribution_0482ca02-fba9-4d86-93e8-f9335a0ed786.png\"\n            role=\"presentation\"\n          height=\"auto\"\n          width=\"auto\"\n          loading=\"lazy\"\n        ><span class=\"h4\">Worldwide Shipping</span>\n    </li>"}}]
+b:["$","style","8",{"dangerouslySetInnerHTML":{"__html":"\n\n  #Accordion-AOVdYa0gzMUhjenloN__de158e68-5d0d-4819-a625-e2dabdff87d1 {\n\n    --animation-duration: 0.4s;\n\n    --border-thickness: 1px;\n\n    --border-style: solid;\n\n    \n\n  }\n\n  \n\n  \n\n  \n\n  \n\n  \n\n"}}]
+2f:T991,
+  <details
+    class="accordion__details"
+  >
+    <summary
+      class="accordion__summary"
+      id="AccordionHeading-AOVdYa0gzMUhjenloN__de158e68-5d0d-4819-a625-e2dabdff87d1-template--32421932532044__main"
+      aria-controls="AccordionContent-AOVdYa0gzMUhjenloN__de158e68-5d0d-4819-a625-e2dabdff87d1-template--32421932532044__main"
+      aria-expanded="false"
+    >
+      <div class="summary__title">
+          <span class="material-icon material-symbols-outlined">
+</span>
+        <h2 class="h4 accordion__title">
+          Who's Rise perfect for?
+        </h2>
+      </div>
+      <div class="accordion__collapse-icon accordion__collapse-icon--standard flex-shrink-0 flex-center">
+          <svg aria-hidden="true" focusable="false" class="icon icon-caret" viewBox="0 0 10 6">
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor">
+</svg>
+      </div>
+    </summary>
+  </details>
+  <div
+    class="accordion__content-wrapper"
+    id="AccordionContent-AOVdYa0gzMUhjenloN__de158e68-5d0d-4819-a625-e2dabdff87d1-template--32421932532044__main"
+    role="region"
+    aria-labelledby="AccordionHeading-AOVdYa0gzMUhjenloN__de158e68-5d0d-4819-a625-e2dabdff87d1-template--32421932532044__main"
+  >
+    <div class="accordion__content" id="ProductAccordion-AOVdYa0gzMUhjenloN__de158e68-5d0d-4819-a625-e2dabdff87d1-template--32421932532044__main">
+      <div class="accordion__content__inner rte block-margins">
+        <ul><li><strong>For those who don’t want to disturb others</strong><br/>Wake up silently with gentle wrist vibrations—no loud alarms. Great for couples, parents, or housemates.<br/></li><li><strong>For deep sleepers</strong><br/>Traditional alarms and wake-up lights don’t always work. The Rise Band’s vibrations ensure you actually wake up.<br/></li><li><strong>For people who oversleep or hit snooze</strong><br/>If you tend to miss alarms or snooze too much, the Rise Band helps you get up on time and feel more rested.<br/></li><li><strong>For anyone seeking a healthier morning</strong><br/>No screens or distractions by your bed. Rise Band keeps your phone out of reach so you sleep better and wake easier.<br/></li><li><strong>For people with hearing difficulties</strong><br/>Rise Band offers a quiet, reliable vibration alarm that works without sound.</li></ul>
+      </div>
+    </div>
+  </div>
+c:["$","div","9",{"id":"Accordion-AOVdYa0gzMUhjenloN__de158e68-5d0d-4819-a625-e2dabdff87d1","className":"product__accordion accordion accordion-v2 accordion-v2--colors-theme accordion--large quick-add-hidden always-display","data-border-type":"bottom","style":{"marginTop":"2.4rem","marginBottom":"0.0rem","--border-style":"solid","--border-thickness":"1px","--solid-collapse-icon-radius":"7.5%"},"role":"region","aria-labelledby":"AccordionHeading-AOVdYa0gzMUhjenloN__de158e68-5d0d-4819-a625-e2dabdff87d1-template--32421932532044__main","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$2f"}}]
+d:["$","style","10",{"dangerouslySetInnerHTML":{"__html":"\n\n  #Accordion-AN1ZtSVZWVmIycE9sO__collapsible_tab_6XfF9Y {\n\n    --animation-duration: 0.4s;\n\n    --border-thickness: 1px;\n\n    --border-style: solid;\n\n    \n\n  }\n\n  \n\n  \n\n  \n\n  \n\n  \n\n"}}]
+30:Tc5d,
+  <details
+    class="accordion__details"
+  >
+    <summary
+      class="accordion__summary"
+      id="AccordionHeading-AN1ZtSVZWVmIycE9sO__collapsible_tab_6XfF9Y-template--32421932532044__main"
+      aria-controls="AccordionContent-AN1ZtSVZWVmIycE9sO__collapsible_tab_6XfF9Y-template--32421932532044__main"
+      aria-expanded="false"
+    >
+      <div class="summary__title">
+          <span class="material-icon material-symbols-outlined">
+</span>
+        <h2 class="h4 accordion__title">
+          How it works
+        </h2>
+      </div>
+      <div class="accordion__collapse-icon accordion__collapse-icon--standard flex-shrink-0 flex-center">
+          <svg aria-hidden="true" focusable="false" class="icon icon-caret" viewBox="0 0 10 6">
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor">
+</svg>
+      </div>
+    </summary>
+  </details>
+  <div
+    class="accordion__content-wrapper"
+    id="AccordionContent-AN1ZtSVZWVmIycE9sO__collapsible_tab_6XfF9Y-template--32421932532044__main"
+    role="region"
+    aria-labelledby="AccordionHeading-AN1ZtSVZWVmIycE9sO__collapsible_tab_6XfF9Y-template--32421932532044__main"
+  >
+    <div class="accordion__content" id="ProductAccordion-AN1ZtSVZWVmIycE9sO__collapsible_tab_6XfF9Y-template--32421932532044__main">
+      <div class="accordion__content__inner rte block-margins">
+        <p><strong>Vibration is physical.</strong> Unlike <strong>sound</strong>, your body cannot <strong>tune it out</strong>. Rise’s <strong>gentle pulses</strong> go straight to your <strong>nervous system</strong>, telling your body it’s time to <strong>wake up</strong>.</p><p><strong>Noise can be ignored. Movement cannot.</strong> That’s why Rise works even when <strong>normal alarms fail</strong>.</p><p>Whether you’re a <strong>deep sleeper</strong>, an <strong>early gym-goer</strong>, a <strong>student in a dorm</strong>, or <strong>traveling in a hostel</strong>, Rise helps you <strong>wake up without disturbing anyone else</strong>. It’s <strong>light, comfortable, and simple to use</strong>, just set the time and wear it.</p><p>Rise feels <strong>light and soft all night</strong>, but still gives a <strong>premium experience</strong> with every detail. The strap is <strong>breathable and adjustable</strong>, so it feels <strong>good on your wrist</strong> while you sleep. You’ll <strong>forget you’re even wearing it</strong> until it <strong>wakes you up</strong>.</p><p>Most people use their <strong>phone as an alarm</strong>, but that causes <strong>distractions and poor sleep</strong>. With Rise you <strong>don’t need your phone</strong>. Just <strong>set the alarm</strong> and enjoy <strong>deeper rest</strong>.</p><p><strong>Better mornings mean better days.</strong><br/>Rise gives you <strong>calm, reliable wake-ups</strong> that protect your <strong>sleep</strong>, your <strong>health</strong>, and your <strong>relationships</strong>. Just <strong>charge, wear, and enjoy peaceful mornings</strong>, every day.<br/><br/></p>
+      </div>
+    </div>
+  </div>
+e:["$","div","11",{"id":"Accordion-AN1ZtSVZWVmIycE9sO__collapsible_tab_6XfF9Y","className":"product__accordion accordion accordion-v2 accordion-v2--colors-theme accordion--large quick-add-hidden always-display","data-border-type":"bottom","style":{"marginTop":"2.4rem","marginBottom":"0.0rem","--border-style":"solid","--border-thickness":"1px","--solid-collapse-icon-radius":"7.5%"},"role":"region","aria-labelledby":"AccordionHeading-AN1ZtSVZWVmIycE9sO__collapsible_tab_6XfF9Y-template--32421932532044__main","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$30"}}]
+f:["$","a","12",{"href":"/risebands-demo/products/rise-digital-gift-card","className":"link product__view-details animate-arrow","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"\n            View full details\n            <svg\n  viewBox=\"0 0 14 10\"\n  fill=\"none\"\n  aria-hidden=\"true\"\n  focusable=\"false\"\n  class=\"icon icon-arrow\"\n  xmlns=\"http://www.w3.org/2000/svg\"\n>\n  <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M8.537.808a.5.5 0 01.817-.162l4 4a.5.5 0 010 .708l-4 4a.5.5 0 11-.708-.708L11.793 5.5H1a.5.5 0 010-1h10.793L8.646 1.354a.5.5 0 01-.109-.546z\" fill=\"currentColor\">\n</svg>\n          "}}]
+10:["$","style","trailing",{"dangerouslySetInnerHTML":{"__html":" #shopify-section-template--32421932532044__main .kaching-bundles__block-title, #shopify-section-template--32421932532044__main .kaching-bundles__bar-title, #shopify-section-template--32421932532044__main .kaching-bundles__bar-price, #shopify-section-template--32421932532044__main .main-atc__label__text {font-family: \"Muli\", serif;} "}}]
+31:T12f7,<style data-shopify>.section-template--32421932532044__image_with_text_iEMXUg-padding {
+    padding-top: 0px;
+    padding-bottom: 16px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-template--32421932532044__image_with_text_iEMXUg-padding {
+      padding-top: 36px;
+      padding-bottom: 8px;
+    }
+    #image-with-text-template--32421932532044__image_with_text_iEMXUg .image-with-text__media-item {
+      width: 50%;
+    }
+    #image-with-text-template--32421932532044__image_with_text_iEMXUg .image-with-text__text-item {
+      width: 50%;
+    }
+  }
+  .color-scheme-template--32421932532044__image_with_text_iEMXUg.color-custom {
+    --color-background: 46, 42, 57;
+    --gradient-background: #2e2a39;
+    --color-foreground: 255, 255, 255;
+    --color-button: 221, 29, 29;
+    --color-button-text: 255, 255, 255;
+    --color-base-outline-button-labels: 221, 29, 29;
+  }
+  .section-color-scheme-template--32421932532044__image_with_text_iEMXUg.color-custom {
+    --color-background: 255, 255, 255;
+    --gradient-background: #ffffff;
+  }</style><div
+  id="image-with-text-template--32421932532044__image_with_text_iEMXUg"
+  class="section-color-scheme-template--32421932532044__image_with_text_iEMXUg color-background-1 gradient content-for-grouping animate-section animate--shown always-display"
+>
+  <div class="image-with-text image-with-text--no-overlap image-with-text--mobile-normal page-width isolate collapse-corners same-colors collapse-padding section-template--32421932532044__image_with_text_iEMXUg-padding">
+    <div class="image-with-text__grid grid grid--gapless grid--1-col animate-item">
+      <div class="image-with-text__media-item image-with-text__media-item--top grid__item">
+        <div
+          class="image-with-text__media image-with-text__media--adapt gradient color-scheme-template--32421932532044__image_with_text_iEMXUg color-background-1 global-media-settings media"
+            style="padding-bottom: 100.0%;"
+        ><internal-video
+                data-autoplay="true" data-no-play-btn="true"
+            >
+              <video autoplay
+                poster="/risebands-demo/cdn/shop/files/preview_images/0a4acb0d57294360a90023f45de428fc.thumbnail.0000000000.jpg"
+                  loop
+                  muted
+                width="100%"
+                height="auto"
+                preload="metadata"
+                playsinline
+                disablepictureinpicture
+              >
+                  <source
+                      src="/risebands-demo/cdn/shop/videos/c/vp/0a4acb0d57294360a90023f45de428fc/0a4acb0d57294360a90023f45de428fc.HD-720p-4.5Mbps-59886218.mp4"
+                    type="video/mp4"
+                  >
+              </video>
+              <button
+                class="internal-video__play"
+                  style="visibility: hidden;"
+              >
+                <div class="play-button color-accent-1"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  aria-hidden="true"
+  focusable="false"
+  class="icon icon-play"
+  fill="none"
+  viewBox="0 0 10 14"
+>
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M1.48177 0.814643C0.81532 0.448245 0 0.930414 0 1.69094V12.2081C0 12.991 0.858787 13.4702 1.52503 13.0592L10.5398 7.49813C11.1918 7.09588 11.1679 6.13985 10.4965 5.77075L1.48177 0.814643Z" fill="currentColor"/>
+</svg>
+</div>
+              </button>
+            </internal-video></div>
+      </div>
+      <div class="image-with-text__text-item grid__item">
+        <div
+          id="ImageWithText--template--32421932532044__image_with_text_iEMXUg"
+          class="image-with-text__content image-with-text__content--top image-with-text__content--desktop-left image-with-text__content--mobile-left image-with-text__content--adapt gradient color-background-1 color-scheme-template--32421932532044__image_with_text_iEMXUg content-container block-margins"
+        >
+<style>
+</style>
+<h2
+  class="
+    heading heading-AVlRYMTJLRnI0dGxDO__heading_3dJ9cd
+    h2
+      title-with-highlight-1--color
+      title-with-highlight-2--italic
+    always-display
+  "
+  style="
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+      --hightlight-1--color:#6d388b;
+    --hightlight-1--underline-thickness:2px;
+    --hightlight-2--underline-thickness:2px;
+  "
+  role="region"
+  aria-label="Wake up without noise or stress!"
+>
+  Wake up without noise or stress!
+</h2>
+<style>
+  .rich-text-block-ASExYa3g2dVFkT29EM__text_fecV9N p {
+    font-size: 1.4rem;
+  }
+</style>
+<div
+  class="
+    rich-text-block rich-text-block-ASExYa3g2dVFkT29EM__text_fecV9N rte
+    always-display
+  "
+  style="
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+  "
+>
+  <p>Rise Band wakes you with gentle wrist vibrations—no noise, no distractions. Comfortable, discreet, and effective, it helps you start the day without disturbing anyone.</p>
+</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+11:["$","div","image_with_text_iEMXUg",{"id":"shopify-section-template--32421932532044__image_with_text_iEMXUg","className":"shopify-section section","data-pdp":"","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$31"}}]
+32:Ta5d,<style data-shopify>.section-template--32421932532044__image_with_text_8PWaK9-padding {
+    padding-top: 0px;
+    padding-bottom: 16px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-template--32421932532044__image_with_text_8PWaK9-padding {
+      padding-top: 36px;
+      padding-bottom: 4px;
+    }
+    #image-with-text-template--32421932532044__image_with_text_8PWaK9 .image-with-text__media-item {
+      width: 50%;
+    }
+    #image-with-text-template--32421932532044__image_with_text_8PWaK9 .image-with-text__text-item {
+      width: 50%;
+    }
+  }
+  .color-scheme-template--32421932532044__image_with_text_8PWaK9.color-custom {
+    --color-background: 46, 42, 57;
+    --gradient-background: #2e2a39;
+    --color-foreground: 255, 255, 255;
+    --color-button: 221, 29, 29;
+    --color-button-text: 255, 255, 255;
+    --color-base-outline-button-labels: 221, 29, 29;
+  }
+  .section-color-scheme-template--32421932532044__image_with_text_8PWaK9.color-custom {
+    --color-background: 255, 255, 255;
+    --gradient-background: #ffffff;
+  }</style><div
+  id="image-with-text-template--32421932532044__image_with_text_8PWaK9"
+  class="section-color-scheme-template--32421932532044__image_with_text_8PWaK9 color-background-1 gradient content-for-grouping animate-section animate--shown always-display"
+>
+  <div class="image-with-text image-with-text--no-overlap image-with-text--mobile-normal page-width isolate collapse-corners same-colors collapse-padding section-template--32421932532044__image_with_text_8PWaK9-padding">
+    <div class="image-with-text__grid grid grid--gapless grid--1-col animate-item">
+      <div class="image-with-text__media-item image-with-text__media-item--top grid__item">
+        <div
+          class="image-with-text__media image-with-text__media--adapt gradient color-scheme-template--32421932532044__image_with_text_8PWaK9 color-background-1 global-media-settings media"
+            style="padding-bottom: 128.57142857142856%;"
+        ><img src="/risebands-demo/cdn/shop/files/WE_CREATE_BETTER_ALARMS_700_x_900_pik_3.png" alt="" width="1500" height="1929" loading="lazy">
+</div>
+      </div>
+      <div class="image-with-text__text-item grid__item">
+        <div
+          id="ImageWithText--template--32421932532044__image_with_text_8PWaK9"
+          class="image-with-text__content image-with-text__content--top image-with-text__content--desktop-left image-with-text__content--mobile-left image-with-text__content--adapt gradient color-background-1 color-scheme-template--32421932532044__image_with_text_8PWaK9 content-container block-margins"
+        >
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+12:["$","div","image_with_text_8PWaK9",{"id":"shopify-section-template--32421932532044__image_with_text_8PWaK9","className":"shopify-section section","data-pdp":"","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$32"}}]
+33:Tf46f,<style data-shopify>.section-template--32421932532044__facebook_testimonials_nPqiUw-padding {
+    padding-top: 27px;
+    padding-bottom: 27px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-template--32421932532044__facebook_testimonials_nPqiUw-padding {
+      padding-top: 36px;
+      padding-bottom: 36px;
+    }
+  }
+  .color-scheme-template--32421932532044__facebook_testimonials_nPqiUw.color-custom {
+    --color-background: 243, 243, 243;
+    --gradient-background: #f3f3f3;
+    --color-foreground: 46, 42, 57;
+  }
+  .facebook-testimonials-template--32421932532044__facebook_testimonials_nPqiUw .fb-post {
+    --color-background: 255, 255, 255;
+    --color-foreground: 16, 16, 16;
+    --comment-bg-color: #f0f2f5;
+    --separator-color: #a4b0be;
+    --border-color: #dfdfdf;
+    --border-thickness: 1px;
+    --border-opacity: 1;
+  }</style><div class="color-scheme-template--32421932532044__facebook_testimonials_nPqiUw color-background-1 gradient content-for-grouping animate-section animate--shown always-display">
+<div
+    class="facebook-testimonials facebook-testimonials-template--32421932532044__facebook_testimonials_nPqiUw page-width mobile-full-page section-template--32421932532044__facebook_testimonials_nPqiUw-padding isolate"
+    style="--columns-desktop: 3;--columns-mobile:1;--gap-desktop:2.4rem;--gap-mobile:1.5rem;"
+  >
+    <div class="animate-item animate-item--child index-0">
+        <div class="title-wrapper-with-link title-wrapper--self-padded-mobile title-wrapper--no-top-margin">
+<h2
+  class="
+    title
+    heading heading-template--32421932532044__facebook_testimonials_nPqiUw center
+    h1  
+      title-with-highlight-1--color
+      title-with-highlight-2--italic
+  "
+  style="
+      --hightlight-1--color:#6d388b;
+    --hightlight-1--underline-thickness:2px;
+    --hightlight-2--underline-thickness:2px;
+  "
+  role="region"
+  aria-label="Facebook testimonials"
+>
+  Facebook testimonials
+</h2>
+        </div>
+    </div>
+      <splide-component
+        data-type="slide"
+        data-autoplay="true"
+        data-autoplay-speed="5"
+        data-arrows-color="inverse"
+        data-dots-color="inverse"
+        data-slides-desktop="3"
+        data-per-move-desktop="1"
+        data-gap-desktop="24"
+        data-side-padding-desktop="0"
+        data-padding-calc-desktop="true"
+        data-slides-mobile="1"
+        data-gap-mobile="15"
+          data-side-padding-mobile="15"
+          data-destroy-desktop="true"
+        data-pause-videos="true"
+      >
+    <div
+      class="splide splide--desktop-dots-under splide--mobile-dots-hidden splide--desktop-arrows-sides splide--desktop-arrows-outside splide--mobile-arrows-under splide--transparent-arrows splide--destroy-desktop"
+      style="--columns-desktop: 3;--columns-mobile:1;--gap-desktop:2.4rem;--gap-mobile:1.5rem;"
+    >
+      <div class="splide__track">
+        <ul class="splide__list"><li class="splide__slide">
+              <div
+                class="splide__slide__container"
+                style="--index:1;"
+              >
+                <div class="fb-post custom-border-hex">
+                  <div class="fb-post__top flex">
+                    <div class="fb-post__profile-picture media media--transparent circle flex-shrink-0">
+                        <img src="/risebands-demo/cdn/shop/files/male-32-years-old-v0-xlygmv9y9qub1.png" alt="" width="100" loading="lazy">
+                    </div>
+                    <div class="fb-post__top__info flex-grow">
+                      <p class="fb-post__author text--bold flex flex-align-center">
+                        Client vérifié
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="16"
+                            height="16"
+                            class="verified-icon"
+                            viewBox="0 0 122.88 116.87"
+                          >
+                            <polygon fill='#0866FF' fill-rule="evenodd" points="61.37 8.24 80.43 0 90.88 17.79 111.15 22.32 109.15 42.85 122.88 58.43 109.2 73.87 111.15 94.55 91 99 80.43 116.87 61.51 108.62 42.45 116.87 32 99.08 11.73 94.55 13.73 74.01 0 58.43 13.68 42.99 11.73 22.32 31.88 17.87 42.45 0 61.37 8.24 61.37 8.24"/>
+                            <path fill='#fff' d="M37.92,65c-6.07-6.53,3.25-16.26,10-10.1,2.38,2.17,5.84,5.34,8.24,7.49L74.66,39.66C81.1,33,91.27,42.78,84.91,49.48L61.67,77.2a7.13,7.13,0,0,1-9.9.44C47.83,73.89,42.05,68.5,37.92,65Z"/>
+                          </svg>
+                      </p>
+                        <p class="fb-post__time">
+                          2h ago
+                        </p>
+                    </div>
+                    <div class="fb-post__top__optionsflex-shrink-0">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="16"
+                        width="14"
+                        viewBox="0 0 448 512"
+                        fill="currentColor"
+                      >
+                        <path d="M8 256a56 56 0 1 1 112 0A56 56 0 1 1 8 256zm160 0a56 56 0 1 1 112 0 56 56 0 1 1 -112 0zm216-56a56 56 0 1 1 0 112 56 56 0 1 1 0-112z"/>
+                      </svg>
+                    </div>
+                  </div>
+                  <div class="fb-post__content">
+                      <div class="fb-post__content__text">
+                        <p>Exceeded my expectations! As a deaf person, waking up on time was always a struggle. This alarm makes it stress-free with vibration and light.</p>
+                      </div>
+                  </div>
+                  <div class="fb-post__reactions flex overflow-hidden">
+                      <div class="fb-post__reactions__icons flex flex-shrink-0">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 16 16">
+      <defs>
+        <linearGradient id="gradient-column_w8KTHD0" x1="8" x2="8" y2="16" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#18AFFF"/>
+          <stop offset="1" stop-color="#0062DF"/>
+        </linearGradient>
+      </defs>
+      <path fill="url(#gradient-column_w8KTHD0)" d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0Z"/>
+      <path fill="#fff" d="M12.162 7.338c.176.123.338.245.338.674 0 .43-.229.604-.474.725.1.163.132.36.089.546-.077.344-.392.611-.672.69.121.194.159.385.015.62-.185.295-.346.407-1.058.407H7.5c-.988 0-1.5-.546-1.5-1V7.665c0-1.23 1.467-2.275 1.467-3.13L7.361 3.47c-.005-.065.008-.224.058-.27.08-.079.301-.2.635-.2.218 0 .363.041.534.123.581.277.732.978.732 1.542 0 .271-.414 1.083-.47 1.364 0 0 .867-.192 1.879-.199 1.061-.006 1.749.19 1.749.842 0 .261-.219.523-.316.666ZM3.6 7h.8a.6.6 0 0 1 .6.6v3.8a.6.6 0 0 1-.6.6h-.8a.6.6 0 0 1-.6-.6V7.6a.6.6 0 0 1 .6-.6Z"/>
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 16 16">
+      <defs>
+        <linearGradient id="gradient-column_w8KTHD1" x1="8" x2="8" y2="16" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#FF6680"/>
+          <stop offset="1" stop-color="#E61739"/>
+        </linearGradient>
+      </defs>
+      <path fill="url(#gradient-column_w8KTHD1)" d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0Z"></path>
+      <path fill="#fff" d="M10.473 4C8.275 4 8 5.824 8 5.824S7.726 4 5.528 4c-2.114 0-2.73 2.222-2.472 3.41C3.736 10.55 8 12.75 8 12.75s4.265-2.2 4.945-5.34c.257-1.188-.36-3.41-2.472-3.41Z"></path>
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 16 16">
+      <linearGradient id="gradient-column_w8KTHD2a" x1="-2.313" x2="-2.313" y1="19.862" y2="20.738" gradientTransform="matrix(16 0 0 -16 45 333)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#f28a2d"></stop>
+         <stop offset="1" stop-color="#fde86f"></stop>
+      </linearGradient>
+      <path fill="url(#gradient-column_w8KTHD2a)" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_w8KTHD2b" cx="-2.313" cy="20.313" r=".5" gradientTransform="matrix(16 0 0 -16 45 333)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#f28a2d" stop-opacity="0"></stop>
+         <stop offset="1" stop-color="#f08423" stop-opacity=".34"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_w8KTHD2b)" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_w8KTHD2c" cx="-2.644" cy="20.358" r=".101" gradientTransform="matrix(14.5998 6.5456 5.063 -11.2928 -62.74 255.526)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#f28a2d" stop-opacity=".5"></stop>
+         <stop offset="1" stop-color="#f28a2d" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_w8KTHD2c)" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_w8KTHD2d" cx="-2.227" cy="19.541" r=".283" gradientTransform="matrix(12.5663 -9.904 -3.6032 -4.5717 110.263 79.053)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#f28a2d" stop-opacity=".5"></stop>
+         <stop offset="1" stop-color="#f28a2d" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_w8KTHD2d)" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_w8KTHD2e" cx="-2.531" cy="19.776" r=".107" gradientTransform="matrix(15.7394 -2.8762 -.572 -3.1299 56.242 56.647)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#d45f00" stop-opacity=".15"></stop>
+         <stop offset="1" stop-color="#f28a2d" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_w8KTHD2e)" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_w8KTHD2f" cx="-2.098" cy="20.131" r=".106" gradientTransform="matrix(15.6768 3.1995 .6363 -3.1176 30.972 71.62)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#d45f00" stop-opacity=".15"></stop>
+         <stop offset="1" stop-color="#d45f00" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_w8KTHD2f)" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd"></path>
+      <linearGradient id="gradient-column_w8KTHD2g" x1="-1.619" x2="-1.619" y1="18.2" y2="16.681" gradientTransform="matrix(3.4035 0 0 -.9374 13.51 22.37)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#482314"></stop>
+         <stop offset="1" stop-color="#9a4111"></stop>
+      </linearGradient>
+      <path fill="url(#gradient-column_w8KTHD2g)" fill-rule="evenodd" d="M9.7 5.9c-.1-.3-3.3-.3-3.4 0-.1.3.6.7 1.7.7s1.8-.4 1.7-.7z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_w8KTHD2h" cx="-3.9" cy="18.924" r=".872" gradientTransform="matrix(0 -2.1326 -2.1327 0 45.352 -4.046)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#3b446b"></stop>
+         <stop offset=".688" stop-color="#202340"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_w8KTHD2h)" fill-rule="evenodd" d="M6 4.1c0 .7-.4.9-1 1-.6.1-1.1-.2-1.1-1 0-.6.3-1.4 1.1-1.4.7 0 1 .8 1 1.4z" clip-rule="evenodd"></path>
+      <path fill="#4e506a" fill-rule="evenodd" d="M4.9 3.1c.1.1.1.4-.1.5-.1.1-.3.2-.4 0s-.1-.3 0-.5c.2-.1.4-.1.5 0z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_w8KTHD2i" cx="-3.914" cy="18.924" r=".872" gradientTransform="matrix(0 -2.1326 -2.1327 0 51.366 -4.077)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#3b446b"></stop>
+         <stop offset=".688" stop-color="#202340"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_w8KTHD2i)" fill-rule="evenodd" d="M10 4.1c0 .7.4.9 1.1 1 .6.1 1.1-.2 1.1-1 0-.6-.3-1.4-1.1-1.4S10 3.5 10 4.1z" clip-rule="evenodd"></path>
+      <path fill="#4e506a" fill-rule="evenodd" d="M11 3.1c.1.1 0 .3-.1.5-.1.1-.3.1-.4 0s0-.3.1-.5c.2-.2.3-.2.4 0z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_w8KTHD2j" cx="-5.202" cy="20.231" r=".298" gradientTransform="matrix(-.339 -1.3177 -6.1081 1.5713 126.811 -36.933)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#e38200"></stop>
+         <stop offset="1" stop-color="#cd6700"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_w8KTHD2j)" fill-rule="evenodd" d="M3.4 2.1c-.2.2 0 .5.3.4.6-.3 1.8-.6 2.8-.5.3 0 .4 0 .3-.4 0-.3-.4-.5-1.2-.4-1.2.1-2 .7-2.2.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_w8KTHD2k" cx="-4.247" cy="20.267" r=".314" gradientTransform="matrix(.2577 -1.3359 -7.9278 -1.5293 172.702 26.852)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#e38200"></stop>
+         <stop offset="1" stop-color="#cd6700"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_w8KTHD2k)" fill-rule="evenodd" d="M10.4 1.2c-.8-.1-1.2.1-1.2.4-.1.4 0 .4.3.4 1.1-.1 2.3.2 2.8.5.4.2.5-.2.3-.4s-1-.8-2.2-.9z" clip-rule="evenodd"></path>
+      <linearGradient id="gradient-column_w8KTHD2l" x1="-2.17" x2="-2.407" y1="20.358" y2="19.647" gradientTransform="matrix(9.7496 0 0 -9.079 27.91 194.578)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#f34462"></stop>
+         <stop offset="1" stop-color="#cc0820"></stop>
+      </linearGradient>
+      <path fill="url(#gradient-column_w8KTHD2l)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_w8KTHD2m" cx="-1.839" cy="20.363" r=".29" gradientTransform="matrix(8.51 3.1636 3.1637 -8.51 -39.932 190.042)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#ff7091" stop-opacity=".7"></stop>
+         <stop offset="1" stop-color="#fe6d8e" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_w8KTHD2m)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_w8KTHD2n" cx="-2.308" cy="20.509" r=".29" gradientTransform="matrix(8.51 3.1636 3.1637 -8.51 -40.975 191.442)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#ff7091" stop-opacity=".7"></stop>
+         <stop offset="1" stop-color="#fe6d8e" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_w8KTHD2n)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_w8KTHD2o" cx="-2.505" cy="20.75" r=".249" gradientTransform="matrix(-1.8271 8.8932 12.246 2.5158 -254.697 -18.163)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#9c0600"></stop>
+         <stop offset="1" stop-color="#9c0600" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_w8KTHD2o)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_w8KTHD2p" cx="-1.547" cy="20.349" r=".15" gradientTransform="matrix(7.812 4.6261 5.8059 -9.8043 -94.645 218.657)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#9c0600" stop-opacity=".5"></stop>
+         <stop offset="1" stop-color="#9c0600" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_w8KTHD2p)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_w8KTHD2q" cx="-2.763" cy="20.429" r=".13" gradientTransform="matrix(8.5228 -3.1289 -4.0321 -10.983 107.977 224.84)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#9c0600" stop-opacity=".5"></stop>
+         <stop offset="1" stop-color="#9c0600" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_w8KTHD2q)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_w8KTHD2r" cx="-1.795" cy="20.148" r=".175" gradientTransform="matrix(7.5205 5.0863 5.5088 -8.1451 -88.557 187.152)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#9c0600" stop-opacity=".999"></stop>
+         <stop offset="1" stop-color="#9c0600" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_w8KTHD2r)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <defs>
+         <filter id="gradient-column_w8KTHD2s" width="6.9" height="5.4" x="-.2" y="7.2" filterUnits="userSpaceOnUse">
+            <feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 1 0"></feColorMatrix>
+         </filter>
+      </defs>
+      <mask id="gradient-column_w8KTHD2u" width="6.9" height="5.4" x="-.2" y="7.2" maskUnits="userSpaceOnUse">
+         <path fill="#fff" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd" filter="url(#gradient-column_w8KTHD2s)"></path>
+      </mask>
+      <radialGradient id="gradient-column_w8KTHD2t" cx="-2.204" cy="20.844" r="1.226" gradientTransform="matrix(4.3582 3.2271 3.227 -4.3582 -57.739 105.424)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#eda83a"></stop>
+         <stop offset="1" stop-color="#ffdc5e"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_w8KTHD2t)" fill-rule="evenodd" d="M1.3 7.7c-.5-.5-1.4-.8-1.5.4-.1.9.3 2.5 1.4 3.4 2.8 2.2 5.3 1 5.4-.6.1-1.2-1.4-1.1-1.8-1.1v-.1c.1-.1.3-.2.4-.3.4-.3.2-.8-.3-.7-.1 0-1.3.4-2.1.1-.8-.3-.9-.6-1.5-1.1z" clip-rule="evenodd" mask="url(#gradient-column_w8KTHD2u)"></path>
+      <radialGradient id="gradient-column_w8KTHD2v" cx="15.654" cy="7.737" r="8.846" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#eda83a"></stop>
+         <stop offset="1" stop-color="#ffdc5e"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_w8KTHD2v)" d="M14.3 7.8c.3-.6.8-.4 1.1-.3.4.1.7.4.7 1 0 1.5-.2 2.9-1.5 4.3-2.3 2.6-6.2 2.2-6.6.6-.3-1.2 1.1-1.4 1.6-1.4v-.1c-.2-.1-.3-.2-.5-.3-.4-.3-.3-.9.2-.8.6.1 1.4.3 2 .2 1.9-.2 2.2-1.7 3-3.2z"></path>
+    </svg>
+                      </div>
+                      <p class="fb-post__reactions__text flex-grow">
+                        236
+                      </p>
+                      <p class="fb-post__reactions__comments-text flex-shrink-0">
+                        14 Comments
+                      </p>
+                  </div>
+                  <div class="fb-post__ctas overflow-hidden">
+                    <div class="fb-post__ctas__btn flex-center">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M8 10V20M8 10L4 9.99998V20L8 20M8 10L13.1956 3.93847C13.6886 3.3633 14.4642 3.11604 15.1992 3.29977L15.2467 3.31166C16.5885 3.64711 17.1929 5.21057 16.4258 6.36135L14 9.99998H18.5604C19.8225 9.99998 20.7691 11.1546 20.5216 12.3922L19.3216 18.3922C19.1346 19.3271 18.3138 20 17.3604 20L8 20" stroke="currentColor" stroke-width="1.44" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                      Like
+                    </div>
+                    <div class="fb-post__ctas__btn flex-center">
+                      <svg
+                        width="20"
+                        height="20"
+                        viewBox="-3.2 -3.2 38.40 38.40"
+                        xmlns="http://www.w3.org/2000/svg"
+                        fill="currentColor"
+                      >
+                        <g stroke-width="1.92" fill="none" fill-rule="evenodd">
+                          <g transform="translate(-100.000000, -255.000000)" fill="currentColor">
+                            <path d="M116,281 C114.832,281 113.704,280.864 112.62,280.633 L107.912,283.463 L107.975,278.824 C104.366,276.654 102,273.066 102,269 C102,262.373 108.268,257 116,257 C123.732,257 130,262.373 130,269 C130,275.628 123.732,281 116,281 L116,281 Z M116,255 C107.164,255 100,261.269 100,269 C100,273.419 102.345,277.354 106,279.919 L106,287 L113.009,282.747 C113.979,282.907 114.977,283 116,283 C124.836,283 132,276.732 132,269 C132,261.269 124.836,255 116,255 L116,255 Z" sketch:type="MSShapeGroup"></path>
+                          </g>
+                        </g>
+                      </svg>
+                      Comment
+                    </div>
+                    <div class="fb-post__ctas__btn flex-center">
+                      <svg
+                        fill="currentColor"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 32 32"
+                        xmlns="http://www.w3.org/2000/svg"
+                        stroke="currentColor"
+                        stroke-width="0.00032"
+                      >
+                        <path d="M29.28,12.47,18.6,3.62a2,2,0,0,0-2.17-.27,2,2,0,0,0-1.15,1.81v2A19.82,19.82,0,0,0,2,25.94a19.18,19.18,0,0,0,.25,3.11,1,1,0,0,0,.82.83h.17a1,1,0,0,0,.88-.53,17.29,17.29,0,0,1,11.16-8.68v2.16a2,2,0,0,0,1.15,1.81,2.09,2.09,0,0,0,.88.2,2,2,0,0,0,1.29-.48l4.86-4,.09-.07,5.73-4.75a2,2,0,0,0,0-3.06Zm-6.93,6.2-.09.07-5,4.1V19.42a.19.19,0,0,0,0-.08s0-.06,0-.09,0-.07-.05-.11a1.34,1.34,0,0,0-.07-.18A.57.57,0,0,0,17,18.8a.49.49,0,0,0-.12-.13,1,1,0,0,0-.17-.12l-.15-.07-.22,0-.1,0-.08,0h-.09A19.19,19.19,0,0,0,4,25.85a17.81,17.81,0,0,1,12.56-17l.05,0a1.11,1.11,0,0,0,.19-.09A1.43,1.43,0,0,0,17,8.63l.12-.14a.54.54,0,0,0,.1-.16.85.85,0,0,0,.06-.17,1.3,1.3,0,0,0,0-.21.43.43,0,0,0,0,0l0-2.74L28,14Z"/>
+                      </svg>
+                      Share
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li><li class="splide__slide">
+              <div
+                class="splide__slide__container"
+                style="--index:2;"
+              >
+                <div class="fb-post custom-border-hex">
+                  <div class="fb-post__top flex">
+                    <div class="fb-post__profile-picture media media--transparent circle flex-shrink-0">
+                        <img src="/risebands-demo/cdn/shop/files/daniel.png" alt="" width="100" loading="lazy">
+                    </div>
+                    <div class="fb-post__top__info flex-grow">
+                      <p class="fb-post__author text--bold flex flex-align-center">
+                        Client vérifié
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="16"
+                            height="16"
+                            class="verified-icon"
+                            viewBox="0 0 122.88 116.87"
+                          >
+                            <polygon fill='#0866FF' fill-rule="evenodd" points="61.37 8.24 80.43 0 90.88 17.79 111.15 22.32 109.15 42.85 122.88 58.43 109.2 73.87 111.15 94.55 91 99 80.43 116.87 61.51 108.62 42.45 116.87 32 99.08 11.73 94.55 13.73 74.01 0 58.43 13.68 42.99 11.73 22.32 31.88 17.87 42.45 0 61.37 8.24 61.37 8.24"/>
+                            <path fill='#fff' d="M37.92,65c-6.07-6.53,3.25-16.26,10-10.1,2.38,2.17,5.84,5.34,8.24,7.49L74.66,39.66C81.1,33,91.27,42.78,84.91,49.48L61.67,77.2a7.13,7.13,0,0,1-9.9.44C47.83,73.89,42.05,68.5,37.92,65Z"/>
+                          </svg>
+                      </p>
+                        <p class="fb-post__time">
+                          4 days ago
+                        </p>
+                    </div>
+                    <div class="fb-post__top__optionsflex-shrink-0">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="16"
+                        width="14"
+                        viewBox="0 0 448 512"
+                        fill="currentColor"
+                      >
+                        <path d="M8 256a56 56 0 1 1 112 0A56 56 0 1 1 8 256zm160 0a56 56 0 1 1 112 0 56 56 0 1 1 -112 0zm216-56a56 56 0 1 1 0 112 56 56 0 1 1 0-112z"/>
+                      </svg>
+                    </div>
+                  </div>
+                  <div class="fb-post__content">
+                      <div class="fb-post__content__text">
+                        <p>Rise band changed my mornings. I wake up calm and ready, and my partner says it’s the best gift I ever bought for us.</p>
+                      </div>
+                  </div>
+                  <div class="fb-post__reactions flex overflow-hidden">
+                      <div class="fb-post__reactions__icons flex flex-shrink-0">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 16 16">
+      <defs>
+        <linearGradient id="gradient-column_Nr4iEX0" x1="8" x2="8" y2="16" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#18AFFF"/>
+          <stop offset="1" stop-color="#0062DF"/>
+        </linearGradient>
+      </defs>
+      <path fill="url(#gradient-column_Nr4iEX0)" d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0Z"/>
+      <path fill="#fff" d="M12.162 7.338c.176.123.338.245.338.674 0 .43-.229.604-.474.725.1.163.132.36.089.546-.077.344-.392.611-.672.69.121.194.159.385.015.62-.185.295-.346.407-1.058.407H7.5c-.988 0-1.5-.546-1.5-1V7.665c0-1.23 1.467-2.275 1.467-3.13L7.361 3.47c-.005-.065.008-.224.058-.27.08-.079.301-.2.635-.2.218 0 .363.041.534.123.581.277.732.978.732 1.542 0 .271-.414 1.083-.47 1.364 0 0 .867-.192 1.879-.199 1.061-.006 1.749.19 1.749.842 0 .261-.219.523-.316.666ZM3.6 7h.8a.6.6 0 0 1 .6.6v3.8a.6.6 0 0 1-.6.6h-.8a.6.6 0 0 1-.6-.6V7.6a.6.6 0 0 1 .6-.6Z"/>
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 16 16">
+      <defs>
+        <linearGradient id="gradient-column_Nr4iEX1" x1="8" x2="8" y2="16" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#FF6680"/>
+          <stop offset="1" stop-color="#E61739"/>
+        </linearGradient>
+      </defs>
+      <path fill="url(#gradient-column_Nr4iEX1)" d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0Z"></path>
+      <path fill="#fff" d="M10.473 4C8.275 4 8 5.824 8 5.824S7.726 4 5.528 4c-2.114 0-2.73 2.222-2.472 3.41C3.736 10.55 8 12.75 8 12.75s4.265-2.2 4.945-5.34c.257-1.188-.36-3.41-2.472-3.41Z"></path>
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 16 16">
+      <linearGradient id="gradient-column_Nr4iEX2a" x1="-2.313" x2="-2.313" y1="19.862" y2="20.738" gradientTransform="matrix(16 0 0 -16 45 333)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#f28a2d"></stop>
+         <stop offset="1" stop-color="#fde86f"></stop>
+      </linearGradient>
+      <path fill="url(#gradient-column_Nr4iEX2a)" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_Nr4iEX2b" cx="-2.313" cy="20.313" r=".5" gradientTransform="matrix(16 0 0 -16 45 333)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#f28a2d" stop-opacity="0"></stop>
+         <stop offset="1" stop-color="#f08423" stop-opacity=".34"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_Nr4iEX2b)" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_Nr4iEX2c" cx="-2.644" cy="20.358" r=".101" gradientTransform="matrix(14.5998 6.5456 5.063 -11.2928 -62.74 255.526)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#f28a2d" stop-opacity=".5"></stop>
+         <stop offset="1" stop-color="#f28a2d" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_Nr4iEX2c)" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_Nr4iEX2d" cx="-2.227" cy="19.541" r=".283" gradientTransform="matrix(12.5663 -9.904 -3.6032 -4.5717 110.263 79.053)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#f28a2d" stop-opacity=".5"></stop>
+         <stop offset="1" stop-color="#f28a2d" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_Nr4iEX2d)" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_Nr4iEX2e" cx="-2.531" cy="19.776" r=".107" gradientTransform="matrix(15.7394 -2.8762 -.572 -3.1299 56.242 56.647)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#d45f00" stop-opacity=".15"></stop>
+         <stop offset="1" stop-color="#f28a2d" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_Nr4iEX2e)" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_Nr4iEX2f" cx="-2.098" cy="20.131" r=".106" gradientTransform="matrix(15.6768 3.1995 .6363 -3.1176 30.972 71.62)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#d45f00" stop-opacity=".15"></stop>
+         <stop offset="1" stop-color="#d45f00" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_Nr4iEX2f)" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd"></path>
+      <linearGradient id="gradient-column_Nr4iEX2g" x1="-1.619" x2="-1.619" y1="18.2" y2="16.681" gradientTransform="matrix(3.4035 0 0 -.9374 13.51 22.37)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#482314"></stop>
+         <stop offset="1" stop-color="#9a4111"></stop>
+      </linearGradient>
+      <path fill="url(#gradient-column_Nr4iEX2g)" fill-rule="evenodd" d="M9.7 5.9c-.1-.3-3.3-.3-3.4 0-.1.3.6.7 1.7.7s1.8-.4 1.7-.7z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_Nr4iEX2h" cx="-3.9" cy="18.924" r=".872" gradientTransform="matrix(0 -2.1326 -2.1327 0 45.352 -4.046)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#3b446b"></stop>
+         <stop offset=".688" stop-color="#202340"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_Nr4iEX2h)" fill-rule="evenodd" d="M6 4.1c0 .7-.4.9-1 1-.6.1-1.1-.2-1.1-1 0-.6.3-1.4 1.1-1.4.7 0 1 .8 1 1.4z" clip-rule="evenodd"></path>
+      <path fill="#4e506a" fill-rule="evenodd" d="M4.9 3.1c.1.1.1.4-.1.5-.1.1-.3.2-.4 0s-.1-.3 0-.5c.2-.1.4-.1.5 0z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_Nr4iEX2i" cx="-3.914" cy="18.924" r=".872" gradientTransform="matrix(0 -2.1326 -2.1327 0 51.366 -4.077)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#3b446b"></stop>
+         <stop offset=".688" stop-color="#202340"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_Nr4iEX2i)" fill-rule="evenodd" d="M10 4.1c0 .7.4.9 1.1 1 .6.1 1.1-.2 1.1-1 0-.6-.3-1.4-1.1-1.4S10 3.5 10 4.1z" clip-rule="evenodd"></path>
+      <path fill="#4e506a" fill-rule="evenodd" d="M11 3.1c.1.1 0 .3-.1.5-.1.1-.3.1-.4 0s0-.3.1-.5c.2-.2.3-.2.4 0z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_Nr4iEX2j" cx="-5.202" cy="20.231" r=".298" gradientTransform="matrix(-.339 -1.3177 -6.1081 1.5713 126.811 -36.933)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#e38200"></stop>
+         <stop offset="1" stop-color="#cd6700"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_Nr4iEX2j)" fill-rule="evenodd" d="M3.4 2.1c-.2.2 0 .5.3.4.6-.3 1.8-.6 2.8-.5.3 0 .4 0 .3-.4 0-.3-.4-.5-1.2-.4-1.2.1-2 .7-2.2.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_Nr4iEX2k" cx="-4.247" cy="20.267" r=".314" gradientTransform="matrix(.2577 -1.3359 -7.9278 -1.5293 172.702 26.852)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#e38200"></stop>
+         <stop offset="1" stop-color="#cd6700"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_Nr4iEX2k)" fill-rule="evenodd" d="M10.4 1.2c-.8-.1-1.2.1-1.2.4-.1.4 0 .4.3.4 1.1-.1 2.3.2 2.8.5.4.2.5-.2.3-.4s-1-.8-2.2-.9z" clip-rule="evenodd"></path>
+      <linearGradient id="gradient-column_Nr4iEX2l" x1="-2.17" x2="-2.407" y1="20.358" y2="19.647" gradientTransform="matrix(9.7496 0 0 -9.079 27.91 194.578)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#f34462"></stop>
+         <stop offset="1" stop-color="#cc0820"></stop>
+      </linearGradient>
+      <path fill="url(#gradient-column_Nr4iEX2l)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_Nr4iEX2m" cx="-1.839" cy="20.363" r=".29" gradientTransform="matrix(8.51 3.1636 3.1637 -8.51 -39.932 190.042)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#ff7091" stop-opacity=".7"></stop>
+         <stop offset="1" stop-color="#fe6d8e" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_Nr4iEX2m)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_Nr4iEX2n" cx="-2.308" cy="20.509" r=".29" gradientTransform="matrix(8.51 3.1636 3.1637 -8.51 -40.975 191.442)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#ff7091" stop-opacity=".7"></stop>
+         <stop offset="1" stop-color="#fe6d8e" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_Nr4iEX2n)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_Nr4iEX2o" cx="-2.505" cy="20.75" r=".249" gradientTransform="matrix(-1.8271 8.8932 12.246 2.5158 -254.697 -18.163)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#9c0600"></stop>
+         <stop offset="1" stop-color="#9c0600" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_Nr4iEX2o)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_Nr4iEX2p" cx="-1.547" cy="20.349" r=".15" gradientTransform="matrix(7.812 4.6261 5.8059 -9.8043 -94.645 218.657)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#9c0600" stop-opacity=".5"></stop>
+         <stop offset="1" stop-color="#9c0600" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_Nr4iEX2p)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_Nr4iEX2q" cx="-2.763" cy="20.429" r=".13" gradientTransform="matrix(8.5228 -3.1289 -4.0321 -10.983 107.977 224.84)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#9c0600" stop-opacity=".5"></stop>
+         <stop offset="1" stop-color="#9c0600" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_Nr4iEX2q)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_Nr4iEX2r" cx="-1.795" cy="20.148" r=".175" gradientTransform="matrix(7.5205 5.0863 5.5088 -8.1451 -88.557 187.152)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#9c0600" stop-opacity=".999"></stop>
+         <stop offset="1" stop-color="#9c0600" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_Nr4iEX2r)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <defs>
+         <filter id="gradient-column_Nr4iEX2s" width="6.9" height="5.4" x="-.2" y="7.2" filterUnits="userSpaceOnUse">
+            <feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 1 0"></feColorMatrix>
+         </filter>
+      </defs>
+      <mask id="gradient-column_Nr4iEX2u" width="6.9" height="5.4" x="-.2" y="7.2" maskUnits="userSpaceOnUse">
+         <path fill="#fff" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd" filter="url(#gradient-column_Nr4iEX2s)"></path>
+      </mask>
+      <radialGradient id="gradient-column_Nr4iEX2t" cx="-2.204" cy="20.844" r="1.226" gradientTransform="matrix(4.3582 3.2271 3.227 -4.3582 -57.739 105.424)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#eda83a"></stop>
+         <stop offset="1" stop-color="#ffdc5e"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_Nr4iEX2t)" fill-rule="evenodd" d="M1.3 7.7c-.5-.5-1.4-.8-1.5.4-.1.9.3 2.5 1.4 3.4 2.8 2.2 5.3 1 5.4-.6.1-1.2-1.4-1.1-1.8-1.1v-.1c.1-.1.3-.2.4-.3.4-.3.2-.8-.3-.7-.1 0-1.3.4-2.1.1-.8-.3-.9-.6-1.5-1.1z" clip-rule="evenodd" mask="url(#gradient-column_Nr4iEX2u)"></path>
+      <radialGradient id="gradient-column_Nr4iEX2v" cx="15.654" cy="7.737" r="8.846" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#eda83a"></stop>
+         <stop offset="1" stop-color="#ffdc5e"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_Nr4iEX2v)" d="M14.3 7.8c.3-.6.8-.4 1.1-.3.4.1.7.4.7 1 0 1.5-.2 2.9-1.5 4.3-2.3 2.6-6.2 2.2-6.6.6-.3-1.2 1.1-1.4 1.6-1.4v-.1c-.2-.1-.3-.2-.5-.3-.4-.3-.3-.9.2-.8.6.1 1.4.3 2 .2 1.9-.2 2.2-1.7 3-3.2z"></path>
+    </svg>
+                      </div>
+                      <p class="fb-post__reactions__text flex-grow">
+                        673
+                      </p>
+                      <p class="fb-post__reactions__comments-text flex-shrink-0">
+                        26 Comments
+                      </p>
+                  </div>
+                  <div class="fb-post__ctas overflow-hidden">
+                    <div class="fb-post__ctas__btn flex-center">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M8 10V20M8 10L4 9.99998V20L8 20M8 10L13.1956 3.93847C13.6886 3.3633 14.4642 3.11604 15.1992 3.29977L15.2467 3.31166C16.5885 3.64711 17.1929 5.21057 16.4258 6.36135L14 9.99998H18.5604C19.8225 9.99998 20.7691 11.1546 20.5216 12.3922L19.3216 18.3922C19.1346 19.3271 18.3138 20 17.3604 20L8 20" stroke="currentColor" stroke-width="1.44" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                      Like
+                    </div>
+                    <div class="fb-post__ctas__btn flex-center">
+                      <svg
+                        width="20"
+                        height="20"
+                        viewBox="-3.2 -3.2 38.40 38.40"
+                        xmlns="http://www.w3.org/2000/svg"
+                        fill="currentColor"
+                      >
+                        <g stroke-width="1.92" fill="none" fill-rule="evenodd">
+                          <g transform="translate(-100.000000, -255.000000)" fill="currentColor">
+                            <path d="M116,281 C114.832,281 113.704,280.864 112.62,280.633 L107.912,283.463 L107.975,278.824 C104.366,276.654 102,273.066 102,269 C102,262.373 108.268,257 116,257 C123.732,257 130,262.373 130,269 C130,275.628 123.732,281 116,281 L116,281 Z M116,255 C107.164,255 100,261.269 100,269 C100,273.419 102.345,277.354 106,279.919 L106,287 L113.009,282.747 C113.979,282.907 114.977,283 116,283 C124.836,283 132,276.732 132,269 C132,261.269 124.836,255 116,255 L116,255 Z" sketch:type="MSShapeGroup"></path>
+                          </g>
+                        </g>
+                      </svg>
+                      Comment
+                    </div>
+                    <div class="fb-post__ctas__btn flex-center">
+                      <svg
+                        fill="currentColor"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 32 32"
+                        xmlns="http://www.w3.org/2000/svg"
+                        stroke="currentColor"
+                        stroke-width="0.00032"
+                      >
+                        <path d="M29.28,12.47,18.6,3.62a2,2,0,0,0-2.17-.27,2,2,0,0,0-1.15,1.81v2A19.82,19.82,0,0,0,2,25.94a19.18,19.18,0,0,0,.25,3.11,1,1,0,0,0,.82.83h.17a1,1,0,0,0,.88-.53,17.29,17.29,0,0,1,11.16-8.68v2.16a2,2,0,0,0,1.15,1.81,2.09,2.09,0,0,0,.88.2,2,2,0,0,0,1.29-.48l4.86-4,.09-.07,5.73-4.75a2,2,0,0,0,0-3.06Zm-6.93,6.2-.09.07-5,4.1V19.42a.19.19,0,0,0,0-.08s0-.06,0-.09,0-.07-.05-.11a1.34,1.34,0,0,0-.07-.18A.57.57,0,0,0,17,18.8a.49.49,0,0,0-.12-.13,1,1,0,0,0-.17-.12l-.15-.07-.22,0-.1,0-.08,0h-.09A19.19,19.19,0,0,0,4,25.85a17.81,17.81,0,0,1,12.56-17l.05,0a1.11,1.11,0,0,0,.19-.09A1.43,1.43,0,0,0,17,8.63l.12-.14a.54.54,0,0,0,.1-.16.85.85,0,0,0,.06-.17,1.3,1.3,0,0,0,0-.21.43.43,0,0,0,0,0l0-2.74L28,14Z"/>
+                      </svg>
+                      Share
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li><li class="splide__slide">
+              <div
+                class="splide__slide__container"
+                style="--index:3;"
+              >
+                <div class="fb-post custom-border-hex">
+                  <div class="fb-post__top flex">
+                    <div class="fb-post__profile-picture media media--transparent circle flex-shrink-0">
+                        <img src="/risebands-demo/cdn/shop/files/maddy.png" alt="" width="100" loading="lazy">
+                    </div>
+                    <div class="fb-post__top__info flex-grow">
+                      <p class="fb-post__author text--bold flex flex-align-center">
+                        Client vérifié
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="16"
+                            height="16"
+                            class="verified-icon"
+                            viewBox="0 0 122.88 116.87"
+                          >
+                            <polygon fill='#0866FF' fill-rule="evenodd" points="61.37 8.24 80.43 0 90.88 17.79 111.15 22.32 109.15 42.85 122.88 58.43 109.2 73.87 111.15 94.55 91 99 80.43 116.87 61.51 108.62 42.45 116.87 32 99.08 11.73 94.55 13.73 74.01 0 58.43 13.68 42.99 11.73 22.32 31.88 17.87 42.45 0 61.37 8.24 61.37 8.24"/>
+                            <path fill='#fff' d="M37.92,65c-6.07-6.53,3.25-16.26,10-10.1,2.38,2.17,5.84,5.34,8.24,7.49L74.66,39.66C81.1,33,91.27,42.78,84.91,49.48L61.67,77.2a7.13,7.13,0,0,1-9.9.44C47.83,73.89,42.05,68.5,37.92,65Z"/>
+                          </svg>
+                      </p>
+                        <p class="fb-post__time">
+                          2 weeks ago
+                        </p>
+                    </div>
+                    <div class="fb-post__top__optionsflex-shrink-0">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="16"
+                        width="14"
+                        viewBox="0 0 448 512"
+                        fill="currentColor"
+                      >
+                        <path d="M8 256a56 56 0 1 1 112 0A56 56 0 1 1 8 256zm160 0a56 56 0 1 1 112 0 56 56 0 1 1 -112 0zm216-56a56 56 0 1 1 0 112 56 56 0 1 1 0-112z"/>
+                      </svg>
+                    </div>
+                  </div>
+                  <div class="fb-post__content">
+                      <div class="fb-post__content__text">
+                        <p>It’s easy to program and works great. I set mind for three different times it reminds me to take my medication. A bit pricey but definitely worth the money.</p>
+                      </div>
+                  </div>
+                  <div class="fb-post__reactions flex overflow-hidden">
+                      <div class="fb-post__reactions__icons flex flex-shrink-0">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 16 16">
+      <defs>
+        <linearGradient id="gradient-column_a8NzyC0" x1="8" x2="8" y2="16" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#18AFFF"/>
+          <stop offset="1" stop-color="#0062DF"/>
+        </linearGradient>
+      </defs>
+      <path fill="url(#gradient-column_a8NzyC0)" d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0Z"/>
+      <path fill="#fff" d="M12.162 7.338c.176.123.338.245.338.674 0 .43-.229.604-.474.725.1.163.132.36.089.546-.077.344-.392.611-.672.69.121.194.159.385.015.62-.185.295-.346.407-1.058.407H7.5c-.988 0-1.5-.546-1.5-1V7.665c0-1.23 1.467-2.275 1.467-3.13L7.361 3.47c-.005-.065.008-.224.058-.27.08-.079.301-.2.635-.2.218 0 .363.041.534.123.581.277.732.978.732 1.542 0 .271-.414 1.083-.47 1.364 0 0 .867-.192 1.879-.199 1.061-.006 1.749.19 1.749.842 0 .261-.219.523-.316.666ZM3.6 7h.8a.6.6 0 0 1 .6.6v3.8a.6.6 0 0 1-.6.6h-.8a.6.6 0 0 1-.6-.6V7.6a.6.6 0 0 1 .6-.6Z"/>
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 16 16">
+      <defs>
+        <linearGradient id="gradient-column_a8NzyC1" x1="8" x2="8" y2="16" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#FF6680"/>
+          <stop offset="1" stop-color="#E61739"/>
+        </linearGradient>
+      </defs>
+      <path fill="url(#gradient-column_a8NzyC1)" d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0Z"></path>
+      <path fill="#fff" d="M10.473 4C8.275 4 8 5.824 8 5.824S7.726 4 5.528 4c-2.114 0-2.73 2.222-2.472 3.41C3.736 10.55 8 12.75 8 12.75s4.265-2.2 4.945-5.34c.257-1.188-.36-3.41-2.472-3.41Z"></path>
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 16 16">
+      <linearGradient id="gradient-column_a8NzyC2a" x1="-2.313" x2="-2.313" y1="19.862" y2="20.738" gradientTransform="matrix(16 0 0 -16 45 333)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#f28a2d"></stop>
+         <stop offset="1" stop-color="#fde86f"></stop>
+      </linearGradient>
+      <path fill="url(#gradient-column_a8NzyC2a)" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_a8NzyC2b" cx="-2.313" cy="20.313" r=".5" gradientTransform="matrix(16 0 0 -16 45 333)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#f28a2d" stop-opacity="0"></stop>
+         <stop offset="1" stop-color="#f08423" stop-opacity=".34"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_a8NzyC2b)" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_a8NzyC2c" cx="-2.644" cy="20.358" r=".101" gradientTransform="matrix(14.5998 6.5456 5.063 -11.2928 -62.74 255.526)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#f28a2d" stop-opacity=".5"></stop>
+         <stop offset="1" stop-color="#f28a2d" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_a8NzyC2c)" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_a8NzyC2d" cx="-2.227" cy="19.541" r=".283" gradientTransform="matrix(12.5663 -9.904 -3.6032 -4.5717 110.263 79.053)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#f28a2d" stop-opacity=".5"></stop>
+         <stop offset="1" stop-color="#f28a2d" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_a8NzyC2d)" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_a8NzyC2e" cx="-2.531" cy="19.776" r=".107" gradientTransform="matrix(15.7394 -2.8762 -.572 -3.1299 56.242 56.647)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#d45f00" stop-opacity=".15"></stop>
+         <stop offset="1" stop-color="#f28a2d" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_a8NzyC2e)" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_a8NzyC2f" cx="-2.098" cy="20.131" r=".106" gradientTransform="matrix(15.6768 3.1995 .6363 -3.1176 30.972 71.62)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#d45f00" stop-opacity=".15"></stop>
+         <stop offset="1" stop-color="#d45f00" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_a8NzyC2f)" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd"></path>
+      <linearGradient id="gradient-column_a8NzyC2g" x1="-1.619" x2="-1.619" y1="18.2" y2="16.681" gradientTransform="matrix(3.4035 0 0 -.9374 13.51 22.37)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#482314"></stop>
+         <stop offset="1" stop-color="#9a4111"></stop>
+      </linearGradient>
+      <path fill="url(#gradient-column_a8NzyC2g)" fill-rule="evenodd" d="M9.7 5.9c-.1-.3-3.3-.3-3.4 0-.1.3.6.7 1.7.7s1.8-.4 1.7-.7z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_a8NzyC2h" cx="-3.9" cy="18.924" r=".872" gradientTransform="matrix(0 -2.1326 -2.1327 0 45.352 -4.046)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#3b446b"></stop>
+         <stop offset=".688" stop-color="#202340"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_a8NzyC2h)" fill-rule="evenodd" d="M6 4.1c0 .7-.4.9-1 1-.6.1-1.1-.2-1.1-1 0-.6.3-1.4 1.1-1.4.7 0 1 .8 1 1.4z" clip-rule="evenodd"></path>
+      <path fill="#4e506a" fill-rule="evenodd" d="M4.9 3.1c.1.1.1.4-.1.5-.1.1-.3.2-.4 0s-.1-.3 0-.5c.2-.1.4-.1.5 0z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_a8NzyC2i" cx="-3.914" cy="18.924" r=".872" gradientTransform="matrix(0 -2.1326 -2.1327 0 51.366 -4.077)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#3b446b"></stop>
+         <stop offset=".688" stop-color="#202340"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_a8NzyC2i)" fill-rule="evenodd" d="M10 4.1c0 .7.4.9 1.1 1 .6.1 1.1-.2 1.1-1 0-.6-.3-1.4-1.1-1.4S10 3.5 10 4.1z" clip-rule="evenodd"></path>
+      <path fill="#4e506a" fill-rule="evenodd" d="M11 3.1c.1.1 0 .3-.1.5-.1.1-.3.1-.4 0s0-.3.1-.5c.2-.2.3-.2.4 0z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_a8NzyC2j" cx="-5.202" cy="20.231" r=".298" gradientTransform="matrix(-.339 -1.3177 -6.1081 1.5713 126.811 -36.933)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#e38200"></stop>
+         <stop offset="1" stop-color="#cd6700"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_a8NzyC2j)" fill-rule="evenodd" d="M3.4 2.1c-.2.2 0 .5.3.4.6-.3 1.8-.6 2.8-.5.3 0 .4 0 .3-.4 0-.3-.4-.5-1.2-.4-1.2.1-2 .7-2.2.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_a8NzyC2k" cx="-4.247" cy="20.267" r=".314" gradientTransform="matrix(.2577 -1.3359 -7.9278 -1.5293 172.702 26.852)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#e38200"></stop>
+         <stop offset="1" stop-color="#cd6700"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_a8NzyC2k)" fill-rule="evenodd" d="M10.4 1.2c-.8-.1-1.2.1-1.2.4-.1.4 0 .4.3.4 1.1-.1 2.3.2 2.8.5.4.2.5-.2.3-.4s-1-.8-2.2-.9z" clip-rule="evenodd"></path>
+      <linearGradient id="gradient-column_a8NzyC2l" x1="-2.17" x2="-2.407" y1="20.358" y2="19.647" gradientTransform="matrix(9.7496 0 0 -9.079 27.91 194.578)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#f34462"></stop>
+         <stop offset="1" stop-color="#cc0820"></stop>
+      </linearGradient>
+      <path fill="url(#gradient-column_a8NzyC2l)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_a8NzyC2m" cx="-1.839" cy="20.363" r=".29" gradientTransform="matrix(8.51 3.1636 3.1637 -8.51 -39.932 190.042)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#ff7091" stop-opacity=".7"></stop>
+         <stop offset="1" stop-color="#fe6d8e" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_a8NzyC2m)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_a8NzyC2n" cx="-2.308" cy="20.509" r=".29" gradientTransform="matrix(8.51 3.1636 3.1637 -8.51 -40.975 191.442)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#ff7091" stop-opacity=".7"></stop>
+         <stop offset="1" stop-color="#fe6d8e" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_a8NzyC2n)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_a8NzyC2o" cx="-2.505" cy="20.75" r=".249" gradientTransform="matrix(-1.8271 8.8932 12.246 2.5158 -254.697 -18.163)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#9c0600"></stop>
+         <stop offset="1" stop-color="#9c0600" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_a8NzyC2o)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_a8NzyC2p" cx="-1.547" cy="20.349" r=".15" gradientTransform="matrix(7.812 4.6261 5.8059 -9.8043 -94.645 218.657)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#9c0600" stop-opacity=".5"></stop>
+         <stop offset="1" stop-color="#9c0600" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_a8NzyC2p)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_a8NzyC2q" cx="-2.763" cy="20.429" r=".13" gradientTransform="matrix(8.5228 -3.1289 -4.0321 -10.983 107.977 224.84)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#9c0600" stop-opacity=".5"></stop>
+         <stop offset="1" stop-color="#9c0600" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_a8NzyC2q)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_a8NzyC2r" cx="-1.795" cy="20.148" r=".175" gradientTransform="matrix(7.5205 5.0863 5.5088 -8.1451 -88.557 187.152)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#9c0600" stop-opacity=".999"></stop>
+         <stop offset="1" stop-color="#9c0600" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_a8NzyC2r)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <defs>
+         <filter id="gradient-column_a8NzyC2s" width="6.9" height="5.4" x="-.2" y="7.2" filterUnits="userSpaceOnUse">
+            <feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 1 0"></feColorMatrix>
+         </filter>
+      </defs>
+      <mask id="gradient-column_a8NzyC2u" width="6.9" height="5.4" x="-.2" y="7.2" maskUnits="userSpaceOnUse">
+         <path fill="#fff" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd" filter="url(#gradient-column_a8NzyC2s)"></path>
+      </mask>
+      <radialGradient id="gradient-column_a8NzyC2t" cx="-2.204" cy="20.844" r="1.226" gradientTransform="matrix(4.3582 3.2271 3.227 -4.3582 -57.739 105.424)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#eda83a"></stop>
+         <stop offset="1" stop-color="#ffdc5e"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_a8NzyC2t)" fill-rule="evenodd" d="M1.3 7.7c-.5-.5-1.4-.8-1.5.4-.1.9.3 2.5 1.4 3.4 2.8 2.2 5.3 1 5.4-.6.1-1.2-1.4-1.1-1.8-1.1v-.1c.1-.1.3-.2.4-.3.4-.3.2-.8-.3-.7-.1 0-1.3.4-2.1.1-.8-.3-.9-.6-1.5-1.1z" clip-rule="evenodd" mask="url(#gradient-column_a8NzyC2u)"></path>
+      <radialGradient id="gradient-column_a8NzyC2v" cx="15.654" cy="7.737" r="8.846" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#eda83a"></stop>
+         <stop offset="1" stop-color="#ffdc5e"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_a8NzyC2v)" d="M14.3 7.8c.3-.6.8-.4 1.1-.3.4.1.7.4.7 1 0 1.5-.2 2.9-1.5 4.3-2.3 2.6-6.2 2.2-6.6.6-.3-1.2 1.1-1.4 1.6-1.4v-.1c-.2-.1-.3-.2-.5-.3-.4-.3-.3-.9.2-.8.6.1 1.4.3 2 .2 1.9-.2 2.2-1.7 3-3.2z"></path>
+    </svg>
+                      </div>
+                      <p class="fb-post__reactions__text flex-grow">
+                        1.1k
+                      </p>
+                      <p class="fb-post__reactions__comments-text flex-shrink-0">
+                        74 Comments
+                      </p>
+                  </div>
+                  <div class="fb-post__ctas overflow-hidden">
+                    <div class="fb-post__ctas__btn flex-center">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M8 10V20M8 10L4 9.99998V20L8 20M8 10L13.1956 3.93847C13.6886 3.3633 14.4642 3.11604 15.1992 3.29977L15.2467 3.31166C16.5885 3.64711 17.1929 5.21057 16.4258 6.36135L14 9.99998H18.5604C19.8225 9.99998 20.7691 11.1546 20.5216 12.3922L19.3216 18.3922C19.1346 19.3271 18.3138 20 17.3604 20L8 20" stroke="currentColor" stroke-width="1.44" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                      Like
+                    </div>
+                    <div class="fb-post__ctas__btn flex-center">
+                      <svg
+                        width="20"
+                        height="20"
+                        viewBox="-3.2 -3.2 38.40 38.40"
+                        xmlns="http://www.w3.org/2000/svg"
+                        fill="currentColor"
+                      >
+                        <g stroke-width="1.92" fill="none" fill-rule="evenodd">
+                          <g transform="translate(-100.000000, -255.000000)" fill="currentColor">
+                            <path d="M116,281 C114.832,281 113.704,280.864 112.62,280.633 L107.912,283.463 L107.975,278.824 C104.366,276.654 102,273.066 102,269 C102,262.373 108.268,257 116,257 C123.732,257 130,262.373 130,269 C130,275.628 123.732,281 116,281 L116,281 Z M116,255 C107.164,255 100,261.269 100,269 C100,273.419 102.345,277.354 106,279.919 L106,287 L113.009,282.747 C113.979,282.907 114.977,283 116,283 C124.836,283 132,276.732 132,269 C132,261.269 124.836,255 116,255 L116,255 Z" sketch:type="MSShapeGroup"></path>
+                          </g>
+                        </g>
+                      </svg>
+                      Comment
+                    </div>
+                    <div class="fb-post__ctas__btn flex-center">
+                      <svg
+                        fill="currentColor"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 32 32"
+                        xmlns="http://www.w3.org/2000/svg"
+                        stroke="currentColor"
+                        stroke-width="0.00032"
+                      >
+                        <path d="M29.28,12.47,18.6,3.62a2,2,0,0,0-2.17-.27,2,2,0,0,0-1.15,1.81v2A19.82,19.82,0,0,0,2,25.94a19.18,19.18,0,0,0,.25,3.11,1,1,0,0,0,.82.83h.17a1,1,0,0,0,.88-.53,17.29,17.29,0,0,1,11.16-8.68v2.16a2,2,0,0,0,1.15,1.81,2.09,2.09,0,0,0,.88.2,2,2,0,0,0,1.29-.48l4.86-4,.09-.07,5.73-4.75a2,2,0,0,0,0-3.06Zm-6.93,6.2-.09.07-5,4.1V19.42a.19.19,0,0,0,0-.08s0-.06,0-.09,0-.07-.05-.11a1.34,1.34,0,0,0-.07-.18A.57.57,0,0,0,17,18.8a.49.49,0,0,0-.12-.13,1,1,0,0,0-.17-.12l-.15-.07-.22,0-.1,0-.08,0h-.09A19.19,19.19,0,0,0,4,25.85a17.81,17.81,0,0,1,12.56-17l.05,0a1.11,1.11,0,0,0,.19-.09A1.43,1.43,0,0,0,17,8.63l.12-.14a.54.54,0,0,0,.1-.16.85.85,0,0,0,.06-.17,1.3,1.3,0,0,0,0-.21.43.43,0,0,0,0,0l0-2.74L28,14Z"/>
+                      </svg>
+                      Share
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li></ul>
+      </div>
+      <div class="splide__dots-and-arrows">
+        <ul class="splide__pagination"></ul>
+        <div class="splide__arrows"></div>
+      </div>
+    </div>
+      </splide-component>
+  </div>
+</div>
+13:["$","section","facebook_testimonials_nPqiUw",{"id":"shopify-section-template--32421932532044__facebook_testimonials_nPqiUw","className":"shopify-section section","data-pdp":"","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$33"}}]
+34:Ta47,<style data-shopify>.section-template--32421932532044__image_with_text_qwK7Xg-padding {
+    padding-top: 0px;
+    padding-bottom: 16px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-template--32421932532044__image_with_text_qwK7Xg-padding {
+      padding-top: 36px;
+      padding-bottom: 36px;
+    }
+    #image-with-text-template--32421932532044__image_with_text_qwK7Xg .image-with-text__media-item {
+      width: 50%;
+    }
+    #image-with-text-template--32421932532044__image_with_text_qwK7Xg .image-with-text__text-item {
+      width: 50%;
+    }
+  }
+  .color-scheme-template--32421932532044__image_with_text_qwK7Xg.color-custom {
+    --color-background: 46, 42, 57;
+    --gradient-background: #2e2a39;
+    --color-foreground: 255, 255, 255;
+    --color-button: 221, 29, 29;
+    --color-button-text: 255, 255, 255;
+    --color-base-outline-button-labels: 221, 29, 29;
+  }
+  .section-color-scheme-template--32421932532044__image_with_text_qwK7Xg.color-custom {
+    --color-background: 255, 255, 255;
+    --gradient-background: #ffffff;
+  }</style><div
+  id="image-with-text-template--32421932532044__image_with_text_qwK7Xg"
+  class="section-color-scheme-template--32421932532044__image_with_text_qwK7Xg color-background-1 gradient content-for-grouping animate-section animate--shown always-display"
+>
+  <div class="image-with-text image-with-text--no-overlap image-with-text--mobile-normal page-width isolate collapse-corners same-colors collapse-padding section-template--32421932532044__image_with_text_qwK7Xg-padding">
+    <div class="image-with-text__grid grid grid--gapless grid--1-col animate-item">
+      <div class="image-with-text__media-item image-with-text__media-item--top grid__item">
+        <div
+          class="image-with-text__media image-with-text__media--adapt gradient color-scheme-template--32421932532044__image_with_text_qwK7Xg color-background-1 global-media-settings media"
+            style="padding-bottom: 110.83984375%;"
+        ><img src="/risebands-demo/cdn/shop/files/Izdelek_brez_naslova_6.png" alt="" width="1500" height="1663" loading="lazy">
+</div>
+      </div>
+      <div class="image-with-text__text-item grid__item">
+        <div
+          id="ImageWithText--template--32421932532044__image_with_text_qwK7Xg"
+          class="image-with-text__content image-with-text__content--top image-with-text__content--desktop-left image-with-text__content--mobile-left image-with-text__content--adapt gradient color-background-1 color-scheme-template--32421932532044__image_with_text_qwK7Xg content-container block-margins"
+        >
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+14:["$","div","image_with_text_qwK7Xg",{"id":"shopify-section-template--32421932532044__image_with_text_qwK7Xg","className":"shopify-section section","data-pdp":"","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$34"}}]
+35:T12d5,<style data-shopify>.section-template--32421932532044__image_with_text_TyU8rk-padding {
+    padding-top: 0px;
+    padding-bottom: 16px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-template--32421932532044__image_with_text_TyU8rk-padding {
+      padding-top: 36px;
+      padding-bottom: 36px;
+    }
+    #image-with-text-template--32421932532044__image_with_text_TyU8rk .image-with-text__media-item {
+      width: 50%;
+    }
+    #image-with-text-template--32421932532044__image_with_text_TyU8rk .image-with-text__text-item {
+      width: 50%;
+    }
+  }
+  .color-scheme-template--32421932532044__image_with_text_TyU8rk.color-custom {
+    --color-background: 46, 42, 57;
+    --gradient-background: #2e2a39;
+    --color-foreground: 255, 255, 255;
+    --color-button: 221, 29, 29;
+    --color-button-text: 255, 255, 255;
+    --color-base-outline-button-labels: 221, 29, 29;
+  }
+  .section-color-scheme-template--32421932532044__image_with_text_TyU8rk.color-custom {
+    --color-background: 255, 255, 255;
+    --gradient-background: #ffffff;
+  }</style><div
+  id="image-with-text-template--32421932532044__image_with_text_TyU8rk"
+  class="section-color-scheme-template--32421932532044__image_with_text_TyU8rk color-background-1 gradient content-for-grouping animate-section animate--shown always-display"
+>
+  <div class="image-with-text image-with-text--no-overlap image-with-text--mobile-reverse page-width isolate collapse-corners same-colors collapse-padding section-template--32421932532044__image_with_text_TyU8rk-padding">
+    <div class="image-with-text__grid grid grid--gapless grid--1-col animate-item">
+      <div class="image-with-text__media-item image-with-text__media-item--top grid__item">
+        <div
+          class="image-with-text__media image-with-text__media--adapt gradient color-scheme-template--32421932532044__image_with_text_TyU8rk color-background-1 global-media-settings media"
+            style="padding-bottom: 100.0%;"
+        ><internal-video
+                data-autoplay="true" data-no-play-btn="true"
+            >
+              <video autoplay
+                poster="/risebands-demo/cdn/shop/files/preview_images/5c2b429a8a584077ba2032b79129516d.thumbnail.0000000000.jpg"
+                  loop
+                  muted
+                width="100%"
+                height="auto"
+                preload="metadata"
+                playsinline
+                disablepictureinpicture
+              >
+                  <source
+                      src="/risebands-demo/cdn/shop/videos/c/vp/5c2b429a8a584077ba2032b79129516d/5c2b429a8a584077ba2032b79129516d.HD-720p-4.5Mbps-59886328.mp4"
+                    type="video/mp4"
+                  >
+              </video>
+              <button
+                class="internal-video__play"
+                  style="visibility: hidden;"
+              >
+                <div class="play-button color-accent-1"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  aria-hidden="true"
+  focusable="false"
+  class="icon icon-play"
+  fill="none"
+  viewBox="0 0 10 14"
+>
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M1.48177 0.814643C0.81532 0.448245 0 0.930414 0 1.69094V12.2081C0 12.991 0.858787 13.4702 1.52503 13.0592L10.5398 7.49813C11.1918 7.09588 11.1679 6.13985 10.4965 5.77075L1.48177 0.814643Z" fill="currentColor"/>
+</svg>
+</div>
+              </button>
+            </internal-video></div>
+      </div>
+      <div class="image-with-text__text-item grid__item">
+        <div
+          id="ImageWithText--template--32421932532044__image_with_text_TyU8rk"
+          class="image-with-text__content image-with-text__content--top image-with-text__content--desktop-left image-with-text__content--mobile-left image-with-text__content--adapt gradient color-background-1 color-scheme-template--32421932532044__image_with_text_TyU8rk content-container block-margins"
+        >
+<style>
+</style>
+<h2
+  class="
+    heading heading-AVytSTFRzUEQwMjBZS__heading_bwgPCh
+    h1
+      title-with-highlight-1--color
+      title-with-highlight-2--italic
+    always-display
+  "
+  style="
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+      --hightlight-1--color:#6d388b;
+    --hightlight-1--underline-thickness:2px;
+    --hightlight-2--underline-thickness:2px;
+  "
+  role="region"
+  aria-label="How it works"
+>
+  How it works
+</h2>
+<style>
+  .rich-text-block-AQmwxdFlKOFFYdTdCd__text_iqxE4n p {
+    font-size: 1.4rem;
+  }
+</style>
+<div
+  class="
+    rich-text-block rich-text-block-AQmwxdFlKOFFYdTdCd__text_iqxE4n rte
+    always-display
+  "
+  style="
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+  "
+>
+  <p>You put the wristband on before you go to sleep and easily set the alarm clock. When the alarm clock goes off, you turn it off and put the wristband back on your nightstand.</p>
+</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+15:["$","div","image_with_text_TyU8rk",{"id":"shopify-section-template--32421932532044__image_with_text_TyU8rk","className":"shopify-section section","data-pdp":"","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$35"}}]
+36:T737,<style data-shopify>.section-template--32421932532044__collapsible_content_9DQGtV-padding {
+    padding-top: 27px;
+    padding-bottom: 27px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-template--32421932532044__collapsible_content_9DQGtV-padding {
+      padding-top: 36px;
+      padding-bottom: 36px;
+    }
+  }
+  .color-scheme-template--32421932532044__collapsible_content_9DQGtV.color-custom {
+    --color-background: 249, 249, 249;
+    --gradient-background: #f9f9f9;
+    --color-foreground: 46, 42, 57;
+  }
+  .container-color-scheme-template--32421932532044__collapsible_content_9DQGtV.color-custom {
+    --color-background: 255, 255, 255;
+    --gradient-background: #ffffff;
+    --color-foreground: 46, 42, 57;
+  }</style><div class="color-scheme-template--32421932532044__collapsible_content_9DQGtV color-custom gradient content-for-grouping animate-section animate--shown always-display">
+  <div class="collapsible-content collapsible-none-layout isolate content-container content-container--full-width">
+    <div class="collapsible-content__wrapper section-template--32421932532044__collapsible_content_9DQGtV-padding">
+      <div class="collapsible-content-wrapper-narrow">
+        <div class="collapsible-content__header animate-item animate-item--child index-0" style="text-align: center;">
+<h2 class="collapsible-content__heading h1 title-with-highlight" style='--hightlight-color:#6d388b'>
+              Frequently Asked Questions
+            </h2>
+        </div>
+        <div class="grid grid--1-col grid--2-col-tablet collapsible-content__grid collapsible-content__grid--reverse">
+          <div class="grid__item"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<style> #shopify-section-template--32421932532044__collapsible_content_9DQGtV .h4.accordion__title {font-family: "Muli", sans-serif;} </style>16:["$","section","collapsible_content_9DQGtV",{"id":"shopify-section-template--32421932532044__collapsible_content_9DQGtV","className":"shopify-section section","data-pdp":"","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$36"}}]
+37:Te7d,<style data-shopify>.section-template--32421932532044__icon_bar_FXxMhY-padding {
+    padding-top: 27px;
+    padding-bottom: 36px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-template--32421932532044__icon_bar_FXxMhY-padding {
+      padding-top: 36px;
+      padding-bottom: 48px;
+    }
+  }
+  .color-scheme-template--32421932532044__icon_bar_FXxMhY.color-custom {
+    --color-background: 255, 255, 255;
+    --gradient-background: #ffffff;
+    --color-foreground: 46, 42, 57;
+  }
+  .cards-color-scheme-template--32421932532044__icon_bar_FXxMhY.color-custom {
+    --color-background: 243, 243, 243;
+    --gradient-background: #f3f3f3;
+    --color-foreground: 46, 42, 57;
+  }</style><div
+  class="icon-bar multicolumn animate-section animate--shown color-scheme-template--32421932532044__icon_bar_FXxMhY color-background-1 gradient content-for-grouping always-display"
+  data-mobile-columns="1"
+>
+<div
+    class="page-width mobile-full-page section-template--32421932532044__icon_bar_FXxMhY-padding isolate"
+    style="--columns-desktop: 4;--columns-mobile: 1;--gap-desktop:40px;--gap-mobile:px;"
+  >
+    <div class="animate-item animate-item--child index-0">
+        <div class="title-wrapper-with-link title-wrapper--self-padded-mobile title-wrapper--no-top-margin">
+<h2
+  class="
+    title
+    heading heading-template--32421932532044__icon_bar_FXxMhY center
+    h2  
+      title-with-highlight-1--color
+      title-with-highlight-2--italic
+  "
+  style="
+      --hightlight-1--color:#6d388b;
+    --hightlight-1--underline-thickness:2px;
+    --hightlight-2--underline-thickness:2px;
+  "
+  role="region"
+  aria-label="Get in touch with our team"
+>
+  Get in touch with our team
+</h2>
+        </div>
+    </div>
+      <splide-component
+        data-type="slide"
+        data-autoplay="false"
+        data-autoplay-speed="5"
+        data-arrows-color="inverse"
+        data-dots-color="inverse"
+        data-slides-desktop="4"
+        data-per-move-desktop="1"
+        data-gap-desktop="40"
+        data-side-padding-desktop="0"
+        data-padding-calc-desktop="true"
+        data-slides-mobile="1"
+        data-gap-mobile="15"
+          data-side-padding-mobile="15"
+          data-destroy-desktop="true"
+      >
+    <div
+      class="splide splide--desktop-dots-hidden splide--mobile-dots-hidden splide--desktop-arrows-hidden splide--desktop-arrows-outside splide--mobile-arrows-hidden splide--transparent-arrows splide--destroy-desktop"
+    >
+      <div class="splide__track">
+        <ul class="splide__list"><li class="splide__slide">
+              <div
+                class="splide__slide__container"
+                style="--index:1;"
+              >
+                <div class="icon-bar-card icon-bar-card--vertical multicolumn-card center content-container cards-color-scheme-template--32421932532044__icon_bar_FXxMhY color-background-1 gradient multicolumn--same-bgs animate-item animate-item--child">
+                  <div class="icon-bar-card__icon icon-bar-card__icon--medium text-color-accent-1 flex-shrink-0"><img
+                        src="/risebands-demo/cdn/shop/files/email.png"
+                          role="presentation"
+                        height="auto"
+                        width="auto"
+                        loading="lazy"
+                      ></div>
+                    <div class="multicolumn-card__info"><div class="rte"><p>Send an email to support@risebands.com</p></div></div>
+                </div>
+              </div>
+            </li></ul>
+      </div>
+      <div class="splide__dots-and-arrows">
+        <ul class="splide__pagination"></ul>
+        <div class="splide__arrows"></div>
+      </div>
+    </div>
+      </splide-component>
+  </div>
+</div>
+17:["$","section","icon_bar_FXxMhY",{"id":"shopify-section-template--32421932532044__icon_bar_FXxMhY","className":"shopify-section section","data-pdp":"","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$37"}}]
+18:["$","div","b321ab88-2b59-4dba-bade-54885c874ca5",{"className":"shopify-section","children":[["$","style",null,{"children":"\n        .shell-divider-b321ab88-2b59-4dba-bade-54885c874ca5-shape.color-custom { --color-background: 19, 41, 75; }\n        .shell-divider-b321ab88-2b59-4dba-bade-54885c874ca5-bg.color-custom { --color-background: 255, 255, 255; }\n        .shell-divider-b321ab88-2b59-4dba-bade-54885c874ca5-pad { height: 0px; }\n      "}],["$","div",null,{"className":"shell-divider-b321ab88-2b59-4dba-bade-54885c874ca5-pad color-background-1 shell-divider-b321ab88-2b59-4dba-bade-54885c874ca5-bg always-display","children":" "}],["$","div",null,{"className":"section-divider color-background-1 shell-divider-b321ab88-2b59-4dba-bade-54885c874ca5-bg always-display","children":["$","div",null,{"className":"section-divider__svg color-custom shell-divider-b321ab88-2b59-4dba-bade-54885c874ca5-shape","children":["$","svg",null,{"className":"waves-animated-1","xmlns":"http://www.w3.org/2000/svg","xmlnsXlink":"http://www.w3.org/1999/xlink","viewBox":"0 24 150 28","preserveAspectRatio":"none","children":[["$","defs",null,{"children":["$","path",null,{"id":"gentle-wave-b321ab88-2b59-4dba-bade-54885c874ca5","d":"M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z"}]}],["$","g",null,{"className":"parallax1","children":["$","use",null,{"href":"#gentle-wave-b321ab88-2b59-4dba-bade-54885c874ca5","x":"50","y":"3","fill":"currentColor"}]}],["$","g",null,{"className":"parallax2","children":["$","use",null,{"href":"#gentle-wave-b321ab88-2b59-4dba-bade-54885c874ca5","x":"50","y":"0","fill":"currentColor"}]}],["$","g",null,{"className":"parallax3","children":["$","use",null,{"href":"#gentle-wave-b321ab88-2b59-4dba-bade-54885c874ca5","x":"50","y":"9","fill":"currentColor"}]}],["$","g",null,{"className":"parallax4","children":["$","use",null,{"href":"#gentle-wave-b321ab88-2b59-4dba-bade-54885c874ca5","x":"50","y":"6","fill":"currentColor"}]}]]}]}]}],["$","div",null,{"className":"shell-divider-b321ab88-2b59-4dba-bade-54885c874ca5-pad color-custom shell-divider-b321ab88-2b59-4dba-bade-54885c874ca5-shape always-display","children":" "}]]}]
+19:["$","$L38",null,{}]
+1a:["$","link","0",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/1vba5b6zo3_sk.css","precedence":"next"}]
+1b:["$","link","1",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/02-v_vm0-yl-h.css","precedence":"next"}]
+1c:["$","link","2",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/17s04o_cx1oee.css","precedence":"next"}]
+1d:["$","link","3",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/14bd5vcyn_0-0.css","precedence":"next"}]
+1e:["$","script","script-0",{"src":"/risebands-demo/_next/static/chunks/0il89l_xe1u0p.js","async":true}]
+1f:["$","$L39",null,{"children":["$","$3a",null,{"name":"Next.MetadataOutlet","children":"$@3b"}]}]
+22:["$","$1","h",{"children":[null,["$","$L3c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3d",null,{"children":["$","$3a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"RISE Digital Gift Card – RISE"}],["$","meta","1",{"name":"description","content":"RISE Band – silent vibrating alarm for Deaf & Hard of Hearing people and deep sleepers. Front-end recreation (portfolio demo)."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/risebands-demo/icon.png?icon.1bupss4yokqdv.png","sizes":"64x64","type":"image/png"}],["$","$L3e","4",{}]]}]}]}],null]}]
+24:["$","$1","c",{"children":[null,["$","$L3f",null,{"parallelRouterKey":"children","template":["$","$L40",null,{}]}]]}]
+27:["$","$1","c",{"children":[null,["$","$L3f",null,{"parallelRouterKey":"children","template":["$","$L40",null,{}]}]]}]
+2a:true
+3b:null
+21:300
+21:C
+29:0
+23:"$undefined"
+25:"$undefined"
+28:"$undefined"
+20:"$undefined"

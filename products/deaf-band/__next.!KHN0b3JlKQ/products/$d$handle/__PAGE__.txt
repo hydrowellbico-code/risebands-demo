@@ -1,0 +1,2158 @@
+1:"$Sreact.fragment"
+2:I[66917,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js","/risebands-demo/_next/static/chunks/0il89l_xe1u0p.js"],"ProductProvider"]
+:HL["https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200","style"]
+16:X
+1b:X
+1b:C
+0:{"buildId":"XMZb8cPPoD5Q0o1X5E-Wz","data":[{"rsc":["$","$1","c",{"children":[[["$","link",null,{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200","precedence":"default"}],["$","$L2",null,{"product":{"id":15142225248588,"handle":"deaf-band","title":"Rise Band - Silent Vibrating Alarm for Deaf & HoH","vendor":"RISE","type":"","tags":[],"bodyHtml":"","options":[{"name":"Version","values":["Regular","Waterproof (IP65)"]}],"variants":[{"id":56657164370252,"title":"Regular","options":["Regular"],"price":55,"compareAtPrice":75,"available":true,"sku":"RBAND-BLACK","image":null},{"id":56657164403020,"title":"Waterproof (IP65)","options":["Waterproof (IP65)"],"price":62,"compareAtPrice":82,"available":true,"sku":"RBAND-BLACK","image":null}],"images":[{"src":"/risebands-demo/cdn/shop/files/Main_product_pic_ba0a0064-65ec-477e-b8ab-38edbb648fe1.jpg","width":1000,"height":1000,"alt":"Rise Band - Silent Vibrating Alarm for Deaf & HoH","originalSrc":"https://cdn.shopify.com/s/files/1/0982/3757/9596/files/Main_product_pic_ba0a0064-65ec-477e-b8ab-38edbb648fe1.jpg?v=1775995454"},{"src":"/risebands-demo/cdn/shop/files/benefits_1_e0bbefb3-dc17-4a86-9187-4ee803da3f9f.jpg","width":1000,"height":1000,"alt":"Rise Band - Silent Vibrating Alarm for Deaf & HoH","originalSrc":"https://cdn.shopify.com/s/files/1/0982/3757/9596/files/benefits_1_e0bbefb3-dc17-4a86-9187-4ee803da3f9f.jpg?v=1775995454"},{"src":"/risebands-demo/cdn/shop/files/stats_1_1.jpg","width":1000,"height":1000,"alt":"Rise Band - Silent Vibrating Alarm for Deaf & HoH","originalSrc":"https://cdn.shopify.com/s/files/1/0982/3757/9596/files/stats_1_1.jpg?v=1775995454"},{"src":"/risebands-demo/cdn/shop/files/4_IMPROVED_2.jpg","width":1000,"height":1000,"alt":"Rise Band - Silent Vibrating Alarm for Deaf & HoH","originalSrc":"https://cdn.shopify.com/s/files/1/0982/3757/9596/files/4_IMPROVED_2.jpg?v=1776114714"},{"src":"/risebands-demo/cdn/shop/files/4_1_15e1bf2e-d918-4cc3-898e-888c78d06fbc.jpg","width":1000,"height":1000,"alt":"Rise Band - Silent Vibrating Alarm for Deaf & HoH","originalSrc":"https://cdn.shopify.com/s/files/1/0982/3757/9596/files/4_1_15e1bf2e-d918-4cc3-898e-888c78d06fbc.jpg?v=1776114714"},{"src":"/risebands-demo/cdn/shop/files/SOCIALPROOF.webp","width":1000,"height":1000,"alt":"Rise Band - Silent Vibrating Alarm for Deaf & HoH","originalSrc":"https://cdn.shopify.com/s/files/1/0982/3757/9596/files/SOCIALPROOF.webp?v=1777747352"}]},"kaching":{"preselected":"e9a83a39-572f-4fd3-91bf-9fa471ced2a3","bars":[{"id":"1d82477c-1141-4baf-ac51-9226fb47b6a2","title":"Single","subtitle":"","label":"SAVE {{saved_total}}","badgeText":"","quantity":1,"discountType":"default","discountValue":0,"image":"/risebands-demo/cdn/shop/files/Kaching-Bundles-RISE_4.jpg"},{"id":"e9a83a39-572f-4fd3-91bf-9fa471ced2a3","title":"Double","subtitle":"","label":"SAVE {{saved_total}}","badgeText":"","quantity":2,"discountType":"amount","discountValue":15.5,"image":"/risebands-demo/cdn/shop/files/Kaching-Bundles-RISE_1.png"},{"id":"f9c468f2-8973-4912-8e7b-1d2963909490","title":"3-Pack","subtitle":"","label":"SAVE {{saved_total}}","badgeText":"","quantity":3,"discountType":"amount","discountValue":22,"image":"/risebands-demo/cdn/shop/files/Kaching-Bundles-Untitled_design_7.jpg"},{"id":"d0fa6215-dd53-4c26-aa49-4c180e7ef9dc","title":"4-Pack","subtitle":"","label":"SAVE {{saved_total}}","badgeText":"","quantity":4,"discountType":"amount","discountValue":25.25,"image":"/risebands-demo/cdn/shop/files/Kaching-Bundles-Kaching-Bundles-RISE_3.jpg"}],"differentVariants":true,"hideVariantPicker":true,"showVariantsForSingleQuantity":true,"noDecimals":true,"cornerRadius":8,"spacing":0.55,"imageSize":80,"fonts":{"fontFamily":null,"blockTitle":{"size":14,"style":"bold"},"title":{"size":20,"style":"bold"},"subtitle":{"size":14,"style":"regular"},"label":{"size":12,"style":"bold"},"freeGift":{"size":13,"style":"bold"},"upsell":{"size":13,"style":"bold"},"unitLabel":{"size":14,"style":"regular"},"pill":{"size":14,"style":"regular"}},"colors":{"background":"rgba(249, 249, 249, 1)","selectedBackground":"rgba(249, 249, 249, 1)","border":"rgba(180, 111, 49, 1)","title":"rgba(0, 0, 0, 1)","subtitle":"rgba(85, 85, 85, 1)","price":"rgba(0, 0, 0, 1)","fullPrice":"rgba(85, 85, 85, 1)","labelBackground":"rgba(180, 111, 49, 0.9985)","label":"rgba(255, 255, 255, 1)","badgeBackground":"rgba(243, 170, 38, 0.7074393656716418)","badgeText":"rgba(255, 255, 255, 1)"},"customCss":".product-form__input:has(input[name=\"Pack Size\"]) {\n  display: none;\n}"},"children":"$L3"}],["$L4","$L5","$L6","$L7","$L8","$L9","$La","$Lb","$Lc","$Ld"],"$Le"],["$Lf","$L10","$L11","$L12","$L13"],"$L14"]}],"isPartial":"$@15","staleTime":"$16","varyParams":null},{"rsc":"$L17","isPartial":"$@18","staleTime":"$16","varyParams":null},{"rsc":"$L19","isPartial":"$@1a","staleTime":"$16","varyParams":"$1b"},{"rsc":"$L1c","isPartial":"$@1d","staleTime":"$16","varyParams":"$1b"}],"isUpgradeableISRFallback":false,"a":"$@1e","rootVaryParams":null,"needsRuntimeRequest":"$@1f"}
+20:I[69505,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js","/risebands-demo/_next/static/chunks/0il89l_xe1u0p.js"],"MediaGallery"]
+2b:I[27132,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js","/risebands-demo/_next/static/chunks/0il89l_xe1u0p.js"],"JudgeMeReviews"]
+2c:I[54905,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js","/risebands-demo/_next/static/chunks/0il89l_xe1u0p.js"],"PdpRuntime"]
+2d:I[97367,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"OutletBoundary"]
+2e:"$Sreact.suspense"
+30:I[97367,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"ViewportBoundary"]
+31:I[97367,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"MetadataBoundary"]
+32:I[27201,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"IconMark"]
+33:I[39756,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"default"]
+34:I[37457,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"default"]
+:HL["/risebands-demo/_next/static/chunks/1vba5b6zo3_sk.css","style"]
+:HL["/risebands-demo/_next/static/chunks/02-v_vm0-yl-h.css","style"]
+:HL["/risebands-demo/_next/static/chunks/17s04o_cx1oee.css","style"]
+:HL["/risebands-demo/_next/static/chunks/14bd5vcyn_0-0.css","style"]
+3:["$","section",null,{"id":"shopify-section-template--32421932335436__main","className":"shopify-section section main-product-section","children":[["$","section",null,{"id":"MainProduct-template--32421932335436__main","className":"color-background-1 gradient section-template--32421932335436__main-padding","data-section":"template--32421932335436__main","children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":".section-template--32421932335436__main-padding {\n      padding-top: 0px;\n      padding-bottom: 16px;\n    }\n\n    @media screen and (min-width: 750px) {\n      .section-template--32421932335436__main-padding {\n        padding-top: 36px;\n        padding-bottom: 36px;\n      }\n    }\n    \n\n    #MediaGallery-template--32421932335436__main,\n    #MediaGallery-template--32421932335436__main-duplicate {\n      --desktop-thumbnails: 5;\n      --desktop-vertical-thumbnails-width: 16%;\n      --mobile-thumbnails: 5;\n      --mobile-vertical-thumbnails-width: 22%;\n    }\n    @media screen and (max-width: 749px) {\n      #MediaGallery-template--32421932335436__main,\n      #MediaGallery-template--32421932335436__main-duplicate {\n        --media-radius: 8px;\n        --grid-mobile-horizontal-spacing: 0px;\n        --mobile-scroll-padding: calc(0% + 0px);\n        --slide-container-percentage-width: 100%;\n        --slide-inner-percentage-width: 100%;\n      }\n    }"}}],["$","div",null,{"className":"page-width","children":["$","div",null,{"className":"product product--medium product--left product--thumbnail_slider grid grid--1-col grid--2-col-tablet","children":[["$","div",null,{"className":"grid__item product__media-wrapper product__column-sticky","children":["$","$L20",null,{"sectionId":"template--32421932335436__main","className":"media-gallery--desktop-thumbnails-bottom media-gallery--mobile-thumbnails-bottom","slides":[{"id":"72451996844364","alt":"Rise Band - Silent Vibrating Alarm for Deaf & HoH","src":"/risebands-demo/cdn/shop/files/Main_product_pic_ba0a0064-65ec-477e-b8ab-38edbb648fe1.jpg","width":1946,"height":1946,"ratio":1,"thumb":"/risebands-demo/cdn/shop/files/Main_product_pic_ba0a0064-65ec-477e-b8ab-38edbb648fe1.jpg"},{"id":"72451997204812","alt":"Rise Band - Silent Vibrating Alarm for Deaf & HoH","src":"/risebands-demo/cdn/shop/files/benefits_1_e0bbefb3-dc17-4a86-9187-4ee803da3f9f.jpg","width":1946,"height":1946,"ratio":1,"thumb":"/risebands-demo/cdn/shop/files/benefits_1_e0bbefb3-dc17-4a86-9187-4ee803da3f9f.jpg"},{"id":"72451997237580","alt":"Rise Band - Silent Vibrating Alarm for Deaf & HoH","src":"/risebands-demo/cdn/shop/files/stats_1_1.jpg","width":1946,"height":1946,"ratio":1,"thumb":"/risebands-demo/cdn/shop/files/stats_1_1.jpg"},{"id":"72505747833164","alt":"Rise Band - Silent Vibrating Alarm for Deaf & HoH","src":"/risebands-demo/cdn/shop/files/4_IMPROVED_2.jpg","width":1946,"height":1946,"ratio":1,"thumb":"/risebands-demo/cdn/shop/files/4_IMPROVED_2.jpg"},{"id":"72505748128076","alt":"Rise Band - Silent Vibrating Alarm for Deaf & HoH","src":"/risebands-demo/cdn/shop/files/4_1_15e1bf2e-d918-4cc3-898e-888c78d06fbc.jpg","width":1946,"height":1946,"ratio":1,"thumb":"/risebands-demo/cdn/shop/files/4_1_15e1bf2e-d918-4cc3-898e-888c78d06fbc.jpg"},{"id":"73021587587404","alt":"Rise Band - Silent Vibrating Alarm for Deaf & HoH","src":"/risebands-demo/cdn/shop/files/SOCIALPROOF.webp","width":1946,"height":1946,"ratio":1,"thumb":"/risebands-demo/cdn/shop/files/SOCIALPROOF.webp"}],"title":"Rise Band - Silent Vibrating Alarm for Deaf & HoH"}]}],["$","div",null,{"className":"product__info-wrapper grid__item product__column-sticky product__info-wrapper--top-padding product__info-wrapper--top-padding-small","children":"$L21"}]]}]}]]}],"$L22"]}]
+23:T321c,
+<style data-shopify>@font-face {
+  font-family: "Josefin Sans";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("/risebands-demo/cdn/fonts/josefin_sans/josefinsans_n4.70f7efd699799949e6d9f99bc20843a2c86a2e0f.woff2") format("woff2"),
+       url("/risebands-demo/cdn/fonts/josefin_sans/josefinsans_n4.35d308a1bdf56e5556bc2ac79702c721e4e2e983.woff") format("woff");
+}
+  .section-template--32421932335436__ss_product_videos_5_chXCgT {
+    border-top: solid #000000 0px;
+    border-bottom: solid #000000 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+  }
+  .section-template--32421932335436__ss_product_videos_5_chXCgT-settings {
+    margin: 0 auto;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 0rem;
+    padding-right: 0rem;
+  }
+  .video-heading-template--32421932335436__ss_product_videos_5_chXCgT {
+    text-align: left;
+  }
+  .video-heading-template--32421932335436__ss_product_videos_5_chXCgT * {
+    margin: 0;
+    font-size: 16px;
+    color: ;
+    line-height: 150%;
+    text-transform: unset;
+  }
+  .video-slider-wrapper-template--32421932335436__ss_product_videos_5_chXCgT {
+    display: grid;
+  }
+  .video-slider-template--32421932335436__ss_product_videos_5_chXCgT {
+    margin-top: 20px;
+    min-width: 0 !important;
+    width: 100% !important;
+  }
+  .video-slide-template--32421932335436__ss_product_videos_5_chXCgT {
+    display: block;
+    border-radius: 8px;
+    border: 0px solid #000000;
+    background-color: ;
+    box-sizing: border-box !important;
+    height: auto !important;
+    text-decoration: none;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    transform: translateZ(0);
+    -webkit-transform: translateZ(0);
+  }
+  .video-slide-video-template--32421932335436__ss_product_videos_5_chXCgT {
+    overflow: hidden;
+    position: relative;
+    z-index: 0;
+    cursor: pointer;
+  }
+  .video-slide-video-template--32421932335436__ss_product_videos_5_chXCgT > video,
+  .video-slide-video-template--32421932335436__ss_product_videos_5_chXCgT > iframe,
+  .video-slide-video-template--32421932335436__ss_product_videos_5_chXCgT > img {
+    display: block;
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    box-shadow: none;
+    border: 0px;
+  }
+  .video-icon-template--32421932335436__ss_product_videos_5_chXCgT {
+    position: absolute;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 0px solid #ffffff;
+    border-radius: 50%;
+    padding: 4px;
+    background-color: rgba(0,0,0,0.3);
+    z-index: 2;
+    transition: all 0.25s ease 0s;
+    will-change: opacity;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    transform: translateZ(0);
+    -webkit-transform: translateZ(0);
+  }
+  .video-icon-template--32421932335436__ss_product_videos_5_chXCgT svg path {
+    fill: #ffffff;
+  }
+  .video-icon-template--32421932335436__ss_product_videos_5_chXCgT svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .video-icon-template--32421932335436__ss_product_videos_5_chXCgT.active {
+    opacity: 0;
+  }
+  .video-scrollbar-template--32421932335436__ss_product_videos_5_chXCgT {
+    flex: 1 1 auto;
+    position: static !important;
+    height: 4px !important;
+    background-color: #f3f3f3 !important;
+    margin-top: 20px;
+    z-index: 2 !important;
+  }
+  .video-scrollbar-template--32421932335436__ss_product_videos_5_chXCgT .swiper-scrollbar-drag {
+    display: block !important;
+    background-color: #000000!important;
+  }
+  .video-slider-template--32421932335436__ss_product_videos_5_chXCgT .swiper-wrapper {
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+  }
+  .video-slider-template--32421932335436__ss_product_videos_5_chXCgT.swiper-transitioning .video-icon-template--32421932335436__ss_product_videos_5_chXCgT:not(.active) {
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
+  @media(min-width: 1024px) {
+    .section-template--32421932335436__ss_product_videos_5_chXCgT {
+      margin-top: 0px;
+      margin-bottom: 0px;
+    }
+    .section-template--32421932335436__ss_product_videos_5_chXCgT-settings {
+      padding: 0 5rem;
+      padding-top: 20px;
+      padding-bottom: 20px;
+      padding-left: 0rem;
+      padding-right: 0rem;
+    }
+    .video-heading-template--32421932335436__ss_product_videos_5_chXCgT {
+      text-align: center;
+    }
+    .video-heading-template--32421932335436__ss_product_videos_5_chXCgT * {
+      font-size: 16px;
+    }
+    .video-slider-template--32421932335436__ss_product_videos_5_chXCgT {
+      margin-top: 20px;
+    }
+    .video-icon-template--32421932335436__ss_product_videos_5_chXCgT {
+      width: 32px;
+      height: 32px;
+    }
+    .video-scrollbar-template--32421932335436__ss_product_videos_5_chXCgT {
+      margin-top: 20px;
+    }
+  }</style>
+  <style>
+    .video-slide-video-template--32421932335436__ss_product_videos_5_chXCgT {
+     aspect-ratio: 9.6/16;
+    }
+  </style>
+  <style>
+    @media(min-width: 1024px) {
+     .video-slide-video-template--32421932335436__ss_product_videos_5_chXCgT {
+       aspect-ratio: 9.6/16;
+      }
+    }
+  </style>
+  <style>
+    .video-scrollbar-template--32421932335436__ss_product_videos_5_chXCgT {
+      display: flex !important;
+    }
+  </style>
+  <style>
+    @media(min-width: 1024px) {
+      .video-scrollbar-template--32421932335436__ss_product_videos_5_chXCgT {
+        display: flex !important;
+      }
+    }
+  </style>
+  <style>
+    .video-icon-template--32421932335436__ss_product_videos_5_chXCgT {
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+  </style>
+  <style>
+    @media(min-width: 1024px){
+      .video-icon-template--32421932335436__ss_product_videos_5_chXCgT {
+       top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        bottom: unset;
+        right: unset;
+      }
+    }
+  </style>
+<style>
+  .video-slider-template--32421932335436__ss_product_videos_5_chXCgT.preview .swiper-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden;
+  }
+  .video-slider-template--32421932335436__ss_product_videos_5_chXCgT.preview .video-slide-template--32421932335436__ss_product_videos_5_chXCgT {
+    width: 100%;
+  }
+  .video-slider-template--32421932335436__ss_product_videos_5_chXCgT.preview .video-slide-template--32421932335436__ss_product_videos_5_chXCgT:not(:first-child) {
+    margin-left: 8px;
+  }
+  @media(min-width: 1024px) {
+    .video-slider-template--32421932335436__ss_product_videos_5_chXCgT.preview .video-slide-template--32421932335436__ss_product_videos_5_chXCgT:not(:first-child) {
+      margin-left: 8px;
+    }
+    .video-slider-template--32421932335436__ss_product_videos_5_chXCgT.preview .video-slide-template--32421932335436__ss_product_videos_5_chXCgT {
+      width: calc(100% / 3.5 - 8px );
+    }
+  }
+</style>
+<template id="ss-product-video-template--32421932335436__ss_product_videos_5_chXCgT">
+  <div
+    class="section-template--32421932335436__ss_product_videos_5_chXCgT video-template--32421932335436__ss_product_videos_5_chXCgT"
+      style="background-color:rgba(0,0,0,0);"
+    id="ss-product-video-template--32421932335436__ss_product_videos_5_chXCgT"
+  >
+    <div class="section-template--32421932335436__ss_product_videos_5_chXCgT-settings">
+        <div class="video-heading-template--32421932335436__ss_product_videos_5_chXCgT"><p><em><strong>Trusted by 50,267+ Deaf & HoH customers</strong></em></p></div>
+      <div class="video-slider-wrapper-template--32421932335436__ss_product_videos_5_chXCgT">
+        <div class="video-slider-template--32421932335436__ss_product_videos_5_chXCgT preview swiper">
+          <div class="swiper-wrapper">
+                <div class="video-slide-template--32421932335436__ss_product_videos_5_chXCgT swiper-slide">
+                  <div class="video-slide-video-template--32421932335436__ss_product_videos_5_chXCgT">
+                      <video
+                          src="/risebands-demo/cdn/shop/videos/c/vp/97dc2c5a1f684622918e22cae9f7a6aa/97dc2c5a1f684622918e22cae9f7a6aa.HD-1080p-7.2Mbps-67166143.mp4"
+                        playsinline
+                        preload="metadata"
+                        loop
+                        class="lazy"
+                      ></video>
+                  </div>
+                  <div class="video-icon-template--32421932335436__ss_product_videos_5_chXCgT">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 16 16"
+                      width="1em"
+                      height="1em"
+                      role="presentation"
+                    >
+                      <path d="m11.596 8.697-6.363 3.692c-.54.313-1.233-.066-1.233-.697V4.308c0-.63.692-1.01 1.233-.696l6.363 3.692a.802.802 0 0 1 0 1.393z"></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="video-slide-template--32421932335436__ss_product_videos_5_chXCgT swiper-slide">
+                  <div class="video-slide-video-template--32421932335436__ss_product_videos_5_chXCgT">
+                      <video
+                          src="/risebands-demo/cdn/shop/videos/c/vp/ce475d29591c4fbebe6918bf0f4cf833/ce475d29591c4fbebe6918bf0f4cf833.HD-1080p-3.3Mbps-67169875.mp4"
+                        playsinline
+                        preload="metadata"
+                        loop
+                        class="lazy"
+                      ></video>
+                  </div>
+                  <div class="video-icon-template--32421932335436__ss_product_videos_5_chXCgT">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 16 16"
+                      width="1em"
+                      height="1em"
+                      role="presentation"
+                    >
+                      <path d="m11.596 8.697-6.363 3.692c-.54.313-1.233-.066-1.233-.697V4.308c0-.63.692-1.01 1.233-.696l6.363 3.692a.802.802 0 0 1 0 1.393z"></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="video-slide-template--32421932335436__ss_product_videos_5_chXCgT swiper-slide">
+                  <div class="video-slide-video-template--32421932335436__ss_product_videos_5_chXCgT">
+                      <video
+                          src="/risebands-demo/cdn/shop/videos/c/vp/9fa692f8c2854361a066194f2316c75d/9fa692f8c2854361a066194f2316c75d.HD-1080p-3.3Mbps-67170910.mp4"
+                        playsinline
+                        preload="metadata"
+                        loop
+                        class="lazy"
+                      ></video>
+                  </div>
+                  <div class="video-icon-template--32421932335436__ss_product_videos_5_chXCgT">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 16 16"
+                      width="1em"
+                      height="1em"
+                      role="presentation"
+                    >
+                      <path d="m11.596 8.697-6.363 3.692c-.54.313-1.233-.066-1.233-.697V4.308c0-.63.692-1.01 1.233-.696l6.363 3.692a.802.802 0 0 1 0 1.393z"></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="video-slide-template--32421932335436__ss_product_videos_5_chXCgT swiper-slide">
+                  <div class="video-slide-video-template--32421932335436__ss_product_videos_5_chXCgT">
+                      <video
+                          src="/risebands-demo/cdn/shop/videos/c/vp/a63a1965ec114dd894cb54d6ff7323e1/a63a1965ec114dd894cb54d6ff7323e1.HD-1080p-7.2Mbps-67173633.mp4"
+                        playsinline
+                        preload="metadata"
+                        loop
+                        class="lazy"
+                      ></video>
+                  </div>
+                  <div class="video-icon-template--32421932335436__ss_product_videos_5_chXCgT">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 16 16"
+                      width="1em"
+                      height="1em"
+                      role="presentation"
+                    >
+                      <path d="m11.596 8.697-6.363 3.692c-.54.313-1.233-.066-1.233-.697V4.308c0-.63.692-1.01 1.233-.696l6.363 3.692a.802.802 0 0 1 0 1.393z"></path>
+                    </svg>
+                  </div>
+                </div>
+          </div>
+        </div>
+        <div class="video-scrollbar-template--32421932335436__ss_product_videos_5_chXCgT swiper-scrollbar"></div>
+      </div>
+    </div>
+  </div>
+</template>
+4:["$","div","ss_product_videos_5_chXCgT",{"id":"shopify-section-template--32421932335436__ss_product_videos_5_chXCgT","className":"shopify-section","data-pdp":"","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$23"}}]
+24:T1391,<style data-shopify>.section-template--32421932335436__image_with_text_iEMXUg-padding {
+    padding-top: 0px;
+    padding-bottom: 16px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-template--32421932335436__image_with_text_iEMXUg-padding {
+      padding-top: 20px;
+      padding-bottom: 8px;
+    }
+    #image-with-text-template--32421932335436__image_with_text_iEMXUg .image-with-text__media-item {
+      width: 50%;
+    }
+    #image-with-text-template--32421932335436__image_with_text_iEMXUg .image-with-text__text-item {
+      width: 50%;
+    }
+  }
+  .color-scheme-template--32421932335436__image_with_text_iEMXUg.color-custom {
+    --color-background: 46, 42, 57;
+    --gradient-background: #2e2a39;
+    --color-foreground: 255, 255, 255;
+    --color-button: 221, 29, 29;
+    --color-button-text: 255, 255, 255;
+    --color-base-outline-button-labels: 221, 29, 29;
+  }
+  .section-color-scheme-template--32421932335436__image_with_text_iEMXUg.color-custom {
+    --color-background: 255, 255, 255;
+    --gradient-background: #ffffff;
+  }</style><div
+  id="image-with-text-template--32421932335436__image_with_text_iEMXUg"
+  class="section-color-scheme-template--32421932335436__image_with_text_iEMXUg color-background-1 gradient content-for-grouping animate-section animate--shown always-display"
+>
+  <div class="image-with-text image-with-text--no-overlap image-with-text--mobile-normal page-width isolate collapse-corners same-colors collapse-padding section-template--32421932335436__image_with_text_iEMXUg-padding">
+    <div class="image-with-text__grid grid grid--gapless grid--1-col animate-item">
+      <div class="image-with-text__media-item image-with-text__media-item--top grid__item">
+        <div
+          class="image-with-text__media image-with-text__media--adapt gradient color-scheme-template--32421932335436__image_with_text_iEMXUg color-background-1 global-media-settings media"
+            style="padding-bottom: 100.0%;"
+        ><internal-video
+                data-autoplay="true" data-no-play-btn="true"
+            >
+              <video autoplay
+                poster="/risebands-demo/cdn/shop/files/preview_images/0a4acb0d57294360a90023f45de428fc.thumbnail.0000000000.jpg"
+                  loop
+                  muted
+                width="100%"
+                height="auto"
+                preload="metadata"
+                playsinline
+                disablepictureinpicture
+              >
+                  <source
+                      src="/risebands-demo/cdn/shop/videos/c/vp/0a4acb0d57294360a90023f45de428fc/0a4acb0d57294360a90023f45de428fc.HD-720p-4.5Mbps-59886218.mp4"
+                    type="video/mp4"
+                  >
+              </video>
+              <button
+                class="internal-video__play"
+                  style="visibility: hidden;"
+              >
+                <div class="play-button color-accent-1"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  aria-hidden="true"
+  focusable="false"
+  class="icon icon-play"
+  fill="none"
+  viewBox="0 0 10 14"
+>
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M1.48177 0.814643C0.81532 0.448245 0 0.930414 0 1.69094V12.2081C0 12.991 0.858787 13.4702 1.52503 13.0592L10.5398 7.49813C11.1918 7.09588 11.1679 6.13985 10.4965 5.77075L1.48177 0.814643Z" fill="currentColor"/>
+</svg>
+</div>
+              </button>
+            </internal-video></div>
+      </div>
+      <div class="image-with-text__text-item grid__item">
+        <div
+          id="ImageWithText--template--32421932335436__image_with_text_iEMXUg"
+          class="image-with-text__content image-with-text__content--top image-with-text__content--desktop-left image-with-text__content--mobile-left image-with-text__content--adapt gradient color-background-1 color-scheme-template--32421932335436__image_with_text_iEMXUg content-container block-margins"
+        >
+<style>
+</style>
+<h2
+  class="
+    heading heading-AZmdKakJyUzQzbjAvd__heading_3dJ9cd
+    h2
+      title-with-highlight-1--color
+      title-with-highlight-2--italic
+    always-display
+  "
+  style="
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+      --hightlight-1--color:#6d388b;
+    --hightlight-1--underline-thickness:2px;
+    --hightlight-2--underline-thickness:2px;
+  "
+  role="region"
+  aria-label="Powerful enough to wake you. Silent to everyone else."
+>
+  Powerful enough to wake you. Silent to everyone else.
+</h2>
+<style>
+  .rich-text-block-AQUc3MXFyWjM3Ukple__text_fecV9N p {
+    font-size: 1.4rem;
+  }
+</style>
+<div
+  class="
+    rich-text-block rich-text-block-AQUc3MXFyWjM3Ukple__text_fecV9N rte
+    always-display
+  "
+  style="
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+  "
+>
+  <p>Rise Band wakes you with powerful wrist vibrations — <strong>3× stronger than any smartwatch</strong> — felt only by you.</p><p>No more bed shakers. No more weak smartwatches. No more relying on anyone else.</p><p><strong>Just reliable wake-ups. Every single morning.</strong></p>
+</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+5:["$","div","image_with_text_iEMXUg",{"id":"shopify-section-template--32421932335436__image_with_text_iEMXUg","className":"shopify-section section","data-pdp":"","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$24"}}]
+25:Tddb,<style data-shopify>.section-template--32421932335436__image_with_text_8PWaK9-padding {
+    padding-top: 0px;
+    padding-bottom: 0px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-template--32421932335436__image_with_text_8PWaK9-padding {
+      padding-top: 36px;
+      padding-bottom: 0px;
+    }
+    #image-with-text-template--32421932335436__image_with_text_8PWaK9 .image-with-text__media-item {
+      width: 50%;
+    }
+    #image-with-text-template--32421932335436__image_with_text_8PWaK9 .image-with-text__text-item {
+      width: 50%;
+    }
+  }
+  .color-scheme-template--32421932335436__image_with_text_8PWaK9.color-custom {
+    --color-background: 46, 42, 57;
+    --gradient-background: #2e2a39;
+    --color-foreground: 255, 255, 255;
+    --color-button: 221, 29, 29;
+    --color-button-text: 255, 255, 255;
+    --color-base-outline-button-labels: 221, 29, 29;
+  }
+  .section-color-scheme-template--32421932335436__image_with_text_8PWaK9.color-custom {
+    --color-background: 255, 255, 255;
+    --gradient-background: #ffffff;
+  }</style><div
+  id="image-with-text-template--32421932335436__image_with_text_8PWaK9"
+  class="section-color-scheme-template--32421932335436__image_with_text_8PWaK9 color-background-1 gradient content-for-grouping animate-section animate--shown always-display"
+>
+  <div class="image-with-text image-with-text--no-overlap image-with-text--mobile-normal page-width isolate collapse-corners same-colors collapse-padding section-template--32421932335436__image_with_text_8PWaK9-padding">
+    <div class="image-with-text__grid grid grid--gapless grid--1-col animate-item">
+      <div class="image-with-text__media-item image-with-text__media-item--top grid__item">
+        <div
+          class="image-with-text__media image-with-text__media--adapt gradient color-scheme-template--32421932335436__image_with_text_8PWaK9 color-background-1 global-media-settings media"
+            style="padding-bottom: 100.0%;"
+        ><img src="/risebands-demo/cdn/shop/files/UPDATED_RISE_3.jpg" alt="" width="1500" height="1500" loading="lazy">
+</div>
+      </div>
+      <div class="image-with-text__text-item grid__item">
+        <div
+          id="ImageWithText--template--32421932335436__image_with_text_8PWaK9"
+          class="image-with-text__content image-with-text__content--top image-with-text__content--desktop-left image-with-text__content--mobile-left image-with-text__content--adapt gradient color-background-1 color-scheme-template--32421932335436__image_with_text_8PWaK9 content-container block-margins"
+        >
+<style>
+</style>
+<h2
+  class="
+    heading heading-ARnEyS2VLbUJMaC9Se__heading_t9yR78
+    h2
+      title-with-highlight-1--color
+      title-with-highlight-2--italic
+    always-display
+  "
+  style="
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+      --hightlight-1--color:#6d388b;
+    --hightlight-1--underline-thickness:2px;
+    --hightlight-2--underline-thickness:2px;
+  "
+  role="region"
+  aria-label="Built for Deaf sleepers. Not adapted. Not repurposed."
+>
+  Built for Deaf sleepers. Not adapted. Not repurposed.
+</h2>
+<style>
+  .rich-text-block-AY3hraDR4SWM0WUtLY__text_8ky9di p {
+    font-size: 1.4rem;
+  }
+</style>
+<div
+  class="
+    rich-text-block rich-text-block-AY3hraDR4SWM0WUtLY__text_8ky9di rte
+    always-display
+  "
+  style="
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+  "
+>
+  <p>Bed-shaker power. Wrist-only vibration. 20+ day battery. The others tick one box. Rise Band ticks all of them.</p>
+</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+6:["$","div","image_with_text_8PWaK9",{"id":"shopify-section-template--32421932335436__image_with_text_8PWaK9","className":"shopify-section section","data-pdp":"","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$25"}}]
+26:Tf1c6,<style data-shopify>.section-template--32421932335436__facebook_testimonials_FtqPHX-padding {
+    padding-top: 18px;
+    padding-bottom: 0px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-template--32421932335436__facebook_testimonials_FtqPHX-padding {
+      padding-top: 24px;
+      padding-bottom: 0px;
+    }
+  }
+  .color-scheme-template--32421932335436__facebook_testimonials_FtqPHX.color-custom {
+    --color-background: 243, 243, 243;
+    --gradient-background: #f3f3f3;
+    --color-foreground: 46, 42, 57;
+  }
+  .facebook-testimonials-template--32421932335436__facebook_testimonials_FtqPHX .fb-post {
+    --color-background: 255, 255, 255;
+    --color-foreground: 16, 16, 16;
+    --comment-bg-color: #f0f2f5;
+    --separator-color: #a4b0be;
+    --border-color: #dfdfdf;
+    --border-thickness: 1px;
+    --border-opacity: 1;
+  }</style><div class="color-scheme-template--32421932335436__facebook_testimonials_FtqPHX color-background-1 gradient no-heading content-for-grouping animate-section animate--shown always-display">
+<div
+    class="facebook-testimonials facebook-testimonials-template--32421932335436__facebook_testimonials_FtqPHX page-width mobile-full-page section-template--32421932335436__facebook_testimonials_FtqPHX-padding isolate"
+    style="--columns-desktop: 3;--columns-mobile:1;--gap-desktop:2.4rem;--gap-mobile:1.5rem;"
+  >
+    <div class="animate-item animate-item--child index-0">
+    </div>
+      <splide-component
+        data-type="slide"
+        data-autoplay="true"
+        data-autoplay-speed="5"
+        data-arrows-color="inverse"
+        data-dots-color="inverse"
+        data-slides-desktop="3"
+        data-per-move-desktop="1"
+        data-gap-desktop="24"
+        data-side-padding-desktop="0"
+        data-padding-calc-desktop="true"
+        data-slides-mobile="1"
+        data-gap-mobile="15"
+          data-side-padding-mobile="15"
+          data-destroy-desktop="true"
+        data-pause-videos="true"
+      >
+    <div
+      class="splide splide--desktop-dots-under splide--mobile-dots-hidden splide--desktop-arrows-sides splide--desktop-arrows-outside splide--mobile-arrows-under splide--transparent-arrows splide--destroy-desktop"
+      style="--columns-desktop: 3;--columns-mobile:1;--gap-desktop:2.4rem;--gap-mobile:1.5rem;"
+    >
+      <div class="splide__track">
+        <ul class="splide__list"><li class="splide__slide">
+              <div
+                class="splide__slide__container"
+                style="--index:0;"
+              >
+                <div class="fb-post custom-border-hex">
+                  <div class="fb-post__top flex">
+                    <div class="fb-post__profile-picture media media--transparent circle flex-shrink-0">
+                        <img src="/risebands-demo/cdn/shop/files/male-32-years-old-v0-xlygmv9y9qub1.png" alt="" width="100" loading="lazy">
+                    </div>
+                    <div class="fb-post__top__info flex-grow">
+                      <p class="fb-post__author text--bold flex flex-align-center">
+                        Client vérifié
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="16"
+                            height="16"
+                            class="verified-icon"
+                            viewBox="0 0 122.88 116.87"
+                          >
+                            <polygon fill='#0866FF' fill-rule="evenodd" points="61.37 8.24 80.43 0 90.88 17.79 111.15 22.32 109.15 42.85 122.88 58.43 109.2 73.87 111.15 94.55 91 99 80.43 116.87 61.51 108.62 42.45 116.87 32 99.08 11.73 94.55 13.73 74.01 0 58.43 13.68 42.99 11.73 22.32 31.88 17.87 42.45 0 61.37 8.24 61.37 8.24"/>
+                            <path fill='#fff' d="M37.92,65c-6.07-6.53,3.25-16.26,10-10.1,2.38,2.17,5.84,5.34,8.24,7.49L74.66,39.66C81.1,33,91.27,42.78,84.91,49.48L61.67,77.2a7.13,7.13,0,0,1-9.9.44C47.83,73.89,42.05,68.5,37.92,65Z"/>
+                          </svg>
+                      </p>
+                        <p class="fb-post__time">
+                          2h ago
+                        </p>
+                    </div>
+                    <div class="fb-post__top__optionsflex-shrink-0">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="16"
+                        width="14"
+                        viewBox="0 0 448 512"
+                        fill="currentColor"
+                      >
+                        <path d="M8 256a56 56 0 1 1 112 0A56 56 0 1 1 8 256zm160 0a56 56 0 1 1 112 0 56 56 0 1 1 -112 0zm216-56a56 56 0 1 1 0 112 56 56 0 1 1 0-112z"/>
+                      </svg>
+                    </div>
+                  </div>
+                  <div class="fb-post__content">
+                      <div class="fb-post__content__text">
+                        <p>As a deaf person I'd tried everything. This is the first thing that actually works every single morning.</p>
+                      </div>
+                  </div>
+                  <div class="fb-post__reactions flex overflow-hidden">
+                      <div class="fb-post__reactions__icons flex flex-shrink-0">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 16 16">
+      <defs>
+        <linearGradient id="gradient-column_XnBVPG0" x1="8" x2="8" y2="16" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#18AFFF"/>
+          <stop offset="1" stop-color="#0062DF"/>
+        </linearGradient>
+      </defs>
+      <path fill="url(#gradient-column_XnBVPG0)" d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0Z"/>
+      <path fill="#fff" d="M12.162 7.338c.176.123.338.245.338.674 0 .43-.229.604-.474.725.1.163.132.36.089.546-.077.344-.392.611-.672.69.121.194.159.385.015.62-.185.295-.346.407-1.058.407H7.5c-.988 0-1.5-.546-1.5-1V7.665c0-1.23 1.467-2.275 1.467-3.13L7.361 3.47c-.005-.065.008-.224.058-.27.08-.079.301-.2.635-.2.218 0 .363.041.534.123.581.277.732.978.732 1.542 0 .271-.414 1.083-.47 1.364 0 0 .867-.192 1.879-.199 1.061-.006 1.749.19 1.749.842 0 .261-.219.523-.316.666ZM3.6 7h.8a.6.6 0 0 1 .6.6v3.8a.6.6 0 0 1-.6.6h-.8a.6.6 0 0 1-.6-.6V7.6a.6.6 0 0 1 .6-.6Z"/>
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 16 16">
+      <defs>
+        <linearGradient id="gradient-column_XnBVPG1" x1="8" x2="8" y2="16" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#FF6680"/>
+          <stop offset="1" stop-color="#E61739"/>
+        </linearGradient>
+      </defs>
+      <path fill="url(#gradient-column_XnBVPG1)" d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0Z"></path>
+      <path fill="#fff" d="M10.473 4C8.275 4 8 5.824 8 5.824S7.726 4 5.528 4c-2.114 0-2.73 2.222-2.472 3.41C3.736 10.55 8 12.75 8 12.75s4.265-2.2 4.945-5.34c.257-1.188-.36-3.41-2.472-3.41Z"></path>
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 16 16">
+      <linearGradient id="gradient-column_XnBVPG2a" x1="-2.313" x2="-2.313" y1="19.862" y2="20.738" gradientTransform="matrix(16 0 0 -16 45 333)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#f28a2d"></stop>
+         <stop offset="1" stop-color="#fde86f"></stop>
+      </linearGradient>
+      <path fill="url(#gradient-column_XnBVPG2a)" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_XnBVPG2b" cx="-2.313" cy="20.313" r=".5" gradientTransform="matrix(16 0 0 -16 45 333)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#f28a2d" stop-opacity="0"></stop>
+         <stop offset="1" stop-color="#f08423" stop-opacity=".34"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_XnBVPG2b)" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_XnBVPG2c" cx="-2.644" cy="20.358" r=".101" gradientTransform="matrix(14.5998 6.5456 5.063 -11.2928 -62.74 255.526)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#f28a2d" stop-opacity=".5"></stop>
+         <stop offset="1" stop-color="#f28a2d" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_XnBVPG2c)" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_XnBVPG2d" cx="-2.227" cy="19.541" r=".283" gradientTransform="matrix(12.5663 -9.904 -3.6032 -4.5717 110.263 79.053)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#f28a2d" stop-opacity=".5"></stop>
+         <stop offset="1" stop-color="#f28a2d" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_XnBVPG2d)" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_XnBVPG2e" cx="-2.531" cy="19.776" r=".107" gradientTransform="matrix(15.7394 -2.8762 -.572 -3.1299 56.242 56.647)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#d45f00" stop-opacity=".15"></stop>
+         <stop offset="1" stop-color="#f28a2d" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_XnBVPG2e)" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_XnBVPG2f" cx="-2.098" cy="20.131" r=".106" gradientTransform="matrix(15.6768 3.1995 .6363 -3.1176 30.972 71.62)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#d45f00" stop-opacity=".15"></stop>
+         <stop offset="1" stop-color="#d45f00" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_XnBVPG2f)" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd"></path>
+      <linearGradient id="gradient-column_XnBVPG2g" x1="-1.619" x2="-1.619" y1="18.2" y2="16.681" gradientTransform="matrix(3.4035 0 0 -.9374 13.51 22.37)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#482314"></stop>
+         <stop offset="1" stop-color="#9a4111"></stop>
+      </linearGradient>
+      <path fill="url(#gradient-column_XnBVPG2g)" fill-rule="evenodd" d="M9.7 5.9c-.1-.3-3.3-.3-3.4 0-.1.3.6.7 1.7.7s1.8-.4 1.7-.7z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_XnBVPG2h" cx="-3.9" cy="18.924" r=".872" gradientTransform="matrix(0 -2.1326 -2.1327 0 45.352 -4.046)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#3b446b"></stop>
+         <stop offset=".688" stop-color="#202340"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_XnBVPG2h)" fill-rule="evenodd" d="M6 4.1c0 .7-.4.9-1 1-.6.1-1.1-.2-1.1-1 0-.6.3-1.4 1.1-1.4.7 0 1 .8 1 1.4z" clip-rule="evenodd"></path>
+      <path fill="#4e506a" fill-rule="evenodd" d="M4.9 3.1c.1.1.1.4-.1.5-.1.1-.3.2-.4 0s-.1-.3 0-.5c.2-.1.4-.1.5 0z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_XnBVPG2i" cx="-3.914" cy="18.924" r=".872" gradientTransform="matrix(0 -2.1326 -2.1327 0 51.366 -4.077)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#3b446b"></stop>
+         <stop offset=".688" stop-color="#202340"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_XnBVPG2i)" fill-rule="evenodd" d="M10 4.1c0 .7.4.9 1.1 1 .6.1 1.1-.2 1.1-1 0-.6-.3-1.4-1.1-1.4S10 3.5 10 4.1z" clip-rule="evenodd"></path>
+      <path fill="#4e506a" fill-rule="evenodd" d="M11 3.1c.1.1 0 .3-.1.5-.1.1-.3.1-.4 0s0-.3.1-.5c.2-.2.3-.2.4 0z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_XnBVPG2j" cx="-5.202" cy="20.231" r=".298" gradientTransform="matrix(-.339 -1.3177 -6.1081 1.5713 126.811 -36.933)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#e38200"></stop>
+         <stop offset="1" stop-color="#cd6700"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_XnBVPG2j)" fill-rule="evenodd" d="M3.4 2.1c-.2.2 0 .5.3.4.6-.3 1.8-.6 2.8-.5.3 0 .4 0 .3-.4 0-.3-.4-.5-1.2-.4-1.2.1-2 .7-2.2.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_XnBVPG2k" cx="-4.247" cy="20.267" r=".314" gradientTransform="matrix(.2577 -1.3359 -7.9278 -1.5293 172.702 26.852)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#e38200"></stop>
+         <stop offset="1" stop-color="#cd6700"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_XnBVPG2k)" fill-rule="evenodd" d="M10.4 1.2c-.8-.1-1.2.1-1.2.4-.1.4 0 .4.3.4 1.1-.1 2.3.2 2.8.5.4.2.5-.2.3-.4s-1-.8-2.2-.9z" clip-rule="evenodd"></path>
+      <linearGradient id="gradient-column_XnBVPG2l" x1="-2.17" x2="-2.407" y1="20.358" y2="19.647" gradientTransform="matrix(9.7496 0 0 -9.079 27.91 194.578)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#f34462"></stop>
+         <stop offset="1" stop-color="#cc0820"></stop>
+      </linearGradient>
+      <path fill="url(#gradient-column_XnBVPG2l)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_XnBVPG2m" cx="-1.839" cy="20.363" r=".29" gradientTransform="matrix(8.51 3.1636 3.1637 -8.51 -39.932 190.042)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#ff7091" stop-opacity=".7"></stop>
+         <stop offset="1" stop-color="#fe6d8e" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_XnBVPG2m)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_XnBVPG2n" cx="-2.308" cy="20.509" r=".29" gradientTransform="matrix(8.51 3.1636 3.1637 -8.51 -40.975 191.442)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#ff7091" stop-opacity=".7"></stop>
+         <stop offset="1" stop-color="#fe6d8e" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_XnBVPG2n)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_XnBVPG2o" cx="-2.505" cy="20.75" r=".249" gradientTransform="matrix(-1.8271 8.8932 12.246 2.5158 -254.697 -18.163)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#9c0600"></stop>
+         <stop offset="1" stop-color="#9c0600" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_XnBVPG2o)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_XnBVPG2p" cx="-1.547" cy="20.349" r=".15" gradientTransform="matrix(7.812 4.6261 5.8059 -9.8043 -94.645 218.657)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#9c0600" stop-opacity=".5"></stop>
+         <stop offset="1" stop-color="#9c0600" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_XnBVPG2p)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_XnBVPG2q" cx="-2.763" cy="20.429" r=".13" gradientTransform="matrix(8.5228 -3.1289 -4.0321 -10.983 107.977 224.84)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#9c0600" stop-opacity=".5"></stop>
+         <stop offset="1" stop-color="#9c0600" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_XnBVPG2q)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_XnBVPG2r" cx="-1.795" cy="20.148" r=".175" gradientTransform="matrix(7.5205 5.0863 5.5088 -8.1451 -88.557 187.152)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#9c0600" stop-opacity=".999"></stop>
+         <stop offset="1" stop-color="#9c0600" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_XnBVPG2r)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <defs>
+         <filter id="gradient-column_XnBVPG2s" width="6.9" height="5.4" x="-.2" y="7.2" filterUnits="userSpaceOnUse">
+            <feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 1 0"></feColorMatrix>
+         </filter>
+      </defs>
+      <mask id="gradient-column_XnBVPG2u" width="6.9" height="5.4" x="-.2" y="7.2" maskUnits="userSpaceOnUse">
+         <path fill="#fff" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd" filter="url(#gradient-column_XnBVPG2s)"></path>
+      </mask>
+      <radialGradient id="gradient-column_XnBVPG2t" cx="-2.204" cy="20.844" r="1.226" gradientTransform="matrix(4.3582 3.2271 3.227 -4.3582 -57.739 105.424)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#eda83a"></stop>
+         <stop offset="1" stop-color="#ffdc5e"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_XnBVPG2t)" fill-rule="evenodd" d="M1.3 7.7c-.5-.5-1.4-.8-1.5.4-.1.9.3 2.5 1.4 3.4 2.8 2.2 5.3 1 5.4-.6.1-1.2-1.4-1.1-1.8-1.1v-.1c.1-.1.3-.2.4-.3.4-.3.2-.8-.3-.7-.1 0-1.3.4-2.1.1-.8-.3-.9-.6-1.5-1.1z" clip-rule="evenodd" mask="url(#gradient-column_XnBVPG2u)"></path>
+      <radialGradient id="gradient-column_XnBVPG2v" cx="15.654" cy="7.737" r="8.846" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#eda83a"></stop>
+         <stop offset="1" stop-color="#ffdc5e"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_XnBVPG2v)" d="M14.3 7.8c.3-.6.8-.4 1.1-.3.4.1.7.4.7 1 0 1.5-.2 2.9-1.5 4.3-2.3 2.6-6.2 2.2-6.6.6-.3-1.2 1.1-1.4 1.6-1.4v-.1c-.2-.1-.3-.2-.5-.3-.4-.3-.3-.9.2-.8.6.1 1.4.3 2 .2 1.9-.2 2.2-1.7 3-3.2z"></path>
+    </svg>
+                      </div>
+                      <p class="fb-post__reactions__text flex-grow">
+                        236
+                      </p>
+                      <p class="fb-post__reactions__comments-text flex-shrink-0">
+                        14 Comments
+                      </p>
+                  </div>
+                  <div class="fb-post__ctas overflow-hidden">
+                    <div class="fb-post__ctas__btn flex-center">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M8 10V20M8 10L4 9.99998V20L8 20M8 10L13.1956 3.93847C13.6886 3.3633 14.4642 3.11604 15.1992 3.29977L15.2467 3.31166C16.5885 3.64711 17.1929 5.21057 16.4258 6.36135L14 9.99998H18.5604C19.8225 9.99998 20.7691 11.1546 20.5216 12.3922L19.3216 18.3922C19.1346 19.3271 18.3138 20 17.3604 20L8 20" stroke="currentColor" stroke-width="1.44" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                      Like
+                    </div>
+                    <div class="fb-post__ctas__btn flex-center">
+                      <svg
+                        width="20"
+                        height="20"
+                        viewBox="-3.2 -3.2 38.40 38.40"
+                        xmlns="http://www.w3.org/2000/svg"
+                        fill="currentColor"
+                      >
+                        <g stroke-width="1.92" fill="none" fill-rule="evenodd">
+                          <g transform="translate(-100.000000, -255.000000)" fill="currentColor">
+                            <path d="M116,281 C114.832,281 113.704,280.864 112.62,280.633 L107.912,283.463 L107.975,278.824 C104.366,276.654 102,273.066 102,269 C102,262.373 108.268,257 116,257 C123.732,257 130,262.373 130,269 C130,275.628 123.732,281 116,281 L116,281 Z M116,255 C107.164,255 100,261.269 100,269 C100,273.419 102.345,277.354 106,279.919 L106,287 L113.009,282.747 C113.979,282.907 114.977,283 116,283 C124.836,283 132,276.732 132,269 C132,261.269 124.836,255 116,255 L116,255 Z" sketch:type="MSShapeGroup"></path>
+                          </g>
+                        </g>
+                      </svg>
+                      Comment
+                    </div>
+                    <div class="fb-post__ctas__btn flex-center">
+                      <svg
+                        fill="currentColor"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 32 32"
+                        xmlns="http://www.w3.org/2000/svg"
+                        stroke="currentColor"
+                        stroke-width="0.00032"
+                      >
+                        <path d="M29.28,12.47,18.6,3.62a2,2,0,0,0-2.17-.27,2,2,0,0,0-1.15,1.81v2A19.82,19.82,0,0,0,2,25.94a19.18,19.18,0,0,0,.25,3.11,1,1,0,0,0,.82.83h.17a1,1,0,0,0,.88-.53,17.29,17.29,0,0,1,11.16-8.68v2.16a2,2,0,0,0,1.15,1.81,2.09,2.09,0,0,0,.88.2,2,2,0,0,0,1.29-.48l4.86-4,.09-.07,5.73-4.75a2,2,0,0,0,0-3.06Zm-6.93,6.2-.09.07-5,4.1V19.42a.19.19,0,0,0,0-.08s0-.06,0-.09,0-.07-.05-.11a1.34,1.34,0,0,0-.07-.18A.57.57,0,0,0,17,18.8a.49.49,0,0,0-.12-.13,1,1,0,0,0-.17-.12l-.15-.07-.22,0-.1,0-.08,0h-.09A19.19,19.19,0,0,0,4,25.85a17.81,17.81,0,0,1,12.56-17l.05,0a1.11,1.11,0,0,0,.19-.09A1.43,1.43,0,0,0,17,8.63l.12-.14a.54.54,0,0,0,.1-.16.85.85,0,0,0,.06-.17,1.3,1.3,0,0,0,0-.21.43.43,0,0,0,0,0l0-2.74L28,14Z"/>
+                      </svg>
+                      Share
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li><li class="splide__slide">
+              <div
+                class="splide__slide__container"
+                style="--index:1;"
+              >
+                <div class="fb-post custom-border-hex">
+                  <div class="fb-post__top flex">
+                    <div class="fb-post__profile-picture media media--transparent circle flex-shrink-0">
+                        <img src="/risebands-demo/cdn/shop/files/daniel.png" alt="" width="100" loading="lazy">
+                    </div>
+                    <div class="fb-post__top__info flex-grow">
+                      <p class="fb-post__author text--bold flex flex-align-center">
+                        Client vérifié
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="16"
+                            height="16"
+                            class="verified-icon"
+                            viewBox="0 0 122.88 116.87"
+                          >
+                            <polygon fill='#0866FF' fill-rule="evenodd" points="61.37 8.24 80.43 0 90.88 17.79 111.15 22.32 109.15 42.85 122.88 58.43 109.2 73.87 111.15 94.55 91 99 80.43 116.87 61.51 108.62 42.45 116.87 32 99.08 11.73 94.55 13.73 74.01 0 58.43 13.68 42.99 11.73 22.32 31.88 17.87 42.45 0 61.37 8.24 61.37 8.24"/>
+                            <path fill='#fff' d="M37.92,65c-6.07-6.53,3.25-16.26,10-10.1,2.38,2.17,5.84,5.34,8.24,7.49L74.66,39.66C81.1,33,91.27,42.78,84.91,49.48L61.67,77.2a7.13,7.13,0,0,1-9.9.44C47.83,73.89,42.05,68.5,37.92,65Z"/>
+                          </svg>
+                      </p>
+                        <p class="fb-post__time">
+                          4 days ago
+                        </p>
+                    </div>
+                    <div class="fb-post__top__optionsflex-shrink-0">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="16"
+                        width="14"
+                        viewBox="0 0 448 512"
+                        fill="currentColor"
+                      >
+                        <path d="M8 256a56 56 0 1 1 112 0A56 56 0 1 1 8 256zm160 0a56 56 0 1 1 112 0 56 56 0 1 1 -112 0zm216-56a56 56 0 1 1 0 112 56 56 0 1 1 0-112z"/>
+                      </svg>
+                    </div>
+                  </div>
+                  <div class="fb-post__content">
+                      <div class="fb-post__content__text">
+                        <p>I wake up on time, every time. My partner says it's the best gift I've ever bought for us.</p>
+                      </div>
+                  </div>
+                  <div class="fb-post__reactions flex overflow-hidden">
+                      <div class="fb-post__reactions__icons flex flex-shrink-0">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 16 16">
+      <defs>
+        <linearGradient id="gradient-column_HWhtw30" x1="8" x2="8" y2="16" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#18AFFF"/>
+          <stop offset="1" stop-color="#0062DF"/>
+        </linearGradient>
+      </defs>
+      <path fill="url(#gradient-column_HWhtw30)" d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0Z"/>
+      <path fill="#fff" d="M12.162 7.338c.176.123.338.245.338.674 0 .43-.229.604-.474.725.1.163.132.36.089.546-.077.344-.392.611-.672.69.121.194.159.385.015.62-.185.295-.346.407-1.058.407H7.5c-.988 0-1.5-.546-1.5-1V7.665c0-1.23 1.467-2.275 1.467-3.13L7.361 3.47c-.005-.065.008-.224.058-.27.08-.079.301-.2.635-.2.218 0 .363.041.534.123.581.277.732.978.732 1.542 0 .271-.414 1.083-.47 1.364 0 0 .867-.192 1.879-.199 1.061-.006 1.749.19 1.749.842 0 .261-.219.523-.316.666ZM3.6 7h.8a.6.6 0 0 1 .6.6v3.8a.6.6 0 0 1-.6.6h-.8a.6.6 0 0 1-.6-.6V7.6a.6.6 0 0 1 .6-.6Z"/>
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 16 16">
+      <defs>
+        <linearGradient id="gradient-column_HWhtw31" x1="8" x2="8" y2="16" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#FF6680"/>
+          <stop offset="1" stop-color="#E61739"/>
+        </linearGradient>
+      </defs>
+      <path fill="url(#gradient-column_HWhtw31)" d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0Z"></path>
+      <path fill="#fff" d="M10.473 4C8.275 4 8 5.824 8 5.824S7.726 4 5.528 4c-2.114 0-2.73 2.222-2.472 3.41C3.736 10.55 8 12.75 8 12.75s4.265-2.2 4.945-5.34c.257-1.188-.36-3.41-2.472-3.41Z"></path>
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 16 16">
+      <linearGradient id="gradient-column_HWhtw32a" x1="-2.313" x2="-2.313" y1="19.862" y2="20.738" gradientTransform="matrix(16 0 0 -16 45 333)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#f28a2d"></stop>
+         <stop offset="1" stop-color="#fde86f"></stop>
+      </linearGradient>
+      <path fill="url(#gradient-column_HWhtw32a)" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_HWhtw32b" cx="-2.313" cy="20.313" r=".5" gradientTransform="matrix(16 0 0 -16 45 333)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#f28a2d" stop-opacity="0"></stop>
+         <stop offset="1" stop-color="#f08423" stop-opacity=".34"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_HWhtw32b)" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_HWhtw32c" cx="-2.644" cy="20.358" r=".101" gradientTransform="matrix(14.5998 6.5456 5.063 -11.2928 -62.74 255.526)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#f28a2d" stop-opacity=".5"></stop>
+         <stop offset="1" stop-color="#f28a2d" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_HWhtw32c)" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_HWhtw32d" cx="-2.227" cy="19.541" r=".283" gradientTransform="matrix(12.5663 -9.904 -3.6032 -4.5717 110.263 79.053)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#f28a2d" stop-opacity=".5"></stop>
+         <stop offset="1" stop-color="#f28a2d" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_HWhtw32d)" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_HWhtw32e" cx="-2.531" cy="19.776" r=".107" gradientTransform="matrix(15.7394 -2.8762 -.572 -3.1299 56.242 56.647)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#d45f00" stop-opacity=".15"></stop>
+         <stop offset="1" stop-color="#f28a2d" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_HWhtw32e)" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_HWhtw32f" cx="-2.098" cy="20.131" r=".106" gradientTransform="matrix(15.6768 3.1995 .6363 -3.1176 30.972 71.62)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#d45f00" stop-opacity=".15"></stop>
+         <stop offset="1" stop-color="#d45f00" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_HWhtw32f)" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd"></path>
+      <linearGradient id="gradient-column_HWhtw32g" x1="-1.619" x2="-1.619" y1="18.2" y2="16.681" gradientTransform="matrix(3.4035 0 0 -.9374 13.51 22.37)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#482314"></stop>
+         <stop offset="1" stop-color="#9a4111"></stop>
+      </linearGradient>
+      <path fill="url(#gradient-column_HWhtw32g)" fill-rule="evenodd" d="M9.7 5.9c-.1-.3-3.3-.3-3.4 0-.1.3.6.7 1.7.7s1.8-.4 1.7-.7z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_HWhtw32h" cx="-3.9" cy="18.924" r=".872" gradientTransform="matrix(0 -2.1326 -2.1327 0 45.352 -4.046)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#3b446b"></stop>
+         <stop offset=".688" stop-color="#202340"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_HWhtw32h)" fill-rule="evenodd" d="M6 4.1c0 .7-.4.9-1 1-.6.1-1.1-.2-1.1-1 0-.6.3-1.4 1.1-1.4.7 0 1 .8 1 1.4z" clip-rule="evenodd"></path>
+      <path fill="#4e506a" fill-rule="evenodd" d="M4.9 3.1c.1.1.1.4-.1.5-.1.1-.3.2-.4 0s-.1-.3 0-.5c.2-.1.4-.1.5 0z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_HWhtw32i" cx="-3.914" cy="18.924" r=".872" gradientTransform="matrix(0 -2.1326 -2.1327 0 51.366 -4.077)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#3b446b"></stop>
+         <stop offset=".688" stop-color="#202340"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_HWhtw32i)" fill-rule="evenodd" d="M10 4.1c0 .7.4.9 1.1 1 .6.1 1.1-.2 1.1-1 0-.6-.3-1.4-1.1-1.4S10 3.5 10 4.1z" clip-rule="evenodd"></path>
+      <path fill="#4e506a" fill-rule="evenodd" d="M11 3.1c.1.1 0 .3-.1.5-.1.1-.3.1-.4 0s0-.3.1-.5c.2-.2.3-.2.4 0z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_HWhtw32j" cx="-5.202" cy="20.231" r=".298" gradientTransform="matrix(-.339 -1.3177 -6.1081 1.5713 126.811 -36.933)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#e38200"></stop>
+         <stop offset="1" stop-color="#cd6700"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_HWhtw32j)" fill-rule="evenodd" d="M3.4 2.1c-.2.2 0 .5.3.4.6-.3 1.8-.6 2.8-.5.3 0 .4 0 .3-.4 0-.3-.4-.5-1.2-.4-1.2.1-2 .7-2.2.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_HWhtw32k" cx="-4.247" cy="20.267" r=".314" gradientTransform="matrix(.2577 -1.3359 -7.9278 -1.5293 172.702 26.852)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#e38200"></stop>
+         <stop offset="1" stop-color="#cd6700"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_HWhtw32k)" fill-rule="evenodd" d="M10.4 1.2c-.8-.1-1.2.1-1.2.4-.1.4 0 .4.3.4 1.1-.1 2.3.2 2.8.5.4.2.5-.2.3-.4s-1-.8-2.2-.9z" clip-rule="evenodd"></path>
+      <linearGradient id="gradient-column_HWhtw32l" x1="-2.17" x2="-2.407" y1="20.358" y2="19.647" gradientTransform="matrix(9.7496 0 0 -9.079 27.91 194.578)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#f34462"></stop>
+         <stop offset="1" stop-color="#cc0820"></stop>
+      </linearGradient>
+      <path fill="url(#gradient-column_HWhtw32l)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_HWhtw32m" cx="-1.839" cy="20.363" r=".29" gradientTransform="matrix(8.51 3.1636 3.1637 -8.51 -39.932 190.042)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#ff7091" stop-opacity=".7"></stop>
+         <stop offset="1" stop-color="#fe6d8e" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_HWhtw32m)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_HWhtw32n" cx="-2.308" cy="20.509" r=".29" gradientTransform="matrix(8.51 3.1636 3.1637 -8.51 -40.975 191.442)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#ff7091" stop-opacity=".7"></stop>
+         <stop offset="1" stop-color="#fe6d8e" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_HWhtw32n)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_HWhtw32o" cx="-2.505" cy="20.75" r=".249" gradientTransform="matrix(-1.8271 8.8932 12.246 2.5158 -254.697 -18.163)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#9c0600"></stop>
+         <stop offset="1" stop-color="#9c0600" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_HWhtw32o)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_HWhtw32p" cx="-1.547" cy="20.349" r=".15" gradientTransform="matrix(7.812 4.6261 5.8059 -9.8043 -94.645 218.657)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#9c0600" stop-opacity=".5"></stop>
+         <stop offset="1" stop-color="#9c0600" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_HWhtw32p)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_HWhtw32q" cx="-2.763" cy="20.429" r=".13" gradientTransform="matrix(8.5228 -3.1289 -4.0321 -10.983 107.977 224.84)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#9c0600" stop-opacity=".5"></stop>
+         <stop offset="1" stop-color="#9c0600" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_HWhtw32q)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_HWhtw32r" cx="-1.795" cy="20.148" r=".175" gradientTransform="matrix(7.5205 5.0863 5.5088 -8.1451 -88.557 187.152)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#9c0600" stop-opacity=".999"></stop>
+         <stop offset="1" stop-color="#9c0600" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_HWhtw32r)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <defs>
+         <filter id="gradient-column_HWhtw32s" width="6.9" height="5.4" x="-.2" y="7.2" filterUnits="userSpaceOnUse">
+            <feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 1 0"></feColorMatrix>
+         </filter>
+      </defs>
+      <mask id="gradient-column_HWhtw32u" width="6.9" height="5.4" x="-.2" y="7.2" maskUnits="userSpaceOnUse">
+         <path fill="#fff" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd" filter="url(#gradient-column_HWhtw32s)"></path>
+      </mask>
+      <radialGradient id="gradient-column_HWhtw32t" cx="-2.204" cy="20.844" r="1.226" gradientTransform="matrix(4.3582 3.2271 3.227 -4.3582 -57.739 105.424)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#eda83a"></stop>
+         <stop offset="1" stop-color="#ffdc5e"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_HWhtw32t)" fill-rule="evenodd" d="M1.3 7.7c-.5-.5-1.4-.8-1.5.4-.1.9.3 2.5 1.4 3.4 2.8 2.2 5.3 1 5.4-.6.1-1.2-1.4-1.1-1.8-1.1v-.1c.1-.1.3-.2.4-.3.4-.3.2-.8-.3-.7-.1 0-1.3.4-2.1.1-.8-.3-.9-.6-1.5-1.1z" clip-rule="evenodd" mask="url(#gradient-column_HWhtw32u)"></path>
+      <radialGradient id="gradient-column_HWhtw32v" cx="15.654" cy="7.737" r="8.846" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#eda83a"></stop>
+         <stop offset="1" stop-color="#ffdc5e"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_HWhtw32v)" d="M14.3 7.8c.3-.6.8-.4 1.1-.3.4.1.7.4.7 1 0 1.5-.2 2.9-1.5 4.3-2.3 2.6-6.2 2.2-6.6.6-.3-1.2 1.1-1.4 1.6-1.4v-.1c-.2-.1-.3-.2-.5-.3-.4-.3-.3-.9.2-.8.6.1 1.4.3 2 .2 1.9-.2 2.2-1.7 3-3.2z"></path>
+    </svg>
+                      </div>
+                      <p class="fb-post__reactions__text flex-grow">
+                        673
+                      </p>
+                      <p class="fb-post__reactions__comments-text flex-shrink-0">
+                        26 Comments
+                      </p>
+                  </div>
+                  <div class="fb-post__ctas overflow-hidden">
+                    <div class="fb-post__ctas__btn flex-center">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M8 10V20M8 10L4 9.99998V20L8 20M8 10L13.1956 3.93847C13.6886 3.3633 14.4642 3.11604 15.1992 3.29977L15.2467 3.31166C16.5885 3.64711 17.1929 5.21057 16.4258 6.36135L14 9.99998H18.5604C19.8225 9.99998 20.7691 11.1546 20.5216 12.3922L19.3216 18.3922C19.1346 19.3271 18.3138 20 17.3604 20L8 20" stroke="currentColor" stroke-width="1.44" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                      Like
+                    </div>
+                    <div class="fb-post__ctas__btn flex-center">
+                      <svg
+                        width="20"
+                        height="20"
+                        viewBox="-3.2 -3.2 38.40 38.40"
+                        xmlns="http://www.w3.org/2000/svg"
+                        fill="currentColor"
+                      >
+                        <g stroke-width="1.92" fill="none" fill-rule="evenodd">
+                          <g transform="translate(-100.000000, -255.000000)" fill="currentColor">
+                            <path d="M116,281 C114.832,281 113.704,280.864 112.62,280.633 L107.912,283.463 L107.975,278.824 C104.366,276.654 102,273.066 102,269 C102,262.373 108.268,257 116,257 C123.732,257 130,262.373 130,269 C130,275.628 123.732,281 116,281 L116,281 Z M116,255 C107.164,255 100,261.269 100,269 C100,273.419 102.345,277.354 106,279.919 L106,287 L113.009,282.747 C113.979,282.907 114.977,283 116,283 C124.836,283 132,276.732 132,269 C132,261.269 124.836,255 116,255 L116,255 Z" sketch:type="MSShapeGroup"></path>
+                          </g>
+                        </g>
+                      </svg>
+                      Comment
+                    </div>
+                    <div class="fb-post__ctas__btn flex-center">
+                      <svg
+                        fill="currentColor"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 32 32"
+                        xmlns="http://www.w3.org/2000/svg"
+                        stroke="currentColor"
+                        stroke-width="0.00032"
+                      >
+                        <path d="M29.28,12.47,18.6,3.62a2,2,0,0,0-2.17-.27,2,2,0,0,0-1.15,1.81v2A19.82,19.82,0,0,0,2,25.94a19.18,19.18,0,0,0,.25,3.11,1,1,0,0,0,.82.83h.17a1,1,0,0,0,.88-.53,17.29,17.29,0,0,1,11.16-8.68v2.16a2,2,0,0,0,1.15,1.81,2.09,2.09,0,0,0,.88.2,2,2,0,0,0,1.29-.48l4.86-4,.09-.07,5.73-4.75a2,2,0,0,0,0-3.06Zm-6.93,6.2-.09.07-5,4.1V19.42a.19.19,0,0,0,0-.08s0-.06,0-.09,0-.07-.05-.11a1.34,1.34,0,0,0-.07-.18A.57.57,0,0,0,17,18.8a.49.49,0,0,0-.12-.13,1,1,0,0,0-.17-.12l-.15-.07-.22,0-.1,0-.08,0h-.09A19.19,19.19,0,0,0,4,25.85a17.81,17.81,0,0,1,12.56-17l.05,0a1.11,1.11,0,0,0,.19-.09A1.43,1.43,0,0,0,17,8.63l.12-.14a.54.54,0,0,0,.1-.16.85.85,0,0,0,.06-.17,1.3,1.3,0,0,0,0-.21.43.43,0,0,0,0,0l0-2.74L28,14Z"/>
+                      </svg>
+                      Share
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li><li class="splide__slide">
+              <div
+                class="splide__slide__container"
+                style="--index:2;"
+              >
+                <div class="fb-post custom-border-hex">
+                  <div class="fb-post__top flex">
+                    <div class="fb-post__profile-picture media media--transparent circle flex-shrink-0">
+                        <img src="/risebands-demo/cdn/shop/files/maddy.png" alt="" width="100" loading="lazy">
+                    </div>
+                    <div class="fb-post__top__info flex-grow">
+                      <p class="fb-post__author text--bold flex flex-align-center">
+                        Client vérifié
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="16"
+                            height="16"
+                            class="verified-icon"
+                            viewBox="0 0 122.88 116.87"
+                          >
+                            <polygon fill='#0866FF' fill-rule="evenodd" points="61.37 8.24 80.43 0 90.88 17.79 111.15 22.32 109.15 42.85 122.88 58.43 109.2 73.87 111.15 94.55 91 99 80.43 116.87 61.51 108.62 42.45 116.87 32 99.08 11.73 94.55 13.73 74.01 0 58.43 13.68 42.99 11.73 22.32 31.88 17.87 42.45 0 61.37 8.24 61.37 8.24"/>
+                            <path fill='#fff' d="M37.92,65c-6.07-6.53,3.25-16.26,10-10.1,2.38,2.17,5.84,5.34,8.24,7.49L74.66,39.66C81.1,33,91.27,42.78,84.91,49.48L61.67,77.2a7.13,7.13,0,0,1-9.9.44C47.83,73.89,42.05,68.5,37.92,65Z"/>
+                          </svg>
+                      </p>
+                        <p class="fb-post__time">
+                          2 weeks ago
+                        </p>
+                    </div>
+                    <div class="fb-post__top__optionsflex-shrink-0">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        height="16"
+                        width="14"
+                        viewBox="0 0 448 512"
+                        fill="currentColor"
+                      >
+                        <path d="M8 256a56 56 0 1 1 112 0A56 56 0 1 1 8 256zm160 0a56 56 0 1 1 112 0 56 56 0 1 1 -112 0zm216-56a56 56 0 1 1 0 112 56 56 0 1 1 0-112z"/>
+                      </svg>
+                    </div>
+                  </div>
+                  <div class="fb-post__content">
+                      <div class="fb-post__content__text">
+                        <p>Easy to set up. Works every morning. Worth every penny for the peace of mind.</p>
+                      </div>
+                  </div>
+                  <div class="fb-post__reactions flex overflow-hidden">
+                      <div class="fb-post__reactions__icons flex flex-shrink-0">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 16 16">
+      <defs>
+        <linearGradient id="gradient-column_3fnNAp0" x1="8" x2="8" y2="16" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#18AFFF"/>
+          <stop offset="1" stop-color="#0062DF"/>
+        </linearGradient>
+      </defs>
+      <path fill="url(#gradient-column_3fnNAp0)" d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0Z"/>
+      <path fill="#fff" d="M12.162 7.338c.176.123.338.245.338.674 0 .43-.229.604-.474.725.1.163.132.36.089.546-.077.344-.392.611-.672.69.121.194.159.385.015.62-.185.295-.346.407-1.058.407H7.5c-.988 0-1.5-.546-1.5-1V7.665c0-1.23 1.467-2.275 1.467-3.13L7.361 3.47c-.005-.065.008-.224.058-.27.08-.079.301-.2.635-.2.218 0 .363.041.534.123.581.277.732.978.732 1.542 0 .271-.414 1.083-.47 1.364 0 0 .867-.192 1.879-.199 1.061-.006 1.749.19 1.749.842 0 .261-.219.523-.316.666ZM3.6 7h.8a.6.6 0 0 1 .6.6v3.8a.6.6 0 0 1-.6.6h-.8a.6.6 0 0 1-.6-.6V7.6a.6.6 0 0 1 .6-.6Z"/>
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 16 16">
+      <defs>
+        <linearGradient id="gradient-column_3fnNAp1" x1="8" x2="8" y2="16" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#FF6680"/>
+          <stop offset="1" stop-color="#E61739"/>
+        </linearGradient>
+      </defs>
+      <path fill="url(#gradient-column_3fnNAp1)" d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0Z"></path>
+      <path fill="#fff" d="M10.473 4C8.275 4 8 5.824 8 5.824S7.726 4 5.528 4c-2.114 0-2.73 2.222-2.472 3.41C3.736 10.55 8 12.75 8 12.75s4.265-2.2 4.945-5.34c.257-1.188-.36-3.41-2.472-3.41Z"></path>
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 16 16">
+      <linearGradient id="gradient-column_3fnNAp2a" x1="-2.313" x2="-2.313" y1="19.862" y2="20.738" gradientTransform="matrix(16 0 0 -16 45 333)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#f28a2d"></stop>
+         <stop offset="1" stop-color="#fde86f"></stop>
+      </linearGradient>
+      <path fill="url(#gradient-column_3fnNAp2a)" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_3fnNAp2b" cx="-2.313" cy="20.313" r=".5" gradientTransform="matrix(16 0 0 -16 45 333)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#f28a2d" stop-opacity="0"></stop>
+         <stop offset="1" stop-color="#f08423" stop-opacity=".34"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_3fnNAp2b)" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_3fnNAp2c" cx="-2.644" cy="20.358" r=".101" gradientTransform="matrix(14.5998 6.5456 5.063 -11.2928 -62.74 255.526)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#f28a2d" stop-opacity=".5"></stop>
+         <stop offset="1" stop-color="#f28a2d" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_3fnNAp2c)" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_3fnNAp2d" cx="-2.227" cy="19.541" r=".283" gradientTransform="matrix(12.5663 -9.904 -3.6032 -4.5717 110.263 79.053)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#f28a2d" stop-opacity=".5"></stop>
+         <stop offset="1" stop-color="#f28a2d" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_3fnNAp2d)" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_3fnNAp2e" cx="-2.531" cy="19.776" r=".107" gradientTransform="matrix(15.7394 -2.8762 -.572 -3.1299 56.242 56.647)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#d45f00" stop-opacity=".15"></stop>
+         <stop offset="1" stop-color="#f28a2d" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_3fnNAp2e)" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_3fnNAp2f" cx="-2.098" cy="20.131" r=".106" gradientTransform="matrix(15.6768 3.1995 .6363 -3.1176 30.972 71.62)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#d45f00" stop-opacity=".15"></stop>
+         <stop offset="1" stop-color="#d45f00" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_3fnNAp2f)" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd"></path>
+      <linearGradient id="gradient-column_3fnNAp2g" x1="-1.619" x2="-1.619" y1="18.2" y2="16.681" gradientTransform="matrix(3.4035 0 0 -.9374 13.51 22.37)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#482314"></stop>
+         <stop offset="1" stop-color="#9a4111"></stop>
+      </linearGradient>
+      <path fill="url(#gradient-column_3fnNAp2g)" fill-rule="evenodd" d="M9.7 5.9c-.1-.3-3.3-.3-3.4 0-.1.3.6.7 1.7.7s1.8-.4 1.7-.7z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_3fnNAp2h" cx="-3.9" cy="18.924" r=".872" gradientTransform="matrix(0 -2.1326 -2.1327 0 45.352 -4.046)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#3b446b"></stop>
+         <stop offset=".688" stop-color="#202340"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_3fnNAp2h)" fill-rule="evenodd" d="M6 4.1c0 .7-.4.9-1 1-.6.1-1.1-.2-1.1-1 0-.6.3-1.4 1.1-1.4.7 0 1 .8 1 1.4z" clip-rule="evenodd"></path>
+      <path fill="#4e506a" fill-rule="evenodd" d="M4.9 3.1c.1.1.1.4-.1.5-.1.1-.3.2-.4 0s-.1-.3 0-.5c.2-.1.4-.1.5 0z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_3fnNAp2i" cx="-3.914" cy="18.924" r=".872" gradientTransform="matrix(0 -2.1326 -2.1327 0 51.366 -4.077)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#3b446b"></stop>
+         <stop offset=".688" stop-color="#202340"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_3fnNAp2i)" fill-rule="evenodd" d="M10 4.1c0 .7.4.9 1.1 1 .6.1 1.1-.2 1.1-1 0-.6-.3-1.4-1.1-1.4S10 3.5 10 4.1z" clip-rule="evenodd"></path>
+      <path fill="#4e506a" fill-rule="evenodd" d="M11 3.1c.1.1 0 .3-.1.5-.1.1-.3.1-.4 0s0-.3.1-.5c.2-.2.3-.2.4 0z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_3fnNAp2j" cx="-5.202" cy="20.231" r=".298" gradientTransform="matrix(-.339 -1.3177 -6.1081 1.5713 126.811 -36.933)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#e38200"></stop>
+         <stop offset="1" stop-color="#cd6700"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_3fnNAp2j)" fill-rule="evenodd" d="M3.4 2.1c-.2.2 0 .5.3.4.6-.3 1.8-.6 2.8-.5.3 0 .4 0 .3-.4 0-.3-.4-.5-1.2-.4-1.2.1-2 .7-2.2.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_3fnNAp2k" cx="-4.247" cy="20.267" r=".314" gradientTransform="matrix(.2577 -1.3359 -7.9278 -1.5293 172.702 26.852)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#e38200"></stop>
+         <stop offset="1" stop-color="#cd6700"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_3fnNAp2k)" fill-rule="evenodd" d="M10.4 1.2c-.8-.1-1.2.1-1.2.4-.1.4 0 .4.3.4 1.1-.1 2.3.2 2.8.5.4.2.5-.2.3-.4s-1-.8-2.2-.9z" clip-rule="evenodd"></path>
+      <linearGradient id="gradient-column_3fnNAp2l" x1="-2.17" x2="-2.407" y1="20.358" y2="19.647" gradientTransform="matrix(9.7496 0 0 -9.079 27.91 194.578)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#f34462"></stop>
+         <stop offset="1" stop-color="#cc0820"></stop>
+      </linearGradient>
+      <path fill="url(#gradient-column_3fnNAp2l)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_3fnNAp2m" cx="-1.839" cy="20.363" r=".29" gradientTransform="matrix(8.51 3.1636 3.1637 -8.51 -39.932 190.042)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#ff7091" stop-opacity=".7"></stop>
+         <stop offset="1" stop-color="#fe6d8e" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_3fnNAp2m)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_3fnNAp2n" cx="-2.308" cy="20.509" r=".29" gradientTransform="matrix(8.51 3.1636 3.1637 -8.51 -40.975 191.442)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#ff7091" stop-opacity=".7"></stop>
+         <stop offset="1" stop-color="#fe6d8e" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_3fnNAp2n)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_3fnNAp2o" cx="-2.505" cy="20.75" r=".249" gradientTransform="matrix(-1.8271 8.8932 12.246 2.5158 -254.697 -18.163)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#9c0600"></stop>
+         <stop offset="1" stop-color="#9c0600" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_3fnNAp2o)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_3fnNAp2p" cx="-1.547" cy="20.349" r=".15" gradientTransform="matrix(7.812 4.6261 5.8059 -9.8043 -94.645 218.657)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#9c0600" stop-opacity=".5"></stop>
+         <stop offset="1" stop-color="#9c0600" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_3fnNAp2p)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_3fnNAp2q" cx="-2.763" cy="20.429" r=".13" gradientTransform="matrix(8.5228 -3.1289 -4.0321 -10.983 107.977 224.84)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#9c0600" stop-opacity=".5"></stop>
+         <stop offset="1" stop-color="#9c0600" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_3fnNAp2q)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <radialGradient id="gradient-column_3fnNAp2r" cx="-1.795" cy="20.148" r=".175" gradientTransform="matrix(7.5205 5.0863 5.5088 -8.1451 -88.557 187.152)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#9c0600" stop-opacity=".999"></stop>
+         <stop offset="1" stop-color="#9c0600" stop-opacity="0"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_3fnNAp2r)" fill-rule="evenodd" d="M9.7 8.5c-2.1-.6-2.8.8-2.8.8S7.1 7.7 5 7c-2-.6-3.2 1.3-3.3 2.4-.2 2.5 2 5.3 2.8 6.3.1.3.4.3.7.3 1.2-.3 4.6-1.4 5.9-3.6.5-1.1.6-3.3-1.4-3.9z" clip-rule="evenodd"></path>
+      <defs>
+         <filter id="gradient-column_3fnNAp2s" width="6.9" height="5.4" x="-.2" y="7.2" filterUnits="userSpaceOnUse">
+            <feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 1 0"></feColorMatrix>
+         </filter>
+      </defs>
+      <mask id="gradient-column_3fnNAp2u" width="6.9" height="5.4" x="-.2" y="7.2" maskUnits="userSpaceOnUse">
+         <path fill="#fff" fill-rule="evenodd" d="M16 8c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8 8 3.6 8 8z" clip-rule="evenodd" filter="url(#gradient-column_3fnNAp2s)"></path>
+      </mask>
+      <radialGradient id="gradient-column_3fnNAp2t" cx="-2.204" cy="20.844" r="1.226" gradientTransform="matrix(4.3582 3.2271 3.227 -4.3582 -57.739 105.424)" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#eda83a"></stop>
+         <stop offset="1" stop-color="#ffdc5e"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_3fnNAp2t)" fill-rule="evenodd" d="M1.3 7.7c-.5-.5-1.4-.8-1.5.4-.1.9.3 2.5 1.4 3.4 2.8 2.2 5.3 1 5.4-.6.1-1.2-1.4-1.1-1.8-1.1v-.1c.1-.1.3-.2.4-.3.4-.3.2-.8-.3-.7-.1 0-1.3.4-2.1.1-.8-.3-.9-.6-1.5-1.1z" clip-rule="evenodd" mask="url(#gradient-column_3fnNAp2u)"></path>
+      <radialGradient id="gradient-column_3fnNAp2v" cx="15.654" cy="7.737" r="8.846" gradientUnits="userSpaceOnUse">
+         <stop offset="0" stop-color="#eda83a"></stop>
+         <stop offset="1" stop-color="#ffdc5e"></stop>
+      </radialGradient>
+      <path fill="url(#gradient-column_3fnNAp2v)" d="M14.3 7.8c.3-.6.8-.4 1.1-.3.4.1.7.4.7 1 0 1.5-.2 2.9-1.5 4.3-2.3 2.6-6.2 2.2-6.6.6-.3-1.2 1.1-1.4 1.6-1.4v-.1c-.2-.1-.3-.2-.5-.3-.4-.3-.3-.9.2-.8.6.1 1.4.3 2 .2 1.9-.2 2.2-1.7 3-3.2z"></path>
+    </svg>
+                      </div>
+                      <p class="fb-post__reactions__text flex-grow">
+                        1.1k
+                      </p>
+                      <p class="fb-post__reactions__comments-text flex-shrink-0">
+                        74 Comments
+                      </p>
+                  </div>
+                  <div class="fb-post__ctas overflow-hidden">
+                    <div class="fb-post__ctas__btn flex-center">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M8 10V20M8 10L4 9.99998V20L8 20M8 10L13.1956 3.93847C13.6886 3.3633 14.4642 3.11604 15.1992 3.29977L15.2467 3.31166C16.5885 3.64711 17.1929 5.21057 16.4258 6.36135L14 9.99998H18.5604C19.8225 9.99998 20.7691 11.1546 20.5216 12.3922L19.3216 18.3922C19.1346 19.3271 18.3138 20 17.3604 20L8 20" stroke="currentColor" stroke-width="1.44" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                      Like
+                    </div>
+                    <div class="fb-post__ctas__btn flex-center">
+                      <svg
+                        width="20"
+                        height="20"
+                        viewBox="-3.2 -3.2 38.40 38.40"
+                        xmlns="http://www.w3.org/2000/svg"
+                        fill="currentColor"
+                      >
+                        <g stroke-width="1.92" fill="none" fill-rule="evenodd">
+                          <g transform="translate(-100.000000, -255.000000)" fill="currentColor">
+                            <path d="M116,281 C114.832,281 113.704,280.864 112.62,280.633 L107.912,283.463 L107.975,278.824 C104.366,276.654 102,273.066 102,269 C102,262.373 108.268,257 116,257 C123.732,257 130,262.373 130,269 C130,275.628 123.732,281 116,281 L116,281 Z M116,255 C107.164,255 100,261.269 100,269 C100,273.419 102.345,277.354 106,279.919 L106,287 L113.009,282.747 C113.979,282.907 114.977,283 116,283 C124.836,283 132,276.732 132,269 C132,261.269 124.836,255 116,255 L116,255 Z" sketch:type="MSShapeGroup"></path>
+                          </g>
+                        </g>
+                      </svg>
+                      Comment
+                    </div>
+                    <div class="fb-post__ctas__btn flex-center">
+                      <svg
+                        fill="currentColor"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 32 32"
+                        xmlns="http://www.w3.org/2000/svg"
+                        stroke="currentColor"
+                        stroke-width="0.00032"
+                      >
+                        <path d="M29.28,12.47,18.6,3.62a2,2,0,0,0-2.17-.27,2,2,0,0,0-1.15,1.81v2A19.82,19.82,0,0,0,2,25.94a19.18,19.18,0,0,0,.25,3.11,1,1,0,0,0,.82.83h.17a1,1,0,0,0,.88-.53,17.29,17.29,0,0,1,11.16-8.68v2.16a2,2,0,0,0,1.15,1.81,2.09,2.09,0,0,0,.88.2,2,2,0,0,0,1.29-.48l4.86-4,.09-.07,5.73-4.75a2,2,0,0,0,0-3.06Zm-6.93,6.2-.09.07-5,4.1V19.42a.19.19,0,0,0,0-.08s0-.06,0-.09,0-.07-.05-.11a1.34,1.34,0,0,0-.07-.18A.57.57,0,0,0,17,18.8a.49.49,0,0,0-.12-.13,1,1,0,0,0-.17-.12l-.15-.07-.22,0-.1,0-.08,0h-.09A19.19,19.19,0,0,0,4,25.85a17.81,17.81,0,0,1,12.56-17l.05,0a1.11,1.11,0,0,0,.19-.09A1.43,1.43,0,0,0,17,8.63l.12-.14a.54.54,0,0,0,.1-.16.85.85,0,0,0,.06-.17,1.3,1.3,0,0,0,0-.21.43.43,0,0,0,0,0l0-2.74L28,14Z"/>
+                      </svg>
+                      Share
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li></ul>
+      </div>
+      <div class="splide__dots-and-arrows">
+        <ul class="splide__pagination"></ul>
+        <div class="splide__arrows"></div>
+      </div>
+    </div>
+      </splide-component>
+  </div>
+</div>
+7:["$","section","facebook_testimonials_FtqPHX",{"id":"shopify-section-template--32421932335436__facebook_testimonials_FtqPHX","className":"shopify-section section","data-pdp":"","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$26"}}]
+27:Ta49,<style data-shopify>.section-template--32421932335436__image_with_text_qwK7Xg-padding {
+    padding-top: 0px;
+    padding-bottom: 0px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-template--32421932335436__image_with_text_qwK7Xg-padding {
+      padding-top: 36px;
+      padding-bottom: 36px;
+    }
+    #image-with-text-template--32421932335436__image_with_text_qwK7Xg .image-with-text__media-item {
+      width: 50%;
+    }
+    #image-with-text-template--32421932335436__image_with_text_qwK7Xg .image-with-text__text-item {
+      width: 50%;
+    }
+  }
+  .color-scheme-template--32421932335436__image_with_text_qwK7Xg.color-custom {
+    --color-background: 46, 42, 57;
+    --gradient-background: #2e2a39;
+    --color-foreground: 255, 255, 255;
+    --color-button: 221, 29, 29;
+    --color-button-text: 255, 255, 255;
+    --color-base-outline-button-labels: 221, 29, 29;
+  }
+  .section-color-scheme-template--32421932335436__image_with_text_qwK7Xg.color-custom {
+    --color-background: 255, 255, 255;
+    --gradient-background: #ffffff;
+  }</style><div
+  id="image-with-text-template--32421932335436__image_with_text_qwK7Xg"
+  class="section-color-scheme-template--32421932335436__image_with_text_qwK7Xg color-background-1 gradient content-for-grouping animate-section animate--shown always-display"
+>
+  <div class="image-with-text image-with-text--no-overlap image-with-text--mobile-reverse page-width isolate collapse-corners same-colors collapse-padding section-template--32421932335436__image_with_text_qwK7Xg-padding">
+    <div class="image-with-text__grid grid grid--gapless grid--1-col animate-item">
+      <div class="image-with-text__media-item image-with-text__media-item--top grid__item">
+        <div
+          class="image-with-text__media image-with-text__media--adapt gradient color-scheme-template--32421932335436__image_with_text_qwK7Xg color-background-1 global-media-settings media"
+            style="padding-bottom: 110.83984375%;"
+        ><img src="/risebands-demo/cdn/shop/files/Izdelek_brez_naslova_6.png" alt="" width="1500" height="1663" loading="lazy">
+</div>
+      </div>
+      <div class="image-with-text__text-item grid__item">
+        <div
+          id="ImageWithText--template--32421932335436__image_with_text_qwK7Xg"
+          class="image-with-text__content image-with-text__content--top image-with-text__content--desktop-left image-with-text__content--mobile-center image-with-text__content--adapt gradient color-background-1 color-scheme-template--32421932335436__image_with_text_qwK7Xg content-container block-margins"
+        >
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+8:["$","div","image_with_text_qwK7Xg",{"id":"shopify-section-template--32421932335436__image_with_text_qwK7Xg","className":"shopify-section section","data-pdp":"","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$27"}}]
+28:T12d1,<style data-shopify>.section-template--32421932335436__image_with_text_TyU8rk-padding {
+    padding-top: 0px;
+    padding-bottom: 16px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-template--32421932335436__image_with_text_TyU8rk-padding {
+      padding-top: 36px;
+      padding-bottom: 36px;
+    }
+    #image-with-text-template--32421932335436__image_with_text_TyU8rk .image-with-text__media-item {
+      width: 50%;
+    }
+    #image-with-text-template--32421932335436__image_with_text_TyU8rk .image-with-text__text-item {
+      width: 50%;
+    }
+  }
+  .color-scheme-template--32421932335436__image_with_text_TyU8rk.color-custom {
+    --color-background: 46, 42, 57;
+    --gradient-background: #2e2a39;
+    --color-foreground: 255, 255, 255;
+    --color-button: 221, 29, 29;
+    --color-button-text: 255, 255, 255;
+    --color-base-outline-button-labels: 221, 29, 29;
+  }
+  .section-color-scheme-template--32421932335436__image_with_text_TyU8rk.color-custom {
+    --color-background: 255, 255, 255;
+    --gradient-background: #ffffff;
+  }</style><div
+  id="image-with-text-template--32421932335436__image_with_text_TyU8rk"
+  class="section-color-scheme-template--32421932335436__image_with_text_TyU8rk color-background-1 gradient content-for-grouping animate-section animate--shown always-display"
+>
+  <div class="image-with-text image-with-text--no-overlap image-with-text--mobile-reverse page-width isolate collapse-corners same-colors collapse-padding section-template--32421932335436__image_with_text_TyU8rk-padding">
+    <div class="image-with-text__grid grid grid--gapless grid--1-col image-with-text__grid--reverse animate-item">
+      <div class="image-with-text__media-item image-with-text__media-item--top grid__item">
+        <div
+          class="image-with-text__media image-with-text__media--adapt gradient color-scheme-template--32421932335436__image_with_text_TyU8rk color-background-1 global-media-settings media"
+            style="padding-bottom: 100.0%;"
+        ><internal-video
+                data-autoplay="true" data-no-play-btn="true"
+            >
+              <video autoplay
+                poster="/risebands-demo/cdn/shop/files/preview_images/5c2b429a8a584077ba2032b79129516d.thumbnail.0000000000.jpg"
+                  loop
+                  muted
+                width="100%"
+                height="auto"
+                preload="metadata"
+                playsinline
+                disablepictureinpicture
+              >
+                  <source
+                      src="/risebands-demo/cdn/shop/videos/c/vp/5c2b429a8a584077ba2032b79129516d/5c2b429a8a584077ba2032b79129516d.HD-720p-4.5Mbps-59886328.mp4"
+                    type="video/mp4"
+                  >
+              </video>
+              <button
+                class="internal-video__play"
+                  style="visibility: hidden;"
+              >
+                <div class="play-button color-accent-1"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  aria-hidden="true"
+  focusable="false"
+  class="icon icon-play"
+  fill="none"
+  viewBox="0 0 10 14"
+>
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M1.48177 0.814643C0.81532 0.448245 0 0.930414 0 1.69094V12.2081C0 12.991 0.858787 13.4702 1.52503 13.0592L10.5398 7.49813C11.1918 7.09588 11.1679 6.13985 10.4965 5.77075L1.48177 0.814643Z" fill="currentColor"/>
+</svg>
+</div>
+              </button>
+            </internal-video></div>
+      </div>
+      <div class="image-with-text__text-item grid__item">
+        <div
+          id="ImageWithText--template--32421932335436__image_with_text_TyU8rk"
+          class="image-with-text__content image-with-text__content--top image-with-text__content--desktop-left image-with-text__content--mobile-left image-with-text__content--adapt gradient color-background-1 color-scheme-template--32421932335436__image_with_text_TyU8rk content-container block-margins"
+        >
+<style>
+</style>
+<h2
+  class="
+    heading heading-AaXdFOHFqQTc3K3I3T__heading_bwgPCh
+    h1
+      title-with-highlight-1--color
+      title-with-highlight-2--italic
+    always-display
+  "
+  style="
+    margin-top: 2.1rem;
+    margin-bottom: 0.3rem;
+      --hightlight-1--color:#6d388b;
+    --hightlight-1--underline-thickness:2px;
+    --hightlight-2--underline-thickness:2px;
+  "
+  role="region"
+  aria-label="How it works"
+>
+  How it works
+</h2>
+<style>
+  .rich-text-block-AZk81bWVON1VJOWxtN__text_iqxE4n p {
+    font-size: 1.4rem;
+  }
+</style>
+<div
+  class="
+    rich-text-block rich-text-block-AZk81bWVON1VJOWxtN__text_iqxE4n rte
+    always-display
+  "
+  style="
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+  "
+>
+  <p>Set your alarm, put it on, and go to sleep. When it goes off, the vibration wakes you — and only you. No noise, no disruption, no guilt.</p>
+</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+9:["$","div","image_with_text_TyU8rk",{"id":"shopify-section-template--32421932335436__image_with_text_TyU8rk","className":"shopify-section section","data-pdp":"","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$28"}}]
+29:T34bd,<style data-shopify>.section-template--32421932335436__collapsible_content_9DQGtV-padding {
+    padding-top: 27px;
+    padding-bottom: 27px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-template--32421932335436__collapsible_content_9DQGtV-padding {
+      padding-top: 36px;
+      padding-bottom: 36px;
+    }
+  }
+  .color-scheme-template--32421932335436__collapsible_content_9DQGtV.color-custom {
+    --color-background: 249, 249, 249;
+    --gradient-background: #f9f9f9;
+    --color-foreground: 46, 42, 57;
+  }
+  .container-color-scheme-template--32421932335436__collapsible_content_9DQGtV.color-custom {
+    --color-background: 239, 239, 239;
+    --gradient-background: #efefef;
+    --color-foreground: 46, 42, 57;
+  }</style><div class="color-scheme-template--32421932335436__collapsible_content_9DQGtV color-custom gradient content-for-grouping animate-section animate--shown always-display">
+  <div class="collapsible-content collapsible-section-layout isolate page-width">
+    <div class="collapsible-content__wrapper section-template--32421932335436__collapsible_content_9DQGtV-padding content-container container-color-scheme-template--32421932335436__collapsible_content_9DQGtV color-custom gradient">
+      <div class="collapsible-content-wrapper-narrow">
+        <div class="collapsible-content__header animate-item animate-item--child index-0" style="text-align: center;">
+<h2 class="collapsible-content__heading h1 title-with-highlight" style='--hightlight-color:#6d388b'>
+              Frequently Asked Questions
+            </h2>
+        </div>
+        <div class="grid grid--1-col grid--2-col-tablet collapsible-content__grid collapsible-content__grid--reverse">
+          <div class="grid__item"><div
+                class="accordion animate-item animate-item--child accordion--large"
+                style="--index:1;"
+              >
+                <details class='accordion__details'>
+                  <summary class="accordion__summary">
+                    <div class="summary__title">
+                        <span class="material-icon material-symbols-outlined">
+</span>
+                      <h2 class="h4 accordion__title">
+                        I always sleep through my alarms. Will this actually work?
+                      </h2>
+                    </div>
+                      <svg aria-hidden="true" focusable="false" class="icon icon-caret" viewBox="0 0 10 6">
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor">
+</svg>
+                  </summary>
+                </details>
+                <div class="accordion__content-wrapper">
+                  <div
+                    class="accordion__content rte"
+                    id="CollapsibleAccordion-collapsible_row_XCxnkA-template--32421932335436__collapsible_content_9DQGtV"
+                    role="region"
+                    aria-labelledby="Summary-collapsible_row_XCxnkA-template--32421932335436__collapsible_content_9DQGtV"
+                  >
+                    <p>Yes! This alarm is made for deep sleepers and anyone who finds it hard to wake up with other alarms or lights. It uses a strong vibration to wake up the deepest sleepers. Hundreds of customers who previously slept even through bed shakers now wake up reliably with Rise Band.</p>
+                  </div>
+                </div>
+              </div><div
+                class="accordion animate-item animate-item--child accordion--large"
+                style="--index:2;"
+              >
+                <details class='accordion__details'>
+                  <summary class="accordion__summary">
+                    <div class="summary__title">
+                        <span class="material-icon material-symbols-outlined">
+</span>
+                      <h2 class="h4 accordion__title">
+                        How strong is the vibration?
+                      </h2>
+                    </div>
+                      <svg aria-hidden="true" focusable="false" class="icon icon-caret" viewBox="0 0 10 6">
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor">
+</svg>
+                  </summary>
+                </details>
+                <div class="accordion__content-wrapper">
+                  <div
+                    class="accordion__content rte"
+                    id="CollapsibleAccordion-collapsible_row_kBmWq3-template--32421932335436__collapsible_content_9DQGtV"
+                    role="region"
+                    aria-labelledby="Summary-collapsible_row_kBmWq3-template--32421932335436__collapsible_content_9DQGtV"
+                  >
+                    <p>Rise Band uses a dedicated wake-up motor — 3× stronger than smartwatches like Apple Watch. It begins gently and builds to full strength, strong enough to wake heavy sleepers without startling them.</p>
+                  </div>
+                </div>
+              </div><div
+                class="accordion animate-item animate-item--child accordion--large"
+                style="--index:3;"
+              >
+                <details class='accordion__details'>
+                  <summary class="accordion__summary">
+                    <div class="summary__title">
+                        <span class="material-icon material-symbols-outlined">
+</span>
+                      <h2 class="h4 accordion__title">
+                        Does the alarm come with a charger?
+                      </h2>
+                    </div>
+                      <svg aria-hidden="true" focusable="false" class="icon icon-caret" viewBox="0 0 10 6">
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor">
+</svg>
+                  </summary>
+                </details>
+                <div class="accordion__content-wrapper">
+                  <div
+                    class="accordion__content rte"
+                    id="CollapsibleAccordion-collapsible_row_EzpqQd-template--32421932335436__collapsible_content_9DQGtV"
+                    role="region"
+                    aria-labelledby="Summary-collapsible_row_EzpqQd-template--32421932335436__collapsible_content_9DQGtV"
+                  >
+                    <p>The Rise Band does not come with a charger by default, but you can easily add one to your order. The band charges directly via a regular USB (Type A) port, so if you already have one at home, no separate charger is needed. You can find your charger here: <a href="/risebands-demo/products/rise-band-charger" title="/products/rise-band-charger">Rise Band Charger</a>. </p>
+                  </div>
+                </div>
+              </div><div
+                class="accordion animate-item animate-item--child accordion--large"
+                style="--index:4;"
+              >
+                <details class='accordion__details'>
+                  <summary class="accordion__summary">
+                    <div class="summary__title">
+                        <span class="material-icon material-symbols-outlined">
+</span>
+                      <h2 class="h4 accordion__title">
+                        Will it wake up my partner?
+                      </h2>
+                    </div>
+                      <svg aria-hidden="true" focusable="false" class="icon icon-caret" viewBox="0 0 10 6">
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor">
+</svg>
+                  </summary>
+                </details>
+                <div class="accordion__content-wrapper">
+                  <div
+                    class="accordion__content rte"
+                    id="CollapsibleAccordion-collapsible_row_CKq8Nj-template--32421932335436__collapsible_content_9DQGtV"
+                    role="region"
+                    aria-labelledby="Summary-collapsible_row_CKq8Nj-template--32421932335436__collapsible_content_9DQGtV"
+                  >
+                    <p>No. Rise Band's vibration is different. Unlike bed shakers that shake the whole mattress, it only vibrates on your wrist. 89% of our customers report that it wakes them up without disturbing their partner.</p>
+                  </div>
+                </div>
+              </div><div
+                class="accordion animate-item animate-item--child accordion--large"
+                style="--index:5;"
+              >
+                <details class='accordion__details'>
+                  <summary class="accordion__summary">
+                    <div class="summary__title">
+                        <span class="material-icon material-symbols-outlined">
+</span>
+                      <h2 class="h4 accordion__title">
+                        How is this different from my Apple Watch or Fitbit?
+                      </h2>
+                    </div>
+                      <svg aria-hidden="true" focusable="false" class="icon icon-caret" viewBox="0 0 10 6">
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor">
+</svg>
+                  </summary>
+                </details>
+                <div class="accordion__content-wrapper">
+                  <div
+                    class="accordion__content rte"
+                    id="CollapsibleAccordion-collapsible_row_a4CUw6-template--32421932335436__collapsible_content_9DQGtV"
+                    role="region"
+                    aria-labelledby="Summary-collapsible_row_a4CUw6-template--32421932335436__collapsible_content_9DQGtV"
+                  >
+                    <p>Smartwatches use notification motors designed for gentle daytime alerts, not deep-sleep wake-ups. Rise Band uses a purpose-built wake-up motor that's 3X stronger. As our customers say: "I tried Apple Watch, Fitbit, and Garmin - nothing worked until Rise Band."</p>
+                  </div>
+                </div>
+              </div><div
+                class="accordion animate-item animate-item--child accordion--large"
+                style="--index:6;"
+              >
+                <details class='accordion__details'>
+                  <summary class="accordion__summary">
+                    <div class="summary__title">
+                        <span class="material-icon material-symbols-outlined">
+</span>
+                      <h2 class="h4 accordion__title">
+                        How long does the battery last?
+                      </h2>
+                    </div>
+                      <svg aria-hidden="true" focusable="false" class="icon icon-caret" viewBox="0 0 10 6">
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor">
+</svg>
+                  </summary>
+                </details>
+                <div class="accordion__content-wrapper">
+                  <div
+                    class="accordion__content rte"
+                    id="CollapsibleAccordion-collapsible_row_4JUWWd-template--32421932335436__collapsible_content_9DQGtV"
+                    role="region"
+                    aria-labelledby="Summary-collapsible_row_4JUWWd-template--32421932335436__collapsible_content_9DQGtV"
+                  >
+                    <p>The Rise band's battery can last more than 20 days on a single charge, depending on usage. Charging is quick and easy via our USB charging plug.</p>
+                  </div>
+                </div>
+              </div><div
+                class="accordion animate-item animate-item--child accordion--large"
+                style="--index:7;"
+              >
+                <details class='accordion__details'>
+                  <summary class="accordion__summary">
+                    <div class="summary__title">
+                        <span class="material-icon material-symbols-outlined">
+</span>
+                      <h2 class="h4 accordion__title">
+                        Any more questions?
+                      </h2>
+                    </div>
+                      <svg aria-hidden="true" focusable="false" class="icon icon-caret" viewBox="0 0 10 6">
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor">
+</svg>
+                  </summary>
+                </details>
+                <div class="accordion__content-wrapper">
+                  <div
+                    class="accordion__content rte"
+                    id="CollapsibleAccordion-collapsible_row_xiiRbE-template--32421932335436__collapsible_content_9DQGtV"
+                    role="region"
+                    aria-labelledby="Summary-collapsible_row_xiiRbE-template--32421932335436__collapsible_content_9DQGtV"
+                  >
+                    <p>Reach us at <a href="mailto:info@risebands.com">info@risebands.com</a> — we typically reply within a few hours.</p>
+                  </div>
+                </div>
+              </div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<style> #shopify-section-template--32421932335436__collapsible_content_9DQGtV .h4.accordion__title {font-family: "Muli", sans-serif;} </style>a:["$","section","collapsible_content_9DQGtV",{"id":"shopify-section-template--32421932335436__collapsible_content_9DQGtV","className":"shopify-section section","data-pdp":"","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$29"}}]
+2a:Te7c,<style data-shopify>.section-template--32421932335436__icon_bar_FXxMhY-padding {
+    padding-top: 27px;
+    padding-bottom: 36px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-template--32421932335436__icon_bar_FXxMhY-padding {
+      padding-top: 36px;
+      padding-bottom: 48px;
+    }
+  }
+  .color-scheme-template--32421932335436__icon_bar_FXxMhY.color-custom {
+    --color-background: 255, 255, 255;
+    --gradient-background: #ffffff;
+    --color-foreground: 46, 42, 57;
+  }
+  .cards-color-scheme-template--32421932335436__icon_bar_FXxMhY.color-custom {
+    --color-background: 243, 243, 243;
+    --gradient-background: #f3f3f3;
+    --color-foreground: 46, 42, 57;
+  }</style><div
+  class="icon-bar multicolumn animate-section animate--shown color-scheme-template--32421932335436__icon_bar_FXxMhY color-background-1 gradient content-for-grouping always-display"
+  data-mobile-columns="1"
+>
+<div
+    class="page-width mobile-full-page section-template--32421932335436__icon_bar_FXxMhY-padding isolate"
+    style="--columns-desktop: 1;--columns-mobile: 1;--gap-desktop:40px;--gap-mobile:px;"
+  >
+    <div class="animate-item animate-item--child index-0">
+        <div class="title-wrapper-with-link title-wrapper--self-padded-mobile title-wrapper--no-top-margin">
+<h2
+  class="
+    title
+    heading heading-template--32421932335436__icon_bar_FXxMhY center
+    h2  
+      title-with-highlight-1--color
+      title-with-highlight-2--italic
+  "
+  style="
+      --hightlight-1--color:#6d388b;
+    --hightlight-1--underline-thickness:2px;
+    --hightlight-2--underline-thickness:2px;
+  "
+  role="region"
+  aria-label="We&#39;re here if you need us"
+>
+  We're here if you need us
+</h2>
+        </div>
+    </div>
+      <splide-component
+        data-type="slide"
+        data-autoplay="false"
+        data-autoplay-speed="5"
+        data-arrows-color="inverse"
+        data-dots-color="inverse"
+        data-slides-desktop="1"
+        data-per-move-desktop="1"
+        data-gap-desktop="40"
+        data-side-padding-desktop="0"
+        data-padding-calc-desktop="true"
+        data-slides-mobile="1"
+        data-gap-mobile="15"
+          data-side-padding-mobile="15"
+          data-destroy-desktop="true"
+      >
+    <div
+      class="splide splide--desktop-dots-hidden splide--mobile-dots-hidden splide--desktop-arrows-hidden splide--desktop-arrows-outside splide--mobile-arrows-hidden splide--transparent-arrows splide--destroy-desktop"
+    >
+      <div class="splide__track">
+        <ul class="splide__list"><li class="splide__slide">
+              <div
+                class="splide__slide__container"
+                style="--index:1;"
+              >
+                <div class="icon-bar-card icon-bar-card--vertical multicolumn-card center content-container cards-color-scheme-template--32421932335436__icon_bar_FXxMhY color-background-1 gradient multicolumn--same-bgs animate-item animate-item--child">
+                  <div class="icon-bar-card__icon icon-bar-card__icon--medium text-color-accent-1 flex-shrink-0"><img
+                        src="/risebands-demo/cdn/shop/files/email.png"
+                          role="presentation"
+                        height="auto"
+                        width="auto"
+                        loading="lazy"
+                      ></div>
+                    <div class="multicolumn-card__info"><div class="rte"><p>Send an email to info@risebands.com</p></div></div>
+                </div>
+              </div>
+            </li></ul>
+      </div>
+      <div class="splide__dots-and-arrows">
+        <ul class="splide__pagination"></ul>
+        <div class="splide__arrows"></div>
+      </div>
+    </div>
+      </splide-component>
+  </div>
+</div>
+b:["$","section","icon_bar_FXxMhY",{"id":"shopify-section-template--32421932335436__icon_bar_FXxMhY","className":"shopify-section section","data-pdp":"","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$2a"}}]
+c:["$","$L2b","175907699587d049b0",{"reviews":{"average":4.72,"count":1628,"histogram":[{"rating":5,"frequency":1368,"percentage":84},{"rating":4,"frequency":148,"percentage":9},{"rating":3,"frequency":53,"percentage":3},{"rating":2,"frequency":32,"percentage":2},{"rating":1,"frequency":27,"percentage":2}],"reviews":[{"id":"5f083bcd-92d3-4dc9-9107-3c64bf16aba0","verified":true,"rating":4,"date":"2026-10-24T23:36:51Z","author":"Anonymous","anonymous":true,"title":"","body":"<p>Love color white, it’s really comfortable to wear, I love that it wakes me up no problem but hate that I can not set time different days as do not need to wake up same time each day</p>","pics":["/risebands-demo/cdn/judgeme/1792885012__1792884972709-image__original.jpg"],"source":"review_collected_via_store_invitation"},{"id":"2ac1facf-5be5-4a7b-9945-d1f8d396204d","verified":true,"rating":3,"date":"2026-08-18T23:13:55Z","author":"Anonymous","anonymous":true,"title":"","body":"<p>Work well best time wake me up nice</p>","pics":["/risebands-demo/cdn/judgeme/1787094835__1787094941228-17870949188209111069755387__original.jpg"],"source":"review_collected_via_store_invitation"},{"id":"3a04259d-1242-4ff6-9e3d-722d5fe05eb4","verified":true,"rating":4,"date":"2026-06-12T01:29:10Z","author":"Client vérifié","anonymous":false,"title":"","body":"<p>I am very happy with my Rise Band alarm purchase. It is comfortable to wear while sleeping and feels nice on my wrist.</p>\n\n<p>One area that could be improved is the band closure. Since I live alone and have some difficulty with my hands, I find it challenging to fasten the band securely around my wrist by myself. I think the design could be made easier to use for people with limited hand dexterity.</p>\n\n<p>Otherwise, the vibration feature is exactly what I was looking for. The vibration strength and pattern work very well for me.</p>\n\n<p>Thank you for creating a product that helps me wake up reliably.</p>","pics":["/risebands-demo/cdn/judgeme/1781227751__1781227742775-riseband__original.jpg","/risebands-demo/cdn/judgeme/1781228228__1781228226309-risebandcharger__original.jpg"],"source":"review_collected_via_store_invitation"},{"id":"352875c1-343c-428d-bc46-23f1d526ddf1","verified":true,"rating":5,"date":"2026-05-28T08:15:17Z","author":"Anonymous","anonymous":true,"title":"","body":"<p>The silent vibrating alarm help me very much every morning before going to work . Thank you for it for all deaf world. However, I would like having charging plug suitable for Europe. It would be good for us. Thanks .</p>","pics":["/risebands-demo/cdn/judgeme/1779956234__1779956225470-image__original.jpg"],"source":"review_collected_via_store_invitation"},{"id":"e9a76679-20e9-43fc-8e3a-06b3b2132491","verified":true,"rating":5,"date":"2026-03-21T21:53:02Z","author":"Client vérifié","anonymous":false,"title":"","body":"<p>Wow it was awesome!!'when I set up my Rise band remind me had appointment for visit my doctor in the morning. Cuz sometime I was nap miss watch my appointment, but awesome rise keep vibrating make me wake up on time. I really appreciate it and love it so much.</p>","pics":["/risebands-demo/cdn/judgeme/1774130145__1774130099671-image__original.jpg"],"source":"review_collected_via_store_invitation"},{"id":"649cbf4e-22dd-4342-9677-e224230dee57","verified":true,"rating":5,"date":"2026-03-21T19:56:28Z","author":"Anonymous","anonymous":true,"title":"","body":"<p>I like Rise bands make me wake up</p>","pics":["/risebands-demo/cdn/judgeme/1774123015__1774123013657-image__original.jpg"],"source":"review_collected_via_store_invitation"},{"id":"f17c87ef-7b7c-455f-9357-efd919e99c8d","verified":true,"rating":5,"date":"2026-03-13T00:20:09Z","author":"Anonymous","anonymous":true,"title":"","body":"<p>Lovely vibration watch band very comfortable thank you</p>","pics":["/risebands-demo/cdn/judgeme/1773494640__1773494630341-image__original.jpg"],"source":"review_collected_via_store_invitation"},{"id":"4ce37ee7-e25f-472d-b487-11bf13042033","verified":true,"rating":5,"date":"2026-03-05T19:38:52Z","author":"Client vérifié","anonymous":false,"title":"","body":"<p>I am deaf. I ‘m wake up the riseband on vibration. I like an Alarm RiseBand. Thank you 👍😃</p>","pics":["/risebands-demo/cdn/judgeme/1772739619__1772739613220-image__original.jpg"],"source":"review_collected_via_store_invitation"},{"id":"36f6678c-fb0f-450d-87be-fb89c0e341f2","verified":true,"rating":5,"date":"2026-02-27T20:26:15Z","author":"Client vérifié","anonymous":false,"title":"","body":"<p>I love it. Kissfist Rise Band Champ!!!</p>","pics":["/risebands-demo/cdn/judgeme/1772224076__1772224069331-1000027720__original.jpg"],"source":"review_collected_via_store_invitation"},{"id":"298979dc-cb06-4293-ab96-6a73b3a56eae","verified":true,"rating":5,"date":"2026-02-27T17:12:26Z","author":"Client vérifié","anonymous":false,"title":"","body":"<p>I really love it!! It is the best thing I ever had! Normally I don’t wear watches. It is very comfortable and it does alert me in early morning without waking up my spouse. Highly recommended!!</p>","pics":["/risebands-demo/cdn/judgeme/1772212411__1772212405519-image__original.jpg"],"source":"review_collected_via_store_invitation"}]},"handle":"deaf-band","productId":15142225248588,"productTitle":"Rise Band - Silent Vibrating Alarm for Deaf & HoH","props":{"id":"shopify-section-template--32421932335436__175907699587d049b0","className":"shopify-section section"}}]
+d:["$","div","b321ab88-2b59-4dba-bade-54885c874ca5",{"className":"shopify-section","children":[["$","style",null,{"children":"\n        .shell-divider-b321ab88-2b59-4dba-bade-54885c874ca5-shape.color-custom { --color-background: 19, 41, 75; }\n        .shell-divider-b321ab88-2b59-4dba-bade-54885c874ca5-bg.color-custom { --color-background: 255, 255, 255; }\n        .shell-divider-b321ab88-2b59-4dba-bade-54885c874ca5-pad { height: 0px; }\n      "}],["$","div",null,{"className":"shell-divider-b321ab88-2b59-4dba-bade-54885c874ca5-pad color-background-1 shell-divider-b321ab88-2b59-4dba-bade-54885c874ca5-bg always-display","children":" "}],["$","div",null,{"className":"section-divider color-background-1 shell-divider-b321ab88-2b59-4dba-bade-54885c874ca5-bg always-display","children":["$","div",null,{"className":"section-divider__svg color-custom shell-divider-b321ab88-2b59-4dba-bade-54885c874ca5-shape","children":["$","svg",null,{"className":"waves-animated-1","xmlns":"http://www.w3.org/2000/svg","xmlnsXlink":"http://www.w3.org/1999/xlink","viewBox":"0 24 150 28","preserveAspectRatio":"none","children":[["$","defs",null,{"children":["$","path",null,{"id":"gentle-wave-b321ab88-2b59-4dba-bade-54885c874ca5","d":"M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z"}]}],["$","g",null,{"className":"parallax1","children":["$","use",null,{"href":"#gentle-wave-b321ab88-2b59-4dba-bade-54885c874ca5","x":"50","y":"3","fill":"currentColor"}]}],["$","g",null,{"className":"parallax2","children":["$","use",null,{"href":"#gentle-wave-b321ab88-2b59-4dba-bade-54885c874ca5","x":"50","y":"0","fill":"currentColor"}]}],["$","g",null,{"className":"parallax3","children":["$","use",null,{"href":"#gentle-wave-b321ab88-2b59-4dba-bade-54885c874ca5","x":"50","y":"9","fill":"currentColor"}]}],["$","g",null,{"className":"parallax4","children":["$","use",null,{"href":"#gentle-wave-b321ab88-2b59-4dba-bade-54885c874ca5","x":"50","y":"6","fill":"currentColor"}]}]]}]}]}],["$","div",null,{"className":"shell-divider-b321ab88-2b59-4dba-bade-54885c874ca5-pad color-custom shell-divider-b321ab88-2b59-4dba-bade-54885c874ca5-shape always-display","children":" "}]]}]
+e:["$","$L2c",null,{}]
+f:["$","link","0",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/1vba5b6zo3_sk.css","precedence":"next"}]
+10:["$","link","1",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/02-v_vm0-yl-h.css","precedence":"next"}]
+11:["$","link","2",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/17s04o_cx1oee.css","precedence":"next"}]
+12:["$","link","3",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/14bd5vcyn_0-0.css","precedence":"next"}]
+13:["$","script","script-0",{"src":"/risebands-demo/_next/static/chunks/0il89l_xe1u0p.js","async":true}]
+14:["$","$L2d",null,{"children":["$","$2e",null,{"name":"Next.MetadataOutlet","children":"$@2f"}]}]
+17:["$","$1","h",{"children":[null,["$","$L30",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L31",null,{"children":["$","$2e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Rise Band - Silent Vibrating Alarm for Deaf & HoH – RISE"}],["$","meta","1",{"name":"description","content":"RISE Band – silent vibrating alarm for Deaf & Hard of Hearing people and deep sleepers. Front-end recreation (portfolio demo)."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/risebands-demo/icon.png?icon.1bupss4yokqdv.png","sizes":"64x64","type":"image/png"}],["$","$L32","4",{}]]}]}]}],null]}]
+19:["$","$1","c",{"children":[null,["$","$L33",null,{"parallelRouterKey":"children","template":["$","$L34",null,{}]}]]}]
+1c:["$","$1","c",{"children":[null,["$","$L33",null,{"parallelRouterKey":"children","template":["$","$L34",null,{}]}]]}]
+1f:true
+35:I[46151,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js","/risebands-demo/_next/static/chunks/0il89l_xe1u0p.js"],"ReviewBadge"]
+36:T56f,
+      <p
+        class="
+          product__text product__text-left
+          product__text-mobile-left
+          product__text--solid
+          product__text-icon--solid
+        "
+        style="
+                --text-color:#121212;
+                --icon-color:#121212;
+        "
+      >
+          <span class="material-icon material-symbols-outlined">
+  alarm
+</span>
+        <span
+          class="text"
+        >Wakes up every deaf sleeper</span>
+      </p>
+      <p
+        class="
+          product__text product__text-left
+          product__text-mobile-left
+          product__text--solid
+          product__text-icon--solid
+        "
+        style="
+                --text-color:#121212;
+                --icon-color:#121212;
+        "
+      >
+          <span class="material-icon material-symbols-outlined">
+  favorite
+</span>
+        <span
+          class="text"
+        >Only you feel it</span>
+      </p>
+      <p
+        class="
+          product__text product__text-left
+          product__text-mobile-left
+          product__text--solid
+          product__text-icon--solid
+        "
+        style="
+                --text-color:#121212;
+                --icon-color:#121212;
+        "
+      >
+          <span class="material-icon material-symbols-outlined">
+  verified_user
+</span>
+        <span
+          class="text"
+        >100-Night risk-free trial</span>
+      </p>
+21:["$","product-info",null,{"id":"ProductInfo-template--32421932335436__main","data-section":"template--32421932335436__main","data-url":"/products/deaf-band","className":"product__info-container main-product__info-container block-margins","data-pdp":"","children":[["$","$L35","0",{"rating":4.72,"count":1628,"productId":15142225248588}],["$","div","1",{"className":"product__title product__title-AblR6ajJWZkpLRExTV__title","style":{"marginTop":"0.9rem","marginBottom":"0.9rem"},"suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"\n  <h1 class=\" left mobile-left\">\n    Rise Band - Silent Vibrating Alarm for Deaf & HoH\n  </h1>\n  <a href=\"/risebands-demo/products/deaf-band\" class=\"product__title\">\n    <h2 class=\"h1\">\n      Rise Band - Silent Vibrating Alarm for Deaf & HoH\n    </h2>\n  </a>\n  <style>\n    .product__title-AblR6ajJWZkpLRExTV__title h1 {\n      font-size: 3.6rem;\n    }\n    @media screen and (max-width: 749px) {\n      .product__title-AblR6ajJWZkpLRExTV__title h1 {\n        font-size: 2.5846153846153848rem;\n      }\n    }\n  </style>\n"}}],["$","div","2",{"className":"product__text-container product__text-container-ALzk1MDZQclE5bGtEU__text_WjgjbU always-display product__text-container--left product__text-container--vertical product__text-container--100% product__text-container--styling-container product__text-container--mobile-left text-with-icon-block product__text-container--multiple","style":{"marginTop":"0.3rem","marginBottom":"1.5rem","--item-count":"3","--mobile-text-size":"1.5rem","--desktop-text-size":"1.6rem","--icon-scale":"1.4","--column-gap":"1.5em","--row-gap":"0.6em","--mobile-width":"","--desktop-width":"","background":"none","--shadow-color":"transparent","--shadow-offset-x":"0px","--shadow-offset-y":"0px","--shadow-blur":"0px","--shadow-spread":"0px","boxShadow":"none","--border-radius":"0","--border-width":"0px","--border-style":"solid","--border-color":"rgba(183, 183, 183, 1.0)","border":"var(--border-width) var(--border-style) var(--border-color)","--padding-y--mobile":"0","--padding-x--mobile":"0","--padding-y--desktop":"0","--padding-x--desktop":"0"},"suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$36"}}],"$L37","$L38","$L39","$L3a","$L3b","$L3c","$L3d","$L3e","$L3f","$L40","$L41","$L42","$L43","$L44","$L45","$L46","$L47","$L48"]}]
+22:["$","style","trailing",{"dangerouslySetInnerHTML":{"__html":" #shopify-section-template--32421932335436__main .kaching-bundles__block-title, #shopify-section-template--32421932335436__main .kaching-bundles__bar-title, #shopify-section-template--32421932335436__main .kaching-bundles__bar-price, #shopify-section-template--32421932335436__main .main-atc__label__text {font-family: \"Muli\", serif;} "}}]
+2f:null
+49:I[46151,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js","/risebands-demo/_next/static/chunks/0il89l_xe1u0p.js"],"VariantPicker"]
+4a:I[693,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js","/risebands-demo/_next/static/chunks/0il89l_xe1u0p.js"],"KachingBundles"]
+4b:I[46151,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js","/risebands-demo/_next/static/chunks/0il89l_xe1u0p.js"],"BuyButtons"]
+4c:I[46151,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js","/risebands-demo/_next/static/chunks/0il89l_xe1u0p.js"],"Truemed"]
+16:300
+37:["$","$L49","3",{"sectionId":"template--32421932335436__main","props":{"id":"variant-selects-template--32421932335436__main","className":"no-js-hidden","data-section":"template--32421932335436__main","data-url":"/products/deaf-band","data-skip-non-existent":"true","data-skip-unavailable":"false","style":{"marginTop":"1.5rem","marginBottom":"1.5rem"}},"hidden":true}]
+38:["$","style","4",{"dangerouslySetInnerHTML":{"__html":"\n  #ProductSubmitButton-template--32421932335436__main,\n  #SectionAtcBtn-template--32421932335436__main {\n    --icon-scale: 1.2em;\n    --icon-spacing: 10px;\n  }\n  \n    #ProductSubmitButton-template--32421932335436__main {\n      --color-button: 180, 111, 49;\n      --color-button-text: 255, 255, 255;\n    }\n  \n  \n  \n  \n  \n  \n  \n"}}]
+39:["$","$L4a","5",{"kaching":"$0:data:0:rsc:props:children:0:1:props:kaching"}]
+3a:["$","$L4b","6",{"sectionId":"template--32421932335436__main","props":{"style":{"marginTop":"0.0rem","marginBottom":"0.9rem"}},"productId":15142225248588}]
+3b:["$","div","7",{"className":"product__text-container product__text-container-AZmd2UHRKaWExamNJV__text_kCrWfL always-display product__text-container--center product__text-container--vertical product__text-container--100% product__text-container--styling-container product__text-container--mobile-center text-with-icon-block has-border-radius","style":{"marginTop":"0.3rem","marginBottom":"0.3rem","--item-count":"1","--mobile-text-size":"1.4rem","--desktop-text-size":"1.6rem","--icon-scale":"1.2","--column-gap":"1.5em","--row-gap":"0.6em","--mobile-width":"","--desktop-width":"","background":"rgba(241, 241, 241, 1.0)","--shadow-color":"transparent","--shadow-offset-x":"0px","--shadow-offset-y":"0px","--shadow-blur":"0px","--shadow-spread":"0px","boxShadow":"none","--border-radius":"5.0px","--border-radius-desktop":"5.0px","--border-radius-mobile":"4.4px","--border-width":"0px","--border-style":"solid","--border-color":"rgba(183, 183, 183, 1.0)","border":"var(--border-width) var(--border-style) var(--border-color)","--padding-y--mobile":"0.8rem","--padding-x--mobile":"0.8rem","--padding-y--desktop":"0.9rem","--padding-x--desktop":"0.9rem"},"suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"\n      <p\n        class=\"\n          product__text product__text-center\n          product__text-mobile-center\n          product__text--solid\n          product__text-icon--solid\n        \"\n        style=\"\n                --text-color:#13294b;\n                --icon-color:#13294b;\n        \"\n      >\n          <span class=\"material-icon material-symbols-outlined\">\n  verified_user\n</span>\n        <span\n          class=\"text\"\n        >100 Nights Risk-Free Trial</span>\n      </p>\n"}}]
+3c:["$","$L4c","8",{"props":{"id":"truemed-instructions","style":{"fontSize":"14px","marginTop":"6px"},"icon-height":"12","data-public-id":"tm_qual_xpyg34hree"}}]
+4d:T166b,
+  <div
+    class="section-template--32421932335436__ss_product_videos_5_chXCgT video-template--32421932335436__ss_product_videos_5_chXCgT"
+      style="background-color:rgba(0,0,0,0);"
+    id="ss-product-video-template--32421932335436__ss_product_videos_5_chXCgT"
+  >
+    <div class="section-template--32421932335436__ss_product_videos_5_chXCgT-settings">
+        <div class="video-heading-template--32421932335436__ss_product_videos_5_chXCgT"><p><em><strong>Trusted by 50,267+ Deaf & HoH customers</strong></em></p></div>
+      <div class="video-slider-wrapper-template--32421932335436__ss_product_videos_5_chXCgT">
+        <div class="video-slider-template--32421932335436__ss_product_videos_5_chXCgT preview swiper">
+          <div class="swiper-wrapper">
+                <div class="video-slide-template--32421932335436__ss_product_videos_5_chXCgT swiper-slide">
+                  <div class="video-slide-video-template--32421932335436__ss_product_videos_5_chXCgT">
+                      <video
+                          src="/risebands-demo/cdn/shop/videos/c/vp/97dc2c5a1f684622918e22cae9f7a6aa/97dc2c5a1f684622918e22cae9f7a6aa.HD-1080p-7.2Mbps-67166143.mp4"
+                        playsinline
+                        preload="metadata"
+                        loop
+                        class="lazy"
+                      ></video>
+                  </div>
+                  <div class="video-icon-template--32421932335436__ss_product_videos_5_chXCgT">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 16 16"
+                      width="1em"
+                      height="1em"
+                      role="presentation"
+                    >
+                      <path d="m11.596 8.697-6.363 3.692c-.54.313-1.233-.066-1.233-.697V4.308c0-.63.692-1.01 1.233-.696l6.363 3.692a.802.802 0 0 1 0 1.393z"></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="video-slide-template--32421932335436__ss_product_videos_5_chXCgT swiper-slide">
+                  <div class="video-slide-video-template--32421932335436__ss_product_videos_5_chXCgT">
+                      <video
+                          src="/risebands-demo/cdn/shop/videos/c/vp/ce475d29591c4fbebe6918bf0f4cf833/ce475d29591c4fbebe6918bf0f4cf833.HD-1080p-3.3Mbps-67169875.mp4"
+                        playsinline
+                        preload="metadata"
+                        loop
+                        class="lazy"
+                      ></video>
+                  </div>
+                  <div class="video-icon-template--32421932335436__ss_product_videos_5_chXCgT">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 16 16"
+                      width="1em"
+                      height="1em"
+                      role="presentation"
+                    >
+                      <path d="m11.596 8.697-6.363 3.692c-.54.313-1.233-.066-1.233-.697V4.308c0-.63.692-1.01 1.233-.696l6.363 3.692a.802.802 0 0 1 0 1.393z"></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="video-slide-template--32421932335436__ss_product_videos_5_chXCgT swiper-slide">
+                  <div class="video-slide-video-template--32421932335436__ss_product_videos_5_chXCgT">
+                      <video
+                          src="/risebands-demo/cdn/shop/videos/c/vp/9fa692f8c2854361a066194f2316c75d/9fa692f8c2854361a066194f2316c75d.HD-1080p-3.3Mbps-67170910.mp4"
+                        playsinline
+                        preload="metadata"
+                        loop
+                        class="lazy"
+                      ></video>
+                  </div>
+                  <div class="video-icon-template--32421932335436__ss_product_videos_5_chXCgT">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 16 16"
+                      width="1em"
+                      height="1em"
+                      role="presentation"
+                    >
+                      <path d="m11.596 8.697-6.363 3.692c-.54.313-1.233-.066-1.233-.697V4.308c0-.63.692-1.01 1.233-.696l6.363 3.692a.802.802 0 0 1 0 1.393z"></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="video-slide-template--32421932335436__ss_product_videos_5_chXCgT swiper-slide">
+                  <div class="video-slide-video-template--32421932335436__ss_product_videos_5_chXCgT">
+                      <video
+                          src="/risebands-demo/cdn/shop/videos/c/vp/a63a1965ec114dd894cb54d6ff7323e1/a63a1965ec114dd894cb54d6ff7323e1.HD-1080p-7.2Mbps-67173633.mp4"
+                        playsinline
+                        preload="metadata"
+                        loop
+                        class="lazy"
+                      ></video>
+                  </div>
+                  <div class="video-icon-template--32421932335436__ss_product_videos_5_chXCgT">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 16 16"
+                      width="1em"
+                      height="1em"
+                      role="presentation"
+                    >
+                      <path d="m11.596 8.697-6.363 3.692c-.54.313-1.233-.066-1.233-.697V4.308c0-.63.692-1.01 1.233-.696l6.363 3.692a.802.802 0 0 1 0 1.393z"></path>
+                    </svg>
+                  </div>
+                </div>
+          </div>
+        </div>
+        <div class="video-scrollbar-template--32421932335436__ss_product_videos_5_chXCgT swiper-scrollbar"></div>
+      </div>
+    </div>
+  </div>
+3d:["$","div","9",{"id":"ss-product-video","dangerouslySetInnerHTML":{"__html":"$4d"}}]
+3e:["$","modal-opener","10",{"className":"product-popup-modal__opener sizing-chart no-js-hidden quick-add-hidden flex-justify-start","data-modal":"#PopupModal-AdC9nL3VRTDlYSkJWU__product_sizing_chart_qdbtJq","data-section":"template--32421932335436__main","data-append":"","style":{"marginTop":"1.2rem","marginBottom":"1.2rem"},"suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"\n  <button\n    id=\"ProductPopup-AdC9nL3VRTDlYSkJWU__product_sizing_chart_qdbtJq\"\n    class=\"product-popup-modal__button sizing-chart__button sizing-chart__button--underline flex-center\" \n    style='--font-size:1.6rem;'\n    type=\"button\"\n    aria-haspopup=\"dialog\"\n  >\n      <span class=\"material-icon material-symbols-outlined\">\n  straighten\n</span>\n    <span class=\"sizing-chart__button__text\">Sizing Info</span>\n  </button>\n"}}]
+3f:["$","a","11",{"href":"","className":"product-popup-modal__button link no-js","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":""}}]
+4e:T523,
+  <div
+    role="dialog"
+    aria-label=""
+    aria-modal="true"
+    class="product-popup-modal__content product-popup-modal__content--centered sizing-chart__modal-container"
+    tabindex="-1"
+  >
+    <button
+      id="ModalClose-AdC9nL3VRTDlYSkJWU__product_sizing_chart_qdbtJq"
+      type="button"
+      class="product-popup-modal__toggle product-popup-modal__toggle--minimalistic"
+      aria-label="Close"
+    >
+      <svg
+  xmlns="http://www.w3.org/2000/svg"
+  aria-hidden="true"
+  focusable="false"
+  class="icon icon-close"
+  fill="none"
+  viewBox="0 0 18 17"
+>
+  <path d="M.865 15.978a.5.5 0 00.707.707l7.433-7.431 7.579 7.282a.501.501 0 00.846-.37.5.5 0 00-.153-.351L9.712 8.546l7.417-7.416a.5.5 0 10-.707-.708L8.991 7.853 1.413.573a.5.5 0 10-.693.72l7.563 7.268-7.418 7.417z" fill="currentColor">
+</svg>
+    </button>
+    <div class="product-popup-modal__content-info sizing-chart__modal content-rte color-background-1">
+        <h3 class="sizing-chart__title center h3">
+          Sizing Info
+        </h3>
+        <div
+          class="sizing-chart__caption left rte"
+          style="--text-size:1.7rem;--text-color:#121212;"
+        >
+          <p><strong>One adjustable size fits wrists from 5.3 to 9.3 inches (a 6-year-old child to the largest adult).</strong></p>
+        </div>
+    </div>
+  </div>
+40:["$","modal-dialog","12",{"id":"PopupModal-AdC9nL3VRTDlYSkJWU__product_sizing_chart_qdbtJq","className":"product-popup-modal","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$4e"}}]
+41:["$","style","13",{"dangerouslySetInnerHTML":{"__html":"\n\n  #Accordion-AcXVzTjI3aHMvbXh4Z__collapsible_tab_4NRCfB {\n\n    --animation-duration: 0.4s;\n\n    --border-thickness: 1px;\n\n    --border-style: solid;\n\n    \n\n  }\n\n  \n\n  \n\n  \n\n  \n\n  \n\n"}}]
+4f:T9e3,
+  <details
+    class="accordion__details"
+  >
+    <summary
+      class="accordion__summary"
+      id="AccordionHeading-AcXVzTjI3aHMvbXh4Z__collapsible_tab_4NRCfB-template--32421932335436__main"
+      aria-controls="AccordionContent-AcXVzTjI3aHMvbXh4Z__collapsible_tab_4NRCfB-template--32421932335436__main"
+      aria-expanded="false"
+    >
+      <div class="summary__title">
+          <span class="material-icon material-symbols-outlined">
+</span>
+        <h2 class="h4 accordion__title">
+          Why Rise Band works
+        </h2>
+      </div>
+      <div class="accordion__collapse-icon accordion__collapse-icon--standard flex-shrink-0 flex-center">
+          <svg aria-hidden="true" focusable="false" class="icon icon-caret" viewBox="0 0 10 6">
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor">
+</svg>
+      </div>
+    </summary>
+  </details>
+  <div
+    class="accordion__content-wrapper"
+    id="AccordionContent-AcXVzTjI3aHMvbXh4Z__collapsible_tab_4NRCfB-template--32421932335436__main"
+    role="region"
+    aria-labelledby="AccordionHeading-AcXVzTjI3aHMvbXh4Z__collapsible_tab_4NRCfB-template--32421932335436__main"
+  >
+    <div class="accordion__content" id="ProductAccordion-AcXVzTjI3aHMvbXh4Z__collapsible_tab_4NRCfB-template--32421932335436__main">
+      <div class="accordion__content__inner rte block-margins">
+        <p><strong>Problem 1: Bed Shakers Wake Everyone in the Room<br/></strong>Powerful — but they vibrate the whole mattress. Rise Band delivers the same strength, felt only on your wrist.</p><p><strong>Problem 2: Smartwatches Were Never Designed for This<br/></strong>Their motors are built for daytime notifications, not deep-sleep wake-ups. Rise Band uses a purpose-built wake-up motor — a completely different category.</p><p><strong>Problem 3: Relying on Someone Else Isn't a Real Solution<br/></strong>A partner nudging you. A family member checking in. Rise Band gives you a wake-up that belongs entirely to you.</p><p><strong>The Solution: Rise Band<br/></strong>Bed-shaker power. Wrist-only vibration. Built for the Deaf and Hard of Hearing community.</p><ul><li><strong>3× stronger than any smartwatch.</strong></li><li><strong>89% of customers say their partner slept through it.</strong></li><li><strong>20+ day battery. </strong></li><li><strong>No app. No pairing. Works the moment you wear it.</strong></li></ul><p></p>
+      </div>
+    </div>
+  </div>
+42:["$","div","14",{"id":"Accordion-AcXVzTjI3aHMvbXh4Z__collapsible_tab_4NRCfB","className":"product__accordion accordion accordion-v2 accordion-v2--colors-theme accordion--large quick-add-hidden always-display","data-border-type":"top-bottom","style":{"marginTop":"0.6rem","marginBottom":"0.0rem","--border-style":"solid","--border-thickness":"1px","--solid-collapse-icon-radius":"7.5%"},"role":"region","aria-labelledby":"AccordionHeading-AcXVzTjI3aHMvbXh4Z__collapsible_tab_4NRCfB-template--32421932335436__main","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$4f"}}]
+43:["$","style","15",{"dangerouslySetInnerHTML":{"__html":"\n\n  #Accordion-AcG5SeHVwc1htQ3RWb__de158e68-5d0d-4819-a625-e2dabdff87d1 {\n\n    --animation-duration: 0.4s;\n\n    --border-thickness: 1px;\n\n    --border-style: solid;\n\n    \n\n  }\n\n  \n\n  \n\n  \n\n  \n\n  \n\n"}}]
+50:T854,
+  <details
+    class="accordion__details"
+  >
+    <summary
+      class="accordion__summary"
+      id="AccordionHeading-AcG5SeHVwc1htQ3RWb__de158e68-5d0d-4819-a625-e2dabdff87d1-template--32421932335436__main"
+      aria-controls="AccordionContent-AcG5SeHVwc1htQ3RWb__de158e68-5d0d-4819-a625-e2dabdff87d1-template--32421932335436__main"
+      aria-expanded="false"
+    >
+      <div class="summary__title">
+          <span class="material-icon material-symbols-outlined">
+</span>
+        <h2 class="h4 accordion__title">
+          Who Rise Band was built for
+        </h2>
+      </div>
+      <div class="accordion__collapse-icon accordion__collapse-icon--standard flex-shrink-0 flex-center">
+          <svg aria-hidden="true" focusable="false" class="icon icon-caret" viewBox="0 0 10 6">
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor">
+</svg>
+      </div>
+    </summary>
+  </details>
+  <div
+    class="accordion__content-wrapper"
+    id="AccordionContent-AcG5SeHVwc1htQ3RWb__de158e68-5d0d-4819-a625-e2dabdff87d1-template--32421932335436__main"
+    role="region"
+    aria-labelledby="AccordionHeading-AcG5SeHVwc1htQ3RWb__de158e68-5d0d-4819-a625-e2dabdff87d1-template--32421932335436__main"
+  >
+    <div class="accordion__content" id="ProductAccordion-AcG5SeHVwc1htQ3RWb__de158e68-5d0d-4819-a625-e2dabdff87d1-template--32421932335436__main">
+      <div class="accordion__content__inner rte block-margins">
+        <p><strong>For Deaf and Hard of Hearing adults</strong><br/>You shouldn't have to rely on anyone else to wake you up. Rise Band was built for this community — no sound, no workarounds.</p><p><strong>For partners, parents, and families</strong><br/>You're buying this because you care. Rise Band gives them independence in the morning — and gives you peace of mind.</p><p><strong>For deep sleepers who've been let down before</strong><br/>Phone alarms and smartwatches weren't built for you. Rise Band's motor is 3× stronger — and it shows.</p><p></p>
+      </div>
+    </div>
+  </div>
+44:["$","div","16",{"id":"Accordion-AcG5SeHVwc1htQ3RWb__de158e68-5d0d-4819-a625-e2dabdff87d1","className":"product__accordion accordion accordion-v2 accordion-v2--colors-theme accordion--large quick-add-hidden always-display","data-border-type":"bottom","style":{"marginTop":"0.0rem","marginBottom":"0.0rem","--border-style":"solid","--border-thickness":"1px","--solid-collapse-icon-radius":"7.5%"},"role":"region","aria-labelledby":"AccordionHeading-AcG5SeHVwc1htQ3RWb__de158e68-5d0d-4819-a625-e2dabdff87d1-template--32421932335436__main","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$50"}}]
+45:["$","style","17",{"dangerouslySetInnerHTML":{"__html":"\n\n  #Accordion-AaTdrK2V5WDlKbW1WS__collapsible_tab_6XfF9Y {\n\n    --animation-duration: 0.4s;\n\n    --border-thickness: 1px;\n\n    --border-style: solid;\n\n    \n\n  }\n\n  \n\n  \n\n  \n\n  \n\n  \n\n"}}]
+51:T80c,
+  <details
+    class="accordion__details"
+  >
+    <summary
+      class="accordion__summary"
+      id="AccordionHeading-AaTdrK2V5WDlKbW1WS__collapsible_tab_6XfF9Y-template--32421932335436__main"
+      aria-controls="AccordionContent-AaTdrK2V5WDlKbW1WS__collapsible_tab_6XfF9Y-template--32421932335436__main"
+      aria-expanded="false"
+    >
+      <div class="summary__title">
+          <span class="material-icon material-symbols-outlined">
+</span>
+        <h2 class="h4 accordion__title">
+          How it works
+        </h2>
+      </div>
+      <div class="accordion__collapse-icon accordion__collapse-icon--standard flex-shrink-0 flex-center">
+          <svg aria-hidden="true" focusable="false" class="icon icon-caret" viewBox="0 0 10 6">
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor">
+</svg>
+      </div>
+    </summary>
+  </details>
+  <div
+    class="accordion__content-wrapper"
+    id="AccordionContent-AaTdrK2V5WDlKbW1WS__collapsible_tab_6XfF9Y-template--32421932335436__main"
+    role="region"
+    aria-labelledby="AccordionHeading-AaTdrK2V5WDlKbW1WS__collapsible_tab_6XfF9Y-template--32421932335436__main"
+  >
+    <div class="accordion__content" id="ProductAccordion-AaTdrK2V5WDlKbW1WS__collapsible_tab_6XfF9Y-template--32421932335436__main">
+      <div class="accordion__content__inner rte block-margins">
+        <p>Vibration is physical. Your body can't tune it out the way it tunes out sound.<br/><br/>Rise's motor sends a signal <strong>directly to your nervous system</strong> — not your ears. That's why it wakes people who sleep through everything else.<br/><br/><strong>3× stronger than an Apple Watch</strong>. Felt only on your wrist. 89% of customers say their partner slept through it.<br/><br/>Breathable strap, adjustable fit, 20+ day battery. Charge it once and forget about it.<br/><br/>Better mornings start with <strong>knowing you'll wake up</strong>.</p><p></p>
+      </div>
+    </div>
+  </div>
+46:["$","div","18",{"id":"Accordion-AaTdrK2V5WDlKbW1WS__collapsible_tab_6XfF9Y","className":"product__accordion accordion accordion-v2 accordion-v2--colors-theme accordion--large quick-add-hidden always-display","data-border-type":"bottom","style":{"marginTop":"0.0rem","marginBottom":"0.0rem","--border-style":"solid","--border-thickness":"1px","--solid-collapse-icon-radius":"7.5%"},"role":"region","aria-labelledby":"AccordionHeading-AaTdrK2V5WDlKbW1WS__collapsible_tab_6XfF9Y-template--32421932335436__main","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$51"}}]
+47:["$","ul","19",{"className":"icon-with-text icon-with-text--icon- icon-with-text--horizontal list-unstyled always-display","style":{"--desktop-icon-size":"4.8rem","--desktop-spacing":"1.2rem","--desktop-text-size":"1.8rem","--mobile-icon-size":"4.0rem","--mobile-spacing":"1.0rem","--mobile-text-size":"1.4rem","marginTop":"2.4rem","marginBottom":"0.9rem"},"suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"<li class=\"icon-with-text__item\"><img\n          src=\"/risebands-demo/cdn/shop/files/medal_1.webp\"\n            role=\"presentation\"\n          height=\"auto\"\n          width=\"auto\"\n          loading=\"lazy\"\n        ><span class=\"h4\">2-Year Warranty</span>\n    </li><li class=\"icon-with-text__item\"><img\n          src=\"/risebands-demo/cdn/shop/files/rating_1_2_c5a1d267-205e-4738-94fd-da8c25a7c433.webp\"\n            role=\"presentation\"\n          height=\"auto\"\n          width=\"auto\"\n          loading=\"lazy\"\n        ><span class=\"h4\">50,267+ Deaf & HoH Users</span>\n    </li><li class=\"icon-with-text__item\"><img\n          src=\"/risebands-demo/cdn/shop/files/fast_7ea18f39-8bb0-494e-84c5-3210c4bce4df.webp\"\n            role=\"presentation\"\n          height=\"auto\"\n          width=\"auto\"\n          loading=\"lazy\"\n        ><span class=\"h4\">2-5 Day Shipping</span>\n    </li>"}}]
+48:["$","a","20",{"href":"/risebands-demo/products/deaf-band","className":"link product__view-details animate-arrow","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"\n            View full details\n            <svg\n  viewBox=\"0 0 14 10\"\n  fill=\"none\"\n  aria-hidden=\"true\"\n  focusable=\"false\"\n  class=\"icon icon-arrow\"\n  xmlns=\"http://www.w3.org/2000/svg\"\n>\n  <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M8.537.808a.5.5 0 01.817-.162l4 4a.5.5 0 010 .708l-4 4a.5.5 0 11-.708-.708L11.793 5.5H1a.5.5 0 010-1h10.793L8.646 1.354a.5.5 0 01-.109-.546z\" fill=\"currentColor\">\n</svg>\n          "}}]
+16:C
+1e:0
+18:"$undefined"
+1a:"$undefined"
+1d:"$undefined"
+15:"$undefined"

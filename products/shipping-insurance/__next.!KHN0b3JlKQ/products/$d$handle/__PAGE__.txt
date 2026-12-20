@@ -1,0 +1,213 @@
+1:"$Sreact.fragment"
+2:I[66917,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js","/risebands-demo/_next/static/chunks/0il89l_xe1u0p.js"],"ProductProvider"]
+3:I[69505,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js","/risebands-demo/_next/static/chunks/0il89l_xe1u0p.js"],"MediaGallery"]
+4:I[46151,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js","/risebands-demo/_next/static/chunks/0il89l_xe1u0p.js"],"ReviewBadge"]
+:HL["https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200","style"]
+19:X
+1e:X
+1e:C
+0:{"buildId":"XMZb8cPPoD5Q0o1X5E-Wz","data":[{"rsc":["$","$1","c",{"children":[[["$","link",null,{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200","precedence":"default"}],["$","$L2",null,{"product":{"id":15113924018508,"handle":"shipping-insurance","title":"Shipping Insurance","vendor":"RISE","type":"","tags":[],"bodyHtml":"","options":[{"name":"Title","values":["Default Title"]}],"variants":[{"id":53487750709580,"title":"Default Title","options":["Default Title"],"price":2.95,"compareAtPrice":null,"available":true,"sku":null,"image":null}],"images":[{"src":"/risebands-demo/cdn/shop/files/RISE_14.webp","width":500,"height":500,"alt":"Shipping Insurance","originalSrc":"https://cdn.shopify.com/s/files/1/0982/3757/9596/files/RISE_14.webp?v=1766876987"}]},"kaching":null,"children":["$","section",null,{"id":"shopify-section-template--32421932237132__main","className":"shopify-section section main-product-section","children":[["$","section",null,{"id":"MainProduct-template--32421932237132__main","className":"color-background-1 gradient section-template--32421932237132__main-padding","data-section":"template--32421932237132__main","children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":".section-template--32421932237132__main-padding {\n      padding-top: 0px;\n      padding-bottom: 16px;\n    }\n\n    @media screen and (min-width: 750px) {\n      .section-template--32421932237132__main-padding {\n        padding-top: 36px;\n        padding-bottom: 36px;\n      }\n    }\n    \n\n    #MediaGallery-template--32421932237132__main,\n    #MediaGallery-template--32421932237132__main-duplicate {\n      --desktop-thumbnails: 5;\n      --desktop-vertical-thumbnails-width: 16%;\n      --mobile-thumbnails: 5;\n      --mobile-vertical-thumbnails-width: 22%;\n    }\n    @media screen and (max-width: 749px) {\n      #MediaGallery-template--32421932237132__main,\n      #MediaGallery-template--32421932237132__main-duplicate {\n        --media-radius: 8px;\n        --grid-mobile-horizontal-spacing: 0px;\n        --mobile-scroll-padding: calc(0% + 0px);\n        --slide-container-percentage-width: 100%;\n        --slide-inner-percentage-width: 100%;\n      }\n    }"}}],["$","div",null,{"className":"page-width","children":["$","div",null,{"className":"product product--medium product--left product--thumbnail_slider grid grid--1-col grid--2-col-tablet","children":[["$","div",null,{"className":"grid__item product__media-wrapper product__column-sticky","children":["$","$L3",null,{"sectionId":"template--32421932237132__main","className":"media-gallery--desktop-thumbnails-bottom media-gallery--mobile-thumbnails-bottom media-gallery--single-media","slides":[{"id":"69929514238284","alt":"Shipping Insurance","src":"/risebands-demo/cdn/shop/files/RISE_14.webp","width":1946,"height":1946,"ratio":1}],"title":"Shipping Insurance"}]}],["$","div",null,{"className":"product__info-wrapper grid__item product__column-sticky product__info-wrapper--top-padding","children":["$","product-info",null,{"id":"ProductInfo-template--32421932237132__main","data-section":"template--32421932237132__main","data-url":"/products/shipping-insurance","className":"product__info-container main-product__info-container block-margins","data-pdp":"","children":[["$","$L4","0",{"rating":4.58,"count":85,"productId":15113924018508}],["$","div","1",{"className":"product__title product__title-AZDJWeitaSlExWU9RW__title","style":{"marginTop":"0.9rem","marginBottom":"0.9rem"},"suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"\n  <h1 class=\" left mobile-left\">\n    Shipping Insurance\n  </h1>\n  <a href=\"/risebands-demo/products/shipping-insurance\" class=\"product__title\">\n    <h2 class=\"h1\">\n      Shipping Insurance\n    </h2>\n  </a>\n  <style>\n    .product__title-AZDJWeitaSlExWU9RW__title h1 {\n      font-size: 3.6rem;\n    }\n    @media screen and (max-width: 749px) {\n      .product__title-AZDJWeitaSlExWU9RW__title h1 {\n        font-size: 2.5846153846153848rem;\n      }\n    }\n  </style>\n"}}],"$L5","$L6","$L7","$L8","$L9","$La","$Lb"]}]}]]}]}]]}],"$Lc"]}]}],["$Ld","$Le","$Lf","$L10"],"$L11"],["$L12","$L13","$L14","$L15","$L16"],"$L17"]}],"isPartial":"$@18","staleTime":"$19","varyParams":null},{"rsc":"$L1a","isPartial":"$@1b","staleTime":"$19","varyParams":null},{"rsc":"$L1c","isPartial":"$@1d","staleTime":"$19","varyParams":"$1e"},{"rsc":"$L1f","isPartial":"$@20","staleTime":"$19","varyParams":"$1e"}],"isUpgradeableISRFallback":false,"a":"$@21","rootVaryParams":null,"needsRuntimeRequest":"$@22"}
+23:I[46151,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js","/risebands-demo/_next/static/chunks/0il89l_xe1u0p.js"],"PriceBlock"]
+24:I[46151,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js","/risebands-demo/_next/static/chunks/0il89l_xe1u0p.js"],"Installments"]
+26:I[46151,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js","/risebands-demo/_next/static/chunks/0il89l_xe1u0p.js"],"BuyButtons"]
+2c:I[27132,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js","/risebands-demo/_next/static/chunks/0il89l_xe1u0p.js"],"JudgeMeReviews"]
+2d:I[54905,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js","/risebands-demo/_next/static/chunks/0il89l_xe1u0p.js"],"PdpRuntime"]
+2e:I[97367,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"OutletBoundary"]
+2f:"$Sreact.suspense"
+31:I[97367,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"ViewportBoundary"]
+32:I[97367,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"MetadataBoundary"]
+33:I[27201,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"IconMark"]
+34:I[39756,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"default"]
+35:I[37457,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"default"]
+:HL["/risebands-demo/_next/static/chunks/1vba5b6zo3_sk.css","style"]
+:HL["/risebands-demo/_next/static/chunks/02-v_vm0-yl-h.css","style"]
+:HL["/risebands-demo/_next/static/chunks/17s04o_cx1oee.css","style"]
+:HL["/risebands-demo/_next/static/chunks/14bd5vcyn_0-0.css","style"]
+5:["$","$L23","2",{"sectionId":"template--32421932237132__main","props":{"className":"no-js-hidden product-page-price","id":"price-template--32421932237132__main","role":"status","style":{"marginTop":"0.9rem","marginBottom":"1.5rem"}},"priceClass":"price price-template--32421932237132__main price--large price-layout price--price-first price--show-badge","priceId":"main-price-ANzNnaVpUN3N5OGREW__price","css":"<style>\n    #main-price-ANzNnaVpUN3N5OGREW__price .price__regular .price-item--regular {\n      font-size: 2.5rem;\n    }\n    #main-price-ANzNnaVpUN3N5OGREW__price .price__sale .price-item--sale {\n      font-size: 2.0rem;\n    }\n    #main-price-ANzNnaVpUN3N5OGREW__price .price__compare-price .price-item--regular {\n      font-size: 1.6rem;\n    }\n  </style>"}]
+6:["$","$L24","3",{"props":{}}]
+25:T570,
+      <p
+        class="
+          product__text product__text-left
+          product__text-mobile-left
+          product__text--solid
+          product__text-icon--solid
+        "
+        style="
+                --text-color:#121212;
+                --icon-color:#121212;
+        "
+      >
+          <span class="material-icon material-symbols-outlined">
+  check_circle
+</span>
+        <span
+          class="text"
+        >Simple click closure</span>
+      </p>
+      <p
+        class="
+          product__text product__text-left
+          product__text-mobile-left
+          product__text--solid
+          product__text-icon--solid
+        "
+        style="
+                --text-color:#121212;
+                --icon-color:#121212;
+        "
+      >
+          <span class="material-icon material-symbols-outlined">
+  check_circle
+</span>
+        <span
+          class="text"
+        >Lightweight design</span>
+      </p>
+      <p
+        class="
+          product__text product__text-left
+          product__text-mobile-left
+          product__text--solid
+          product__text-icon--solid
+        "
+        style="
+                --text-color:#121212;
+                --icon-color:#121212;
+        "
+      >
+          <span class="material-icon material-symbols-outlined">
+  check_circle
+</span>
+        <span
+          class="text"
+        >Comfortable all night</span>
+      </p>
+7:["$","div","4",{"className":"product__text-container product__text-container-AV0hOSlIvRUlNYTQrV__text_WjgjbU always-display product__text-container--left product__text-container--vertical product__text-container--100% product__text-container--styling-container product__text-container--mobile-left text-with-icon-block product__text-container--multiple","style":{"marginTop":"1.5rem","marginBottom":"1.5rem","--item-count":"3","--mobile-text-size":"1.4rem","--desktop-text-size":"1.6rem","--icon-scale":"1.2","--column-gap":"1.5em","--row-gap":"0.6em","--mobile-width":"","--desktop-width":"","background":"none","--shadow-color":"transparent","--shadow-offset-x":"0px","--shadow-offset-y":"0px","--shadow-blur":"0px","--shadow-spread":"0px","boxShadow":"none","--border-radius":"0","--border-width":"0px","--border-style":"solid","--border-color":"rgba(183, 183, 183, 1.0)","border":"var(--border-width) var(--border-style) var(--border-color)","--padding-y--mobile":"0","--padding-x--mobile":"0","--padding-y--desktop":"0","--padding-x--desktop":"0"},"suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$25"}}]
+8:["$","style","5",{"dangerouslySetInnerHTML":{"__html":"\n  #ProductSubmitButton-template--32421932237132__main,\n  #SectionAtcBtn-template--32421932237132__main {\n    --icon-scale: 1.2em;\n    --icon-spacing: 10px;\n  }\n  \n    #ProductSubmitButton-template--32421932237132__main {\n      --color-button: 180, 111, 49;\n      --color-button-text: 255, 255, 255;\n    }\n  \n  \n  \n  \n  \n  \n  \n"}}]
+9:["$","$L26","6",{"sectionId":"template--32421932237132__main","props":{"style":{"marginTop":"1.5rem","marginBottom":"0.9rem"}},"productId":15113924018508}]
+a:["$","div","7",{"className":"product__text-container product__text-container-Ab3FQSkxXVE10N1JpT__text_kCrWfL always-display product__text-container--center product__text-container--vertical product__text-container--100% product__text-container--styling-container product__text-container--mobile-center text-with-icon-block","style":{"marginTop":"0.3rem","marginBottom":"0.3rem","--item-count":"1","--mobile-text-size":"1.4rem","--desktop-text-size":"1.6rem","--icon-scale":"1.2","--column-gap":"1.5em","--row-gap":"0.6em","--mobile-width":"","--desktop-width":"","background":"none","--shadow-color":"transparent","--shadow-offset-x":"0px","--shadow-offset-y":"0px","--shadow-blur":"0px","--shadow-spread":"0px","boxShadow":"none","--border-radius":"0","--border-width":"0px","--border-style":"solid","--border-color":"rgba(183, 183, 183, 1.0)","border":"var(--border-width) var(--border-style) var(--border-color)","--padding-y--mobile":"0","--padding-x--mobile":"0","--padding-y--desktop":"0","--padding-x--desktop":"0"},"suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"\n      <p\n        class=\"\n          product__text product__text-center\n          product__text-mobile-center\n          product__text--solid\n          product__text-icon--solid\n        \"\n        style=\"\n                --text-color:#13294b;\n                --icon-color:#13294b;\n        \"\n      >\n          <span class=\"material-icon material-symbols-outlined\">\n  verified_user\n</span>\n        <span\n          class=\"text\"\n        >100 Nights Risk-Free Trial</span>\n      </p>\n"}}]
+b:["$","a","8",{"href":"/risebands-demo/products/shipping-insurance","className":"link product__view-details animate-arrow","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"\n            View full details\n            <svg\n  viewBox=\"0 0 14 10\"\n  fill=\"none\"\n  aria-hidden=\"true\"\n  focusable=\"false\"\n  class=\"icon icon-arrow\"\n  xmlns=\"http://www.w3.org/2000/svg\"\n>\n  <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M8.537.808a.5.5 0 01.817-.162l4 4a.5.5 0 010 .708l-4 4a.5.5 0 11-.708-.708L11.793 5.5H1a.5.5 0 010-1h10.793L8.646 1.354a.5.5 0 01-.109-.546z\" fill=\"currentColor\">\n</svg>\n          "}}]
+c:["$","style","trailing",{"dangerouslySetInnerHTML":{"__html":" #shopify-section-template--32421932237132__main .kaching-bundles__block-title, #shopify-section-template--32421932237132__main .kaching-bundles__bar-title, #shopify-section-template--32421932237132__main .kaching-bundles__bar-price, #shopify-section-template--32421932237132__main .main-atc__label__text {font-family: \"Muli\", serif;} "}}]
+d:["$","section","related-products",{"id":"shopify-section-template--32421932237132__related-products","className":"shopify-section section","children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":".section-template--32421932237132__related-products-padding {\n    padding-top: 27px;\n    padding-bottom: 18px;\n  }\n\n  @media screen and (min-width: 750px) {\n    .section-template--32421932237132__related-products-padding {\n      padding-top: 36px;\n      padding-bottom: 24px;\n    }\n  }"}}],["$","div",null,{"className":"color-background-1 gradient no-js-hidden content-for-grouping animate-section","children":["$","product-recommendations",null,{"className":"related-products page-width section-template--32421932237132__related-products-padding isolate product-recommendations--loaded","children":[["$","h2",null,{"className":"related-products__heading inline-richtext h2","children":"You may also like"}],["$","ul",null,{"className":"grid product-grid grid--4-col-desktop grid--2-col-tablet-down","role":"list","children":[["$","li","rise-bracelet-clasp",{"className":"grid__item","children":["$","div",null,{"className":"card-wrapper product-card-wrapper underline-links-hover","children":["$","div",null,{"className":"card card--card card--media color-background-1 gradient card--badge-sided","style":{"--ratio-percent":"100%"},"children":[["$","div",null,{"className":"card__inner ratio","style":{"--ratio-percent":"100%"},"children":[["$","div",null,{"className":"card__media","children":["$","div",null,{"className":"media media--transparent media--hover-effect","children":[["$","img",null,{"src":"/risebands-demo/cdn/shop/files/BLACK_STRAP.png","alt":"Rise Bracelet (Clasp)","className":"motion-reduce","loading":"lazy","width":1000,"height":1000}],null]}]}],["$","div",null,{"className":"card__content","children":[["$","div",null,{"className":"card__information","children":["$","h3",null,{"className":"card__heading","children":["$","a",null,{"href":"/risebands-demo/products/rise-bracelet-clasp","className":"full-unstyled-link","children":"Rise Bracelet (Clasp)"}]}]}],["$","div",null,{"className":"card__badge bottom left","children":null}]]}]]}],["$","div",null,{"className":"card__content","children":[["$","div",null,{"className":"card__information","children":[["$","h3",null,{"className":"card__heading h5","children":["$","a",null,{"href":"/risebands-demo/products/rise-bracelet-clasp","className":"full-unstyled-link","children":"Rise Bracelet (Clasp)"}]}],["$","div",null,{"className":"card-information","children":[["$","span",null,{"className":"caption-large light"}],["$","div",null,{"className":"price  ","children":["$","div",null,{"className":"price__container","children":[["$","div",null,{"className":"price__regular","children":[["$","span",null,{"className":"visually-hidden visually-hidden--inline","children":"Regular price"}],["$","span",null,{"className":"price-item price-item--regular","children":"$$16.00"}]]}],["$","div",null,{"className":"price__sale ","children":[["$","span",null,{"className":"visually-hidden visually-hidden--inline compare-price-label","children":"Regular price"}],["$","span",null,{"className":"price-item price-item--sale price-item--last","children":"$$16.00"}]," ",["$","span",null,{"className":"visually-hidden visually-hidden--inline regular-price-label","children":"Sale price"}]," ",["$","span",null,{"className":"price__compare-price","children":["$","s",null,{"className":"price-item price-item--regular","children":null}]}]]}],["$","small",null,{"className":"unit-price caption hidden","children":[["$","span",null,{"className":"visually-hidden","children":"Unit price"}],["$","span",null,{"className":"price-item price-item--last","children":[["$","span",null,{}],["$","span",null,{"aria-hidden":"true","children":"/"}],["$","span",null,{"className":"visually-hidden","children":" per "}],["$","span",null,{}]]}]]}]]}]}]]}]]}],null,["$","div",null,{"className":"card__badge bottom left","children":null}]]}]]}]}]}],["$","li","rise-doorbell",{"className":"grid__item","children":["$","div",null,{"className":"card-wrapper product-card-wrapper underline-links-hover","children":["$","div",null,{"className":"card card--card card--media color-background-1 gradient card--badge-sided","style":{"--ratio-percent":"100%"},"children":["$L27","$L28"]}]}]}],"$L29","$L2a"]}]]}]}]]}]
+2b:Te7d,<style data-shopify>.section-template--32421932237132__icon_bar_FXxMhY-padding {
+    padding-top: 27px;
+    padding-bottom: 36px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-template--32421932237132__icon_bar_FXxMhY-padding {
+      padding-top: 36px;
+      padding-bottom: 48px;
+    }
+  }
+  .color-scheme-template--32421932237132__icon_bar_FXxMhY.color-custom {
+    --color-background: 255, 255, 255;
+    --gradient-background: #ffffff;
+    --color-foreground: 46, 42, 57;
+  }
+  .cards-color-scheme-template--32421932237132__icon_bar_FXxMhY.color-custom {
+    --color-background: 243, 243, 243;
+    --gradient-background: #f3f3f3;
+    --color-foreground: 46, 42, 57;
+  }</style><div
+  class="icon-bar multicolumn animate-section animate--shown color-scheme-template--32421932237132__icon_bar_FXxMhY color-background-1 gradient content-for-grouping always-display"
+  data-mobile-columns="1"
+>
+<div
+    class="page-width mobile-full-page section-template--32421932237132__icon_bar_FXxMhY-padding isolate"
+    style="--columns-desktop: 4;--columns-mobile: 1;--gap-desktop:40px;--gap-mobile:px;"
+  >
+    <div class="animate-item animate-item--child index-0">
+        <div class="title-wrapper-with-link title-wrapper--self-padded-mobile title-wrapper--no-top-margin">
+<h2
+  class="
+    title
+    heading heading-template--32421932237132__icon_bar_FXxMhY center
+    h2  
+      title-with-highlight-1--color
+      title-with-highlight-2--italic
+  "
+  style="
+      --hightlight-1--color:#6d388b;
+    --hightlight-1--underline-thickness:2px;
+    --hightlight-2--underline-thickness:2px;
+  "
+  role="region"
+  aria-label="Get in touch with our team"
+>
+  Get in touch with our team
+</h2>
+        </div>
+    </div>
+      <splide-component
+        data-type="slide"
+        data-autoplay="false"
+        data-autoplay-speed="5"
+        data-arrows-color="inverse"
+        data-dots-color="inverse"
+        data-slides-desktop="4"
+        data-per-move-desktop="1"
+        data-gap-desktop="40"
+        data-side-padding-desktop="0"
+        data-padding-calc-desktop="true"
+        data-slides-mobile="1"
+        data-gap-mobile="15"
+          data-side-padding-mobile="15"
+          data-destroy-desktop="true"
+      >
+    <div
+      class="splide splide--desktop-dots-hidden splide--mobile-dots-hidden splide--desktop-arrows-hidden splide--desktop-arrows-outside splide--mobile-arrows-hidden splide--transparent-arrows splide--destroy-desktop"
+    >
+      <div class="splide__track">
+        <ul class="splide__list"><li class="splide__slide">
+              <div
+                class="splide__slide__container"
+                style="--index:1;"
+              >
+                <div class="icon-bar-card icon-bar-card--vertical multicolumn-card center content-container cards-color-scheme-template--32421932237132__icon_bar_FXxMhY color-background-1 gradient multicolumn--same-bgs animate-item animate-item--child">
+                  <div class="icon-bar-card__icon icon-bar-card__icon--medium text-color-accent-1 flex-shrink-0"><img
+                        src="/risebands-demo/cdn/shop/files/email.png"
+                          role="presentation"
+                        height="auto"
+                        width="auto"
+                        loading="lazy"
+                      ></div>
+                    <div class="multicolumn-card__info"><div class="rte"><p>Send an email to support@risebands.com</p></div></div>
+                </div>
+              </div>
+            </li></ul>
+      </div>
+      <div class="splide__dots-and-arrows">
+        <ul class="splide__pagination"></ul>
+        <div class="splide__arrows"></div>
+      </div>
+    </div>
+      </splide-component>
+  </div>
+</div>
+e:["$","section","icon_bar_FXxMhY",{"id":"shopify-section-template--32421932237132__icon_bar_FXxMhY","className":"shopify-section section","data-pdp":"","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$2b"}}]
+f:["$","$L2c","175907699587d049b0",{"reviews":{"average":4.58,"count":85,"histogram":[{"rating":5,"frequency":71,"percentage":84},{"rating":4,"frequency":6,"percentage":7},{"rating":3,"frequency":0,"percentage":0},{"rating":2,"frequency":2,"percentage":2},{"rating":1,"frequency":6,"percentage":7}],"reviews":[{"id":"94ac560b-beef-454c-8f0b-845ad44d9a6e","verified":true,"rating":5,"date":"2026-02-26T14:28:50Z","author":"Client vérifié","anonymous":false,"title":"","body":"<p>It is a very great work alarm \n<br />Thank you for the letter</p>","pics":["/risebands-demo/cdn/judgeme/1772116216__1772116213278-image__original.jpg"],"source":"review_collected_via_store_invitation"},{"id":"598f402a-8196-412a-8f2c-42b528a2b2ba","verified":true,"rating":5,"date":"2025-11-06T00:17:56Z","author":"Karl F Lechtenberg","anonymous":false,"title":"","body":"<p>I like it .  Not yet about alarm clock we will see.</p>","pics":["/risebands-demo/cdn/judgeme/1762388392__1762388381309-image__original.jpg"],"source":"review_collected_via_store_invitation"},{"id":"88dcfb5b-3eb1-50cd-b70a-8a927dfde261","verified":true,"rating":5,"date":"2026-10-03T10:37:52Z","author":"Bryan","anonymous":false,"title":"","body":"<p>Good secured and perfect condition</p>","pics":[],"source":"review_written_in_shop_app"},{"id":"48832e7e-1329-5c8f-8f11-f1b34866763b","verified":true,"rating":1,"date":"2026-09-29T15:48:39Z","author":"ashley","anonymous":false,"title":"","body":"<p>Doesn’t work l like at all i charged it I set it and it also doesn’t go off at the time requested</p>","pics":[],"source":"review_written_in_shop_app"},{"id":"25bbab1d-ab19-4d13-8e7e-29abd45a0d8d","verified":true,"rating":5,"date":"2026-09-18T16:00:34Z","author":"Anonymous","anonymous":true,"title":"","body":"<p>Safe and no effective</p>","pics":[],"source":"review_collected_via_store_invitation"},{"id":"b8c1a16a-a22e-5dbf-8656-6aeac20f37c7","verified":true,"rating":5,"date":"2026-09-17T20:49:49Z","author":"Abe","anonymous":false,"title":"","body":"<p>Quickly delivered</p>","pics":[],"source":"review_written_in_shop_app"},{"id":"c9f401d4-171e-4941-a426-f4a05a73cc59","verified":true,"rating":5,"date":"2026-09-09T00:31:54Z","author":"Client vérifié","anonymous":false,"title":"","body":"<p>Shipping came in on time</p>","pics":[],"source":"review_collected_via_store_invitation"},{"id":"3cf840eb-1caf-5b1d-876c-4c12e107208e","verified":true,"rating":5,"date":"2026-07-26T15:10:48Z","author":"Nidia","anonymous":false,"title":"","body":"<p>Good news and good safety.</p>","pics":[],"source":"review_written_in_shop_app"},{"id":"92050750-8a2f-54ec-bc77-b6d593a7de21","verified":true,"rating":5,"date":"2026-07-11T16:31:25Z","author":"Donald","anonymous":false,"title":"","body":"<p>Thumb up</p>","pics":[],"source":"review_written_in_shop_app"},{"id":"991c8558-0f27-5d40-b89f-4d6c7202f6c3","verified":true,"rating":2,"date":"2026-06-26T21:31:28Z","author":"Natalie","anonymous":false,"title":"","body":"<p>Which it was more brigther …</p>","pics":[],"source":"review_written_in_shop_app"}]},"handle":"shipping-insurance","productId":15113924018508,"productTitle":"Shipping Insurance","props":{"id":"shopify-section-template--32421932237132__175907699587d049b0","className":"shopify-section section"}}]
+10:["$","div","b321ab88-2b59-4dba-bade-54885c874ca5",{"className":"shopify-section","children":[["$","style",null,{"children":"\n        .shell-divider-b321ab88-2b59-4dba-bade-54885c874ca5-shape.color-custom { --color-background: 19, 41, 75; }\n        .shell-divider-b321ab88-2b59-4dba-bade-54885c874ca5-bg.color-custom { --color-background: 255, 255, 255; }\n        .shell-divider-b321ab88-2b59-4dba-bade-54885c874ca5-pad { height: 0px; }\n      "}],["$","div",null,{"className":"shell-divider-b321ab88-2b59-4dba-bade-54885c874ca5-pad color-background-1 shell-divider-b321ab88-2b59-4dba-bade-54885c874ca5-bg always-display","children":" "}],["$","div",null,{"className":"section-divider color-background-1 shell-divider-b321ab88-2b59-4dba-bade-54885c874ca5-bg always-display","children":["$","div",null,{"className":"section-divider__svg color-custom shell-divider-b321ab88-2b59-4dba-bade-54885c874ca5-shape","children":["$","svg",null,{"className":"waves-animated-1","xmlns":"http://www.w3.org/2000/svg","xmlnsXlink":"http://www.w3.org/1999/xlink","viewBox":"0 24 150 28","preserveAspectRatio":"none","children":[["$","defs",null,{"children":["$","path",null,{"id":"gentle-wave-b321ab88-2b59-4dba-bade-54885c874ca5","d":"M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z"}]}],["$","g",null,{"className":"parallax1","children":["$","use",null,{"href":"#gentle-wave-b321ab88-2b59-4dba-bade-54885c874ca5","x":"50","y":"3","fill":"currentColor"}]}],["$","g",null,{"className":"parallax2","children":["$","use",null,{"href":"#gentle-wave-b321ab88-2b59-4dba-bade-54885c874ca5","x":"50","y":"0","fill":"currentColor"}]}],["$","g",null,{"className":"parallax3","children":["$","use",null,{"href":"#gentle-wave-b321ab88-2b59-4dba-bade-54885c874ca5","x":"50","y":"9","fill":"currentColor"}]}],["$","g",null,{"className":"parallax4","children":["$","use",null,{"href":"#gentle-wave-b321ab88-2b59-4dba-bade-54885c874ca5","x":"50","y":"6","fill":"currentColor"}]}]]}]}]}],["$","div",null,{"className":"shell-divider-b321ab88-2b59-4dba-bade-54885c874ca5-pad color-custom shell-divider-b321ab88-2b59-4dba-bade-54885c874ca5-shape always-display","children":" "}]]}]
+11:["$","$L2d",null,{}]
+12:["$","link","0",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/1vba5b6zo3_sk.css","precedence":"next"}]
+13:["$","link","1",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/02-v_vm0-yl-h.css","precedence":"next"}]
+14:["$","link","2",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/17s04o_cx1oee.css","precedence":"next"}]
+15:["$","link","3",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/14bd5vcyn_0-0.css","precedence":"next"}]
+16:["$","script","script-0",{"src":"/risebands-demo/_next/static/chunks/0il89l_xe1u0p.js","async":true}]
+17:["$","$L2e",null,{"children":["$","$2f",null,{"name":"Next.MetadataOutlet","children":"$@30"}]}]
+1a:["$","$1","h",{"children":[null,["$","$L31",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L32",null,{"children":["$","$2f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Shipping Insurance – RISE"}],["$","meta","1",{"name":"description","content":"RISE Band – silent vibrating alarm for Deaf & Hard of Hearing people and deep sleepers. Front-end recreation (portfolio demo)."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/risebands-demo/icon.png?icon.1bupss4yokqdv.png","sizes":"64x64","type":"image/png"}],["$","$L33","4",{}]]}]}]}],null]}]
+1c:["$","$1","c",{"children":[null,["$","$L34",null,{"parallelRouterKey":"children","template":["$","$L35",null,{}]}]]}]
+1f:["$","$1","c",{"children":[null,["$","$L34",null,{"parallelRouterKey":"children","template":["$","$L35",null,{}]}]]}]
+22:true
+27:["$","div",null,{"className":"card__inner ratio","style":{"--ratio-percent":"100%"},"children":[["$","div",null,{"className":"card__media","children":["$","div",null,{"className":"media media--transparent media--hover-effect","children":[["$","img",null,{"src":"/risebands-demo/cdn/shop/files/1_f73f928d-a406-4615-bcd9-033c3cf01c30.webp","alt":"Rise Doorbell - Never Miss a Visitor","className":"motion-reduce","loading":"lazy","width":1000,"height":1000}],null]}]}],["$","div",null,{"className":"card__content","children":[["$","div",null,{"className":"card__information","children":["$","h3",null,{"className":"card__heading","children":["$","a",null,{"href":"/risebands-demo/products/rise-doorbell","className":"full-unstyled-link","children":"Rise Doorbell - Never Miss a Visitor"}]}]}],["$","div",null,{"className":"card__badge bottom left","children":["$","span",null,{"className":"badge badge--bottom-left color-accent-2","children":[["$","svg",null,{"aria-hidden":"true","focusable":"false","className":"icon icon-discount color-foreground-text","viewBox":"0 0 12 12","children":["$","path",null,{"fillRule":"evenodd","clipRule":"evenodd","d":"M7 0h3a2 2 0 012 2v3a1 1 0 01-.3.7l-6 6a1 1 0 01-1.4 0l-4-4a1 1 0 010-1.4l6-6A1 1 0 017 0zm2 2a1 1 0 102 0 1 1 0 00-2 0z","fill":"currentColor"}]}],["$","span",null,{"className":"nowrap","children":["SAVE ",37,"%"]}]]}]}]]}]]}]
+28:["$","div",null,{"className":"card__content","children":[["$","div",null,{"className":"card__information","children":[["$","h3",null,{"className":"card__heading h5","children":["$","a",null,{"href":"/risebands-demo/products/rise-doorbell","className":"full-unstyled-link","children":"Rise Doorbell - Never Miss a Visitor"}]}],["$","div",null,{"className":"card-information","children":[["$","span",null,{"className":"caption-large light"}],["$","div",null,{"className":"price  price--on-sale","children":["$","div",null,{"className":"price__container","children":[["$","div",null,{"className":"price__regular","children":[["$","span",null,{"className":"visually-hidden visually-hidden--inline","children":"Regular price"}],["$","span",null,{"className":"price-item price-item--regular","children":"From $49.00"}]]}],["$","div",null,{"className":"price__sale ","children":[["$","span",null,{"className":"visually-hidden visually-hidden--inline compare-price-label","children":"Regular price"}],["$","span",null,{"className":"price-item price-item--sale price-item--last","children":"From $49.00"}]," ",["$","span",null,{"className":"visually-hidden visually-hidden--inline regular-price-label","children":"Sale price"}]," ",["$","span",null,{"className":"price__compare-price","children":["$","s",null,{"className":"price-item price-item--regular","children":"$$79.00"}]}]]}],["$","small",null,{"className":"unit-price caption hidden","children":[["$","span",null,{"className":"visually-hidden","children":"Unit price"}],["$","span",null,{"className":"price-item price-item--last","children":[["$","span",null,{}],["$","span",null,{"aria-hidden":"true","children":"/"}],["$","span",null,{"className":"visually-hidden","children":" per "}],["$","span",null,{}]]}]]}]]}]}]]}]]}],null,["$","div",null,{"className":"card__badge bottom left","children":["$","span",null,{"className":"badge badge--bottom-left color-accent-2","children":[37,"%"]}]}]]}]
+29:["$","li","rise-digital-gift-card",{"className":"grid__item","children":["$","div",null,{"className":"card-wrapper product-card-wrapper underline-links-hover","children":["$","div",null,{"className":"card card--card card--media color-background-1 gradient card--badge-sided","style":{"--ratio-percent":"71.78924259055982%"},"children":[["$","div",null,{"className":"card__inner ratio","style":{"--ratio-percent":"71.78924259055982%"},"children":[["$","div",null,{"className":"card__media","children":["$","div",null,{"className":"media media--transparent media--hover-effect","children":[["$","img",null,{"src":"/risebands-demo/cdn/shop/files/Group2085666979.png","alt":"RISE Digital Gift Card","className":"motion-reduce","loading":"lazy","width":911,"height":654}],null]}]}],["$","div",null,{"className":"card__content","children":[["$","div",null,{"className":"card__information","children":["$","h3",null,{"className":"card__heading","children":["$","a",null,{"href":"/risebands-demo/products/rise-digital-gift-card","className":"full-unstyled-link","children":"RISE Digital Gift Card"}]}]}],["$","div",null,{"className":"card__badge bottom left","children":null}]]}]]}],["$","div",null,{"className":"card__content","children":[["$","div",null,{"className":"card__information","children":[["$","h3",null,{"className":"card__heading h5","children":["$","a",null,{"href":"/risebands-demo/products/rise-digital-gift-card","className":"full-unstyled-link","children":"RISE Digital Gift Card"}]}],["$","div",null,{"className":"card-information","children":[["$","span",null,{"className":"caption-large light"}],["$","div",null,{"className":"price  ","children":["$","div",null,{"className":"price__container","children":[["$","div",null,{"className":"price__regular","children":[["$","span",null,{"className":"visually-hidden visually-hidden--inline","children":"Regular price"}],["$","span",null,{"className":"price-item price-item--regular","children":"From $65.00"}]]}],["$","div",null,{"className":"price__sale ","children":[["$","span",null,{"className":"visually-hidden visually-hidden--inline compare-price-label","children":"Regular price"}],["$","span",null,{"className":"price-item price-item--sale price-item--last","children":"From $65.00"}]," ",["$","span",null,{"className":"visually-hidden visually-hidden--inline regular-price-label","children":"Sale price"}]," ",["$","span",null,{"className":"price__compare-price","children":["$","s",null,{"className":"price-item price-item--regular","children":null}]}]]}],["$","small",null,{"className":"unit-price caption hidden","children":[["$","span",null,{"className":"visually-hidden","children":"Unit price"}],["$","span",null,{"className":"price-item price-item--last","children":[["$","span",null,{}],["$","span",null,{"aria-hidden":"true","children":"/"}],["$","span",null,{"className":"visually-hidden","children":" per "}],["$","span",null,{}]]}]]}]]}]}]]}]]}],null,["$","div",null,{"className":"card__badge bottom left","children":null}]]}]]}]}]}]
+2a:["$","li","deaf-band",{"className":"grid__item","children":["$","div",null,{"className":"card-wrapper product-card-wrapper underline-links-hover","children":["$","div",null,{"className":"card card--card card--media color-background-1 gradient card--badge-sided","style":{"--ratio-percent":"100%"},"children":[["$","div",null,{"className":"card__inner ratio","style":{"--ratio-percent":"100%"},"children":[["$","div",null,{"className":"card__media","children":["$","div",null,{"className":"media media--transparent media--hover-effect","children":[["$","img",null,{"src":"/risebands-demo/cdn/shop/files/Main_product_pic_ba0a0064-65ec-477e-b8ab-38edbb648fe1.jpg","alt":"Rise Band - Silent Vibrating Alarm for Deaf & HoH","className":"motion-reduce","loading":"lazy","width":1000,"height":1000}],null]}]}],["$","div",null,{"className":"card__content","children":[["$","div",null,{"className":"card__information","children":["$","h3",null,{"className":"card__heading","children":["$","a",null,{"href":"/risebands-demo/products/deaf-band","className":"full-unstyled-link","children":"Rise Band - Silent Vibrating Alarm for Deaf & HoH"}]}]}],["$","div",null,{"className":"card__badge bottom left","children":["$","span",null,{"className":"badge badge--bottom-left color-accent-2","children":[["$","svg",null,{"aria-hidden":"true","focusable":"false","className":"icon icon-discount color-foreground-text","viewBox":"0 0 12 12","children":["$","path",null,{"fillRule":"evenodd","clipRule":"evenodd","d":"M7 0h3a2 2 0 012 2v3a1 1 0 01-.3.7l-6 6a1 1 0 01-1.4 0l-4-4a1 1 0 010-1.4l6-6A1 1 0 017 0zm2 2a1 1 0 102 0 1 1 0 00-2 0z","fill":"currentColor"}]}],["$","span",null,{"className":"nowrap","children":["SAVE ",26,"%"]}]]}]}]]}]]}],["$","div",null,{"className":"card__content","children":[["$","div",null,{"className":"card__information","children":[["$","h3",null,{"className":"card__heading h5","children":["$","a",null,{"href":"/risebands-demo/products/deaf-band","className":"full-unstyled-link","children":"Rise Band - Silent Vibrating Alarm for Deaf & HoH"}]}],["$","div",null,{"className":"card-information","children":[["$","span",null,{"className":"caption-large light"}],["$","div",null,{"className":"price  price--on-sale","children":["$","div",null,{"className":"price__container","children":[["$","div",null,{"className":"price__regular","children":[["$","span",null,{"className":"visually-hidden visually-hidden--inline","children":"Regular price"}],["$","span",null,{"className":"price-item price-item--regular","children":"From $55.00"}]]}],["$","div",null,{"className":"price__sale ","children":[["$","span",null,{"className":"visually-hidden visually-hidden--inline compare-price-label","children":"Regular price"}],["$","span",null,{"className":"price-item price-item--sale price-item--last","children":"From $55.00"}]," ",["$","span",null,{"className":"visually-hidden visually-hidden--inline regular-price-label","children":"Sale price"}]," ",["$","span",null,{"className":"price__compare-price","children":["$","s",null,{"className":"price-item price-item--regular","children":"$$75.00"}]}]]}],["$","small",null,{"className":"unit-price caption hidden","children":[["$","span",null,{"className":"visually-hidden","children":"Unit price"}],["$","span",null,{"className":"price-item price-item--last","children":[["$","span",null,{}],["$","span",null,{"aria-hidden":"true","children":"/"}],["$","span",null,{"className":"visually-hidden","children":" per "}],["$","span",null,{}]]}]]}]]}]}]]}]]}],null,["$","div",null,{"className":"card__badge bottom left","children":["$","span",null,{"className":"badge badge--bottom-left color-accent-2","children":[26,"%"]}]}]]}]]}]}]}]
+30:null
+19:300
+19:C
+21:0
+1b:"$undefined"
+1d:"$undefined"
+20:"$undefined"
+18:"$undefined"

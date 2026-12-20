@@ -1,0 +1,67 @@
+1:"$Sreact.fragment"
+2:Tfe4,
+      <section id="shopify-section-template--32421932106060__main" class="shopify-section section"><style data-shopify>.section-template--32421932106060__main-padding {
+    padding-top: 27px;
+    padding-bottom: 27px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-template--32421932106060__main-padding {
+      padding-top: 36px;
+      padding-bottom: 36px;
+    }
+  }</style><div class="page-width page-width--narrow section-template--32421932106060__main-padding">
+  <h1 class="main-page-title page-title h0">
+    Refund Policy
+  </h1>
+  <div class="rte">
+    <p class="" data-end="185" data-start="169"><strong data-end="185" data-start="169">Cancellation</strong></p>
+<p class="" data-end="386" data-start="187">We accept order cancellations before the product is shipped or produced. If the order is cancelled, you will receive a full refund. We cannot cancel the order if the product has already been shipped.</p>
+<p class="" data-end="415" data-start="388"><strong data-end="415" data-start="388">Returns (if applicable)</strong></p>
+<p class="" data-end="527" data-start="417">We accept returns on products. Customers have the right to request a return within <strong data-end="526" data-start="500">100 days after placing the order</strong>.</p>
+<p class="" data-end="815" data-start="529">To be eligible for a return, your item must be <strong data-end="615" data-start="576">undamaged and in the same condition</strong> that you received it. It must also be in the <strong data-end="683" data-start="661">original packaging</strong>. To complete your return, we require a <strong data-end="755" data-start="723">receipt or proof of purchase</strong>. Please do not send your purchase back to the manufacturer.</p>
+<p class="" data-end="961" data-start="817">Customers are responsible for the <strong data-end="869" data-start="851">shipping costs</strong> for any return. <strong data-end="907" data-start="886">No restocking fee</strong> will be charged to consumers for returning a product.</p>
+<p class="" data-end="990" data-start="963"><strong data-end="990" data-start="963">Refunds (if applicable)</strong></p>
+<p class="" data-end="1426" data-start="992">Once your return is received and inspected, we will send you an email to notify you that we have received your returned item. We will also notify you of the approval or rejection of your refund.<br data-end="1189" data-start="1186">If approved, your refund will be processed, and a <strong data-end="1279" data-start="1239">credit will automatically be applied</strong> to your original method of payment within 5 days.<br></p>
+<p class="" data-end="1460" data-start="1428"><strong data-end="1460" data-start="1428">Non-Refundable Digital Items</strong></p>
+<p class="" data-end="1825" data-start="1462">Digital items and bonuses are <strong data-end="1544" data-start="1492">not eligible for refunds under any circumstances</strong>. This includes digital guides, eBooks, instructional materials, downloadable content, and any online access to exclusive content or membership perks. If you have any questions about digital purchases, feel free to reach out to us at support@risebands.com before making a purchase.</p>
+<p class="" data-end="1870" data-start="1827"><strong data-end="1870" data-start="1827">Late or Missing Refunds (if applicable)</strong></p>
+<p class="" data-end="2106" data-start="2049">If you haven’t received a refund yet, first check your bank account again. Then contact your credit card company, as it may take some time before your refund is officially posted. If the issue persists, contact your bank, since processing time may delay the refund.</p>
+<p class="" data-end="2224" data-start="2108">If you’ve done all of the above and still have not received your refund, please contact us at <strong>support@risebands.com</strong></p>
+<p class="" data-end="2313" data-start="2226">Please contact our Customer Service at <strong>support@risebands.com</strong> to get the return address.</p>
+  </div>
+</div>
+</section>
+    b:X
+10:X
+10:C
+0:{"buildId":"XMZb8cPPoD5Q0o1X5E-Wz","data":[{"rsc":["$","$1","c",{"children":[[false,["$","div",null,{"id":"page-refund-policy","className":"theme-html","style":{"display":"contents"},"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"],["$L4","$L5","$L6","$L7","$L8"],"$L9"]}],"isPartial":"$@a","staleTime":"$b","varyParams":null},{"rsc":"$Lc","isPartial":"$@d","staleTime":"$b","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$b","varyParams":"$10"},{"rsc":"$L11","isPartial":"$@12","staleTime":"$b","varyParams":"$10"}],"isUpgradeableISRFallback":false,"a":"$@13","rootVaryParams":null,"needsRuntimeRequest":"$@14"}
+15:I[28645,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js","/risebands-demo/_next/static/chunks/2lnr140jgzvhk.js","/risebands-demo/_next/static/chunks/0cnz5legwh-i1.js","/risebands-demo/_next/static/chunks/3g9dxv0t9i_fx.js","/risebands-demo/_next/static/chunks/30jasthx6vp21.js"],"ContentBehaviors"]
+16:I[97367,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"ViewportBoundary"]
+1a:I[97367,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"MetadataBoundary"]
+1b:I[27201,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"IconMark"]
+1c:I[39756,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"default"]
+1d:I[37457,["/risebands-demo/_next/static/chunks/1aq88mnk0zmjn.js"],"default"]
+:HL["/risebands-demo/_next/static/chunks/02-v_vm0-yl-h.css","style"]
+:HL["/risebands-demo/_next/static/chunks/0s994-j0_-25s.css","style"]
+:HL["/risebands-demo/_next/static/chunks/1eua89oqy7igh.css","style"]
+3:["$","$L15",null,{"rootId":"page-refund-policy"}]
+4:["$","link","0",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/02-v_vm0-yl-h.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/0s994-j0_-25s.css","precedence":"next"}]
+6:["$","link","2",{"rel":"stylesheet","href":"/risebands-demo/_next/static/chunks/1eua89oqy7igh.css","precedence":"next"}]
+7:["$","script","script-0",{"src":"/risebands-demo/_next/static/chunks/3g9dxv0t9i_fx.js","async":true}]
+8:["$","script","script-1",{"src":"/risebands-demo/_next/static/chunks/30jasthx6vp21.js","async":true}]
+9:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+c:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Refund Policy – RISE"}],["$","meta","1",{"name":"description","content":"RISE Band – silent vibrating alarm for Deaf & Hard of Hearing people and deep sleepers. Front-end recreation (portfolio demo)."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/risebands-demo/icon.png?icon.1bupss4yokqdv.png","sizes":"64x64","type":"image/png"}],["$","$L1b","4",{}]]}]}]}],null]}]
+e:["$","$1","c",{"children":[null,["$","$L1c",null,{"parallelRouterKey":"children","template":["$","$L1d",null,{}]}]]}]
+11:["$","$1","c",{"children":[null,["$","$L1c",null,{"parallelRouterKey":"children","template":["$","$L1d",null,{}]}]]}]
+14:true
+18:null
+b:300
+b:C
+13:0
+d:"$undefined"
+f:"$undefined"
+12:"$undefined"
+a:"$undefined"
