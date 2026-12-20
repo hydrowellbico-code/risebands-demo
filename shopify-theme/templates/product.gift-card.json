@@ -76,11 +76,11 @@
           "type": "review_items",
           "settings": {
             "text_1": "<p>These Rise bands are really great. My girlfriend and I use them so we don't wake each other up. They also fit very comfortably, after a few days, I barely noticed I was wearing it.</p>",
-            "author_1": "Client vérifié",
+            "author_1": "Verified customer",
             "text_2": "<p>Easy to use. Doesn't attract attention. So helpful to my memory to take daily medication. I've been in less pain because I remember to take my prescriptions on time!</p>",
-            "author_2": "Client vérifié",
+            "author_2": "Verified customer",
             "text_3": "<p>Just got it last night. This morning, waking up was easy and felt so goood :)</p>",
-            "author_3": "Client vérifié",
+            "author_3": "Verified customer",
             "star_color": "#13294b",
             "background": "#f2f2f2",
             "corner_radius": 12,
@@ -222,7 +222,7 @@
         "post_1": {
           "type": "post",
           "settings": {
-            "author": "Client vérifié",
+            "author": "Verified customer",
             "verified": true,
             "time": "2h ago",
             "text": "<p>Exceeded my expectations! As a deaf person, waking up on time was always a struggle. This alarm makes it stress-free with vibration and light.</p>",
@@ -233,7 +233,7 @@
         "post_2": {
           "type": "post",
           "settings": {
-            "author": "Client vérifié",
+            "author": "Verified customer",
             "verified": true,
             "time": "4 days ago",
             "text": "<p>Rise band changed my mornings. I wake up calm and ready, and my partner says it’s the best gift I ever bought for us.</p>",
@@ -244,7 +244,7 @@
         "post_3": {
           "type": "post",
           "settings": {
-            "author": "Client vérifié",
+            "author": "Verified customer",
             "verified": true,
             "time": "2 weeks ago",
             "text": "<p>It’s easy to program and works great. I set mind for three different times it reminds me to take my medication. A bit pricey but definitely worth the money.</p>",

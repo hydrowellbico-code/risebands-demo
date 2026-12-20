@@ -159,11 +159,11 @@
           "type": "review_items",
           "settings": {
             "text_1": "<p>These Rise bands are really great. My girlfriend and I use them so we don't wake each other up. They also fit very comfortably, after a few days, I barely noticed I was wearing it.</p>",
-            "author_1": "Client vérifié",
+            "author_1": "Verified customer",
             "text_2": "<p>Easy to use. Doesn't attract attention. So helpful to my memory to take daily medication. I've been in less pain because I remember to take my prescriptions on time!</p>",
-            "author_2": "Client vérifié",
+            "author_2": "Verified customer",
             "text_3": "<p>Just got it last night. This morning, waking up was easy and felt so goood :)</p>",
-            "author_3": "Client vérifié",
+            "author_3": "Verified customer",
             "star_color": "#13294b",
             "background": "#f2f2f2",
             "corner_radius": 12,
@@ -311,7 +311,7 @@
         "post_1": {
           "type": "post",
           "settings": {
-            "author": "Client vérifié",
+            "author": "Verified customer",
             "verified": true,
             "time": "2h ago",
             "text": "<p>Exceeded my expectations! As a deaf person, waking up on time was always a struggle. This alarm makes it stress-free with vibration and light.</p>",
@@ -322,7 +322,7 @@
         "post_2": {
           "type": "post",
           "settings": {
-            "author": "Client vérifié",
+            "author": "Verified customer",
             "verified": true,
             "time": "4 days ago",
             "text": "<p>Rise band changed my mornings. I wake up calm and ready, and my partner says it’s the best gift I ever bought for us.</p>",
@@ -333,7 +333,7 @@
         "post_3": {
           "type": "post",
           "settings": {
-            "author": "Client vérifié",
+            "author": "Verified customer",
             "verified": true,
             "time": "2 weeks ago",
             "text": "<p>It’s easy to program and works great. I set mind for three different times it reminds me to take my medication. A bit pricey but definitely worth the money.</p>",
@@ -505,7 +505,7 @@
           "settings": {
             "rating": 4,
             "date": "06/12/2026",
-            "author": "Client vérifié",
+            "author": "Verified customer",
             "verified": "verified",
             "title": "",
             "body": "<p>I am very happy with my Rise Band alarm purchase. It is comfortable to wear while sleeping and feels nice on my wrist.</p> <p>One area that could be improved is the band closure. Since I live alone and have some difficulty with my hands, I find it challenging to fasten the band securely around my wrist by myself. I think the design could be made easier to use for people with limited hand dexterity.</p> <p>Otherwise, the vibration feature is exactly what I was looking for. The vibration strength and pattern work very well for me.</p> <p>Thank you for creating a product that helps me wake up reliably.</p>",
@@ -529,7 +529,7 @@
           "settings": {
             "rating": 5,
             "date": "03/21/2026",
-            "author": "Client vérifié",
+            "author": "Verified customer",
             "verified": "verified",
             "title": "",
             "body": "<p>Wow it was awesome!!'when I set up my Rise band remind me had appointment for visit my doctor in the morning. Cuz sometime I was nap miss watch my appointment, but awesome rise keep vibrating make me wake up on time. I really appreciate it and love it so much.</p>",
@@ -565,7 +565,7 @@
           "settings": {
             "rating": 5,
             "date": "03/05/2026",
-            "author": "Client vérifié",
+            "author": "Verified customer",
             "verified": "verified",
             "title": "",
             "body": "<p>I am deaf. I ‘m wake up the riseband on vibration. I like an Alarm RiseBand. Thank you 👍😃</p>",
@@ -577,7 +577,7 @@
           "settings": {
             "rating": 5,
             "date": "02/27/2026",
-            "author": "Client vérifié",
+            "author": "Verified customer",
             "verified": "verified",
             "title": "",
             "body": "<p>I love it. Kissfist Rise Band Champ!!!</p>",
@@ -589,7 +589,7 @@
           "settings": {
             "rating": 5,
             "date": "02/27/2026",
-            "author": "Client vérifié",
+            "author": "Verified customer",
             "verified": "verified",
             "title": "",
             "body": "<p>I really love it!! It is the best thing I ever had! Normally I don’t wear watches. It is very comfortable and it does alert me in early morning without waking up my spouse. Highly recommended!!</p>",

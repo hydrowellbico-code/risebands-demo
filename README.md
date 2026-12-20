@@ -1,48 +1,48 @@
-# RISE — reproduction de boutique Shopify (Next.js + thème Liquid)
+# RISE — Shopify store rebuild (Next.js + Liquid theme)
 
-**Démo en ligne : https://hydrowellbico-code.github.io/risebands-demo/**
+**Live demo: https://hydrowellbico-code.github.io/risebands-demo/**
 
-![Page d'accueil](docs/home.jpg)
+![Home page](docs/home.jpg)
 
-Reproduction fidèle de la boutique Shopify d'un bracelet-réveil vibrant (thème Shrine / Dawn), réalisée pour mon portfolio, en deux versions :
+A faithful rebuild of the Shopify store of a vibrating alarm wristband (Shrine / Dawn theme), made for my portfolio, in two versions:
 
-1. **Front-end Next.js** (dossier `src/`) — la boutique et ses pages de vente (advertorials / listicles) reconstruites et exportées en site statique (la démo ci-dessus).
-2. **Thème Shopify Online Store 2.0** (dossier `shopify-theme/`) — le même site converti en thème Liquid installable (`RISE-1.0.0.zip`), sans application tierce, plus les **notifications e-mail** en Liquid (`shopify-notifications/`).
+1. **Next.js front end** (`src/` folder) — the store and its sales pages (advertorials / listicles) rebuilt and exported as a static site (the demo above).
+2. **Shopify Online Store 2.0 theme** (`shopify-theme/` folder) — the same site converted into an installable Liquid theme (`RISE-1.0.0.zip`), with no third-party app, plus the **email notifications** in Liquid (`shopify-notifications/`).
 
-## Ce qui a été réalisé
+## What was built
 
-**Site Next.js**
-- Accueil : slideshow, produit mis en avant avec achat rapide, collection en grille, formulaire de contact, séparateurs en vague.
-- Fiches produit : galerie média, sélecteur de variantes, **paliers de quantité façon Kaching** (Single / Double / 3-Pack / 4-Pack), avis clients façon Judge.me chargés depuis des JSON, onglets, produits associés.
-- Panier tiroir avec upsells, assurance livraison et minuteur de réservation ; page panier ; recherche (produits + pages) avec tri ; collections avec filtres.
-- Popup « Mystery Discount », barre défilante, suivi de commande, page de connexion.
-- **15 pages de vente** (GemPages / Replo) rendues à partir du HTML d'origine, avec un runtime React qui rebranche ajout au panier, offres groupées et médias différés.
+**Next.js site**
+- Home: slideshow, featured product with quick add, collection grid, contact form, wave dividers.
+- Product pages: media gallery, variant selector, **Kaching-style quantity tiers** (Single / Double / 3-Pack / 4-Pack), Judge.me-style customer reviews loaded from JSON files, tabs, related products.
+- Cart drawer with upsells, shipping insurance and a reservation timer; cart page; search (products + pages) with sorting; collections with filters.
+- "Mystery Discount" popup, scrolling bar, order tracking, login page.
+- **15 sales pages** (GemPages / Replo) rendered from the original HTML, with a React runtime that rewires add-to-cart, bundle offers and deferred media.
 
-**Thème Shopify Liquid (OS 2.0)**
-- 70 sections : `header`, `ticker-bar`, `slideshow`, `featured-product`, `featured-collection`, `main-product`, `main-collection-product-grid`, `main-cart-items`, `cart-drawer`, `product-reviews`, `facebook-testimonials`, `collapsible-content`, `promo-popup`, `main-track-order`, une série `presell-*` (hero, offre, FAQ, preuves, onglets science…) et 15 sections `adv-*` pour les advertorials.
-- 46 snippets : `card-product`, `price` (prix barré + badge « SAVE xx% »), `judgeme-stars`, `quick-add-modal`, `facets`, `pagination`, `section-divider`, fragments `adv-*-pN` (pages découpées sous la limite de 256 Ko par fichier Liquid)…
-- 46 templates : produit (variantes `deaf-band`, `doorbell`, `charger`, `gift-card`, `shipping-insurance`…), collection, panier, recherche, blog, 20 templates de pages (contact, instructions, suivi de commande, advertorials) et comptes client ; layout `builder-bare` sans header/footer pour les listicles.
-- JavaScript sans build (`theme.js` exposant `RiseTheme.addToCart` via l'API AJAX + Section Rendering API, `builder-runtime.js`, `section-product.js`…), `settings_schema.json` complet (couleurs, typo, panier, upsells, popup).
-- Paliers de quantité natifs (blocs de section) + liste des réductions automatiques à créer, documentés dans `shopify-theme/README.md`.
+**Shopify Liquid theme (OS 2.0)**
+- 70 sections: `header`, `ticker-bar`, `slideshow`, `featured-product`, `featured-collection`, `main-product`, `main-collection-product-grid`, `main-cart-items`, `cart-drawer`, `product-reviews`, `facebook-testimonials`, `collapsible-content`, `promo-popup`, `main-track-order`, a `presell-*` series (hero, offer, FAQ, proof, science tabs…) and 15 `adv-*` sections for the advertorials.
+- 46 snippets: `card-product`, `price` (strikethrough price + "SAVE xx%" badge), `judgeme-stars`, `quick-add-modal`, `facets`, `pagination`, `section-divider`, `adv-*-pN` fragments (pages split to stay under the 256 KB-per-Liquid-file limit)…
+- 46 templates: product (variants `deaf-band`, `doorbell`, `charger`, `gift-card`, `shipping-insurance`…), collection, cart, search, blog, 20 page templates (contact, instructions, order tracking, advertorials) and customer accounts; `builder-bare` layout without header/footer for the listicles.
+- Build-free JavaScript (`theme.js` exposing `RiseTheme.addToCart` via the AJAX API + Section Rendering API, `builder-runtime.js`, `section-product.js`…), full `settings_schema.json` (colors, typography, cart, upsells, popup).
+- Native quantity tiers (section blocks) + the list of automatic discounts to create, documented in `shopify-theme/README.md`.
 
 ## Stack
 
-Next.js 16 (App Router, export statique) · React 19 · TypeScript · CSS · Shopify Liquid · Online Store 2.0 (sections, blocs, templates JSON, Section Rendering API)
+Next.js 16 (App Router, static export) · React 19 · TypeScript · CSS · Shopify Liquid · Online Store 2.0 (sections, blocks, JSON templates, Section Rendering API)
 
-## Lancer en local
+## Run locally
 
 ```bash
 npm ci
 npm run dev
 ```
 
-Les médias (`public/cdn/`, `public/data/`) ne sont pas versionnés sur `main` pour alléger le dépôt : ils sont publiés avec le site sur la branche `gh-pages`.
+Media files (`public/cdn/`, `public/data/`) are not versioned on `main` to keep the repository light: they are published with the site on the `gh-pages` branch.
 
-## Notes sur la démo
+## Demo notes
 
-- Paiement désactivé : aucun achat n'est possible, aucun formulaire n'envoie de données.
-- La recherche fonctionne entièrement côté navigateur.
+- Checkout disabled: no purchase is possible and no form sends any data.
+- Search runs entirely in the browser.
 
 ---
 
-> Reproduction réalisée à des fins de portfolio ; ce n'est pas le site officiel de la marque. La marque, les textes et les images appartiennent à leurs propriétaires respectifs.
+> Rebuilt for portfolio purposes only; the brand and its content belong to their respective owners.
