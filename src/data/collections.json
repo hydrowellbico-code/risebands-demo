@@ -1,0 +1,75 @@
+[
+ {
+  "handle": "accessories",
+  "title": "Accessories",
+  "description": "",
+  "products": [
+   "rise-band-charger",
+   "bracelet",
+   "rise-bracelet-clasp"
+  ]
+ },
+ {
+  "handle": "exclude-from-aftersell",
+  "title": "Exclude from Aftersell",
+  "description": "",
+  "products": [
+   "shipping-insurance",
+   "deaf-band",
+   "rise-band-charger",
+   "rise-band",
+   "rise-band-white"
+  ]
+ },
+ {
+  "handle": "frontpage",
+  "title": "Home page",
+  "description": "",
+  "products": [
+   "deaf-band",
+   "rise-doorbell",
+   "rise-band-white",
+   "rise-band-charger",
+   "bracelet",
+   "rise-bracelet-clasp"
+  ]
+ },
+ {
+  "handle": "home-page-new-pdp",
+  "title": "Home page new pdp",
+  "description": "",
+  "products": [
+   "rise-doorbell"
+  ]
+ },
+ {
+  "handle": "homepage-desktop",
+  "title": "Homepage desktop",
+  "description": "",
+  "products": [
+   "rise-doorbell",
+   "rise-band-charger",
+   "bracelet",
+   "rise-bracelet-clasp"
+  ]
+ },
+ {
+  "handle": "rise-digital-gift-card",
+  "title": "RISE Digital Gift Card",
+  "description": "<p>Not sure what to get? Grab a digital gift card and let <em data-start=\"405\" data-end=\"411\">them</em> choose! Delivered instantly - no shipping delays, no stress, no sellouts. The perfect last-minute gift that always fits. Don’t wait… make gifting EASY today!</p>",
+  "products": [
+   "rise-digital-gift-card"
+  ]
+ },
+ {
+  "handle": "track-my-order-collection",
+  "title": "Track my order collection",
+  "description": "",
+  "products": [
+   "rise-band-charger",
+   "rise-band-white",
+   "bracelet",
+   "rise-bracelet-clasp"
+  ]
+ }
+]

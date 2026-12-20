@@ -1,0 +1,154 @@
+{%- assign sid = section.id -%}
+{%- style -%}
+  .section-{{ sid }}-padding {
+    padding-top: {{ section.settings.padding_top_mobile }}px;
+    padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-{{ sid }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+{%- endstyle -%}
+<div class="color-background-1 gradient no-js-hidden content-for-grouping animate-section">
+  <product-recommendations
+    class="related-products page-width section-{{ sid }}-padding isolate{% if recommendations.performed and recommendations.products_count > 0 %} product-recommendations--loaded{% endif %}"
+    data-rise-recommendations
+    data-url="{{ routes.product_recommendations_url }}?section_id={{ sid }}&product_id={{ product.id }}&limit={{ section.settings.products_to_show }}&intent=related"
+  >
+    {%- if recommendations.performed and recommendations.products_count > 0 -%}
+      {%- if section.settings.heading != blank -%}
+        <h2 class="related-products__heading inline-richtext {{ section.settings.heading_size }}">{{ section.settings.heading }}</h2>
+      {%- endif -%}
+      <ul class="grid product-grid grid--{{ section.settings.columns_desktop }}-col-desktop grid--2-col-tablet-down" role="list">
+        {%- for recommendation in recommendations.products -%}
+          <li class="grid__item">
+            {%- render 'card-product', card_product: recommendation, quick_add: section.settings.quick_add, show_secondary_image: true, section_id: sid -%}
+          </li>
+        {%- endfor -%}
+      </ul>
+    {%- endif -%}
+  </product-recommendations>
+</div>
+<script>
+  (function () {
+    var el = document.querySelector('#shopify-section-{{ sid }} [data-rise-recommendations]');
+    if (!el || el.classList.contains('product-recommendations--loaded') || !el.dataset.url || el.dataset.url.indexOf('product_id=&') !== -1) return;
+    fetch(el.dataset.url)
+      .then(function (r) { return r.text(); })
+      .then(function (text) {
+        var html = document.createElement('div');
+        html.innerHTML = text;
+        var fresh = html.querySelector('[data-rise-recommendations]');
+        if (fresh && fresh.innerHTML.trim().length) {
+          el.innerHTML = fresh.innerHTML;
+          el.classList.add('product-recommendations--loaded');
+        }
+      })
+      .catch(function () {});
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Related products",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "paragraph",
+      "content": "Products come from Shopify product recommendations (Search & Discovery app for manual picks)."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "You may also like"
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "label": "Heading size",
+      "options": [
+        { "value": "h1", "label": "Large" },
+        { "value": "h2", "label": "Medium" }
+      ],
+      "default": "h2"
+    },
+    {
+      "type": "range",
+      "id": "products_to_show",
+      "label": "Products to show",
+      "min": 2,
+      "max": 10,
+      "step": 1,
+      "default": 4
+    },
+    {
+      "type": "range",
+      "id": "columns_desktop",
+      "label": "Columns (desktop)",
+      "min": 2,
+      "max": 5,
+      "step": 1,
+      "default": 4
+    },
+    {
+      "type": "checkbox",
+      "id": "quick_add",
+      "label": "Quick add buttons",
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": "Section padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top padding (desktop)",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom padding (desktop)",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "default": 24
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "label": "Top padding (mobile)",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "default": 26
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "label": "Bottom padding (mobile)",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "default": 18
+    }
+  ],
+  "presets": [
+    {
+      "name": "Related products"
+    }
+  ]
+}
+{% endschema %}

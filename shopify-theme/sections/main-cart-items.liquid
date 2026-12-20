@@ -1,0 +1,181 @@
+<cart-items class="page-width listing-cart-section{% if cart == empty %} is-empty{% endif %}" data-cart-section="{{ section.id }}">
+  <div class="title-wrapper-with-link title-wrapper-with-link--spacing">
+    <h1 class="title title--primary">{{ 'sections.cart.title' | t }}</h1>
+    <a href="{{ section.settings.continue_url | default: routes.all_products_collection_url }}" class="underlined-link">{{ 'general.continue_shopping' | t }}</a>
+  </div>
+
+  <div class="cart__warnings">
+    <h1 class="cart__empty-text">{{ 'sections.cart.empty' | t }}</h1>
+    <a href="{{ section.settings.continue_url | default: routes.all_products_collection_url }}" class="button">{{ 'general.continue_shopping' | t }}</a>
+    {%- if shop.customer_accounts_enabled and customer == nil -%}
+      <h2 class="cart__login-title">{{ 'sections.cart.login.title' | t }}</h2>
+      <p class="cart__login-paragraph">{{ 'sections.cart.login.paragraph_html' | t: link: routes.account_login_url }}</p>
+    {%- endif -%}
+  </div>
+
+  <form action="{{ routes.cart_url }}" class="cart__contents critical-hidden" method="post" id="cart">
+    <div class="cart__items" id="main-cart-items">
+      <div class="js-contents">
+        {%- if cart != empty -%}
+          <table class="cart-items">
+            <caption class="visually-hidden">{{ 'sections.cart.title' | t }}</caption>
+            <thead>
+              <tr>
+                <th class="caption-with-letter-spacing" colspan="2" scope="col">{{ 'sections.cart.headings.product' | t }}</th>
+                <th class="medium-hide large-up-hide right caption-with-letter-spacing" colspan="1" scope="col">{{ 'sections.cart.headings.total' | t }}</th>
+                <th class="cart-items__heading--wide cart-items__heading--quantity small-hide caption-with-letter-spacing" colspan="1" scope="col">{{ 'sections.cart.headings.quantity' | t }}</th>
+                <th class="small-hide right caption-with-letter-spacing" colspan="1" scope="col">{{ 'sections.cart.headings.total' | t }}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {%- for item in cart.items -%}
+                {%- liquid
+                  assign discounted = false
+                  if item.original_price > item.final_price
+                    assign discounted = true
+                  endif
+                  assign row = item.index | plus: 1
+                -%}
+                {%- capture totals -%}
+                  <div class="cart-item__price-wrapper">
+                    {%- if item.original_line_price != item.final_line_price -%}
+                      <dl class="cart-item__discounted-prices">
+                        <dt class="visually-hidden">{{ 'products.product.price.regular_price' | t }}</dt>
+                        <dd><s class="cart-item__old-price price price--end">{{ item.original_line_price | money }}</s></dd>
+                        <dt class="visually-hidden">{{ 'products.product.price.sale_price' | t }}</dt>
+                        <dd class="price price--end">{{ item.final_line_price | money }}</dd>
+                      </dl>
+                    {%- else -%}
+                      <span class="price price--end">{{ item.original_line_price | money }}</span>
+                    {%- endif -%}
+                  </div>
+                {%- endcapture -%}
+                <tr class="cart-item" id="CartItem-{{ row }}">
+                  <td class="cart-item__media">
+                    {%- if item.image -%}
+                      <a href="{{ item.url }}" class="cart-item__link" aria-hidden="true" tabindex="-1"> </a>
+                      <img
+                        src="{{ item.image | image_url: width: 300 }}"
+                        class="cart-item__image"
+                        alt="{{ item.image.alt | escape }}"
+                        loading="lazy"
+                        width="150"
+                        height="{{ 150 | divided_by: item.image.aspect_ratio | ceil }}"
+                      >
+                    {%- endif -%}
+                  </td>
+                  <td class="cart-item__details">
+                    <a href="{{ item.url }}" class="cart-item__name h4 break">{{ item.product.title | escape }}</a>
+                    <div class="product-option">
+                      {%- if discounted -%}
+                        <div class="cart-item__discounted-prices">
+                          <s class="cart-item__old-price product-option">{{ item.original_price | money }}</s>
+                          <strong class="cart-item__final-price product-option">{{ item.final_price | money }}</strong>
+                        </div>
+                      {%- else -%}
+                        {{ item.original_price | money }}
+                      {%- endif -%}
+                    </div>
+                    {%- if item.product.has_only_default_variant == false or item.properties.size != 0 or item.selling_plan_allocation != nil -%}
+                      <dl>
+                        {%- unless item.product.has_only_default_variant -%}
+                          {%- for option in item.options_with_values -%}
+                            <div class="product-option">
+                              <dt>{{ option.name }}: </dt>
+                              <dd>{{ option.value }}</dd>
+                            </div>
+                          {%- endfor -%}
+                        {%- endunless -%}
+                        {%- for property in item.properties -%}
+                          {%- assign first_char = property.first | slice: 0 -%}
+                          {%- if property.last != blank and first_char != '_' -%}
+                            <div class="product-option">
+                              <dt>{{ property.first }}: </dt>
+                              <dd>{{ property.last }}</dd>
+                            </div>
+                          {%- endif -%}
+                        {%- endfor -%}
+                      </dl>
+                      {%- if item.selling_plan_allocation -%}
+                        <p class="product-option">{{ item.selling_plan_allocation.selling_plan.name }}</p>
+                      {%- endif -%}
+                    {%- endif -%}
+                    <ul class="discounts list-unstyled" role="list" aria-label="{{ 'sections.cart.discount' | t }}">
+                      {%- for discount in item.line_level_discount_allocations -%}
+                        <li class="discounts__discount">
+                          {% render 'icon', icon: 'discount' %}
+                          {{ discount.discount_application.title | escape }} (-{{ discount.amount | money }})
+                        </li>
+                      {%- else -%}
+                        {%- if item.properties._bundle != blank -%}
+                          <li class="discounts__discount">{% render 'icon', icon: 'discount' %}{{ item.properties._bundle | escape }}</li>
+                        {%- endif -%}
+                      {%- endfor -%}
+                    </ul>
+                  </td>
+                  <td class="cart-item__totals right medium-hide large-up-hide">
+                    {{ totals }}
+                  </td>
+                  <td class="cart-item__quantity">
+                    <div class="cart-item__quantity-wrapper">
+                      <label class="visually-hidden" for="Quantity-{{ row }}">{{ 'products.product.quantity.label' | t }}</label>
+                      <quantity-input class="quantity cart-quantity">
+                        <button class="quantity__button" name="minus" type="button" data-qty-step="-1" {% if item.quantity <= 1 %}disabled{% endif %}>
+                          <span class="visually-hidden">{{ 'products.product.quantity.decrease' | t: product: item.product.title | escape }}</span>
+                          {% render 'icon', icon: 'minus' %}
+                        </button>
+                        <input
+                          class="quantity__input"
+                          type="number"
+                          name="updates[]"
+                          value="{{ item.quantity }}"
+                          min="0"
+                          aria-label="{{ 'products.product.quantity.input_label' | t: product: item.product.title | escape }}"
+                          id="Quantity-{{ row }}"
+                          data-line-key="{{ item.key }}"
+                        >
+                        <button class="quantity__button" name="plus" type="button" data-qty-step="1">
+                          <span class="visually-hidden">{{ 'products.product.quantity.increase' | t: product: item.product.title | escape }}</span>
+                          {% render 'icon', icon: 'plus' %}
+                        </button>
+                      </quantity-input>
+                      <cart-remove-button id="Remove-{{ row }}">
+                        <a
+                          href="{{ item.url_to_remove }}"
+                          class="button button--tertiary"
+                          aria-label="{{ 'sections.cart.remove_title' | t: title: item.title | escape }}"
+                          data-line-remove="{{ item.key }}"
+                        >
+                          {% render 'icon', icon: 'remove' %}
+                        </a>
+                      </cart-remove-button>
+                    </div>
+                  </td>
+                  <td class="cart-item__totals right small-hide">
+                    {{ totals }}
+                  </td>
+                </tr>
+              {%- endfor -%}
+            </tbody>
+          </table>
+        {%- endif -%}
+      </div>
+    </div>
+    <p class="visually-hidden" id="cart-live-region-text" aria-live="polite" role="status"></p>
+  </form>
+</cart-items>
+
+{% schema %}
+{
+  "name": "Cart items",
+  "class": "section",
+  "settings": [
+    {
+      "type": "url",
+      "id": "continue_url",
+      "label": "Continue shopping link",
+      "info": "Defaults to /collections/all."
+    }
+  ]
+}
+{% endschema %}

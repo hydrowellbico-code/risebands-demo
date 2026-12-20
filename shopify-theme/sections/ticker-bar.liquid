@@ -1,0 +1,162 @@
+{%- comment -%}
+  Scrolling announcement ticker (AI ticker bar of the live store). The message list is repeated
+  4 times so the -50% marquee stays seamless at every width.
+{%- endcomment -%}
+{%- if section.blocks.size > 0 -%}
+  <style>
+    #shopify-section-{{ section.id }} .ai-ticker-bar {
+      --ticker-background: {% if section.settings.background_gradient != blank %}{{ section.settings.background_gradient }}{% else %}{{ section.settings.background }}{% endif %};
+      --ticker-color: {{ section.settings.text_color }};
+      --ticker-size: {{ section.settings.font_size }}px;
+      --ticker-padding: {{ section.settings.padding }}px;
+      --ticker-gap: {{ section.settings.gap }}px;
+      --ticker-duration: {{ section.settings.duration }}s;
+    }
+    {%- if section.settings.pause_on_hover %}
+    #shopify-section-{{ section.id }} .ai-ticker-bar:hover .ai-ticker-bar-wrapper { animation-play-state: paused; }
+    {%- endif %}
+    @media (prefers-reduced-motion: reduce) {
+      #shopify-section-{{ section.id }} .ai-ticker-bar-wrapper { animation: none; }
+    }
+  </style>
+  <ticker-bar class="ai-ticker-bar" role="region" aria-label="{{ 'sections.header.announcement' | t }}">
+    <div class="ai-ticker-bar-wrapper">
+      {%- for copy in (1..4) -%}
+        <div class="ai-ticker-bar-content"{% if copy > 1 %} aria-hidden="true"{% endif %}>
+          {%- for block in section.blocks -%}
+            <span class="ai-ticker-bar-message" {% if copy == 1 %}{{ block.shopify_attributes }}{% endif %}>
+              {%- if block.settings.link != blank -%}
+                <a href="{{ block.settings.link }}" style="color: inherit; text-decoration: none;"{% if copy > 1 %} tabindex="-1"{% endif %}>{{ block.settings.text | escape }}</a>
+              {%- else -%}
+                {{- block.settings.text | escape -}}
+              {%- endif -%}
+            </span>
+          {%- endfor -%}
+        </div>
+      {%- endfor -%}
+    </div>
+  </ticker-bar>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Ticker bar",
+  "tag": "div",
+  "class": "section-ticker-bar",
+  "max_blocks": 12,
+  "settings": [
+    {
+      "type": "color",
+      "id": "background",
+      "label": "Background",
+      "default": "#b46f31"
+    },
+    {
+      "type": "color_background",
+      "id": "background_gradient",
+      "label": "Background gradient",
+      "default": "linear-gradient(54deg, rgba(198, 131, 65, 1), rgba(111, 51, 9, 1) 100%)"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text",
+      "default": "#ffffff"
+    },
+    {
+      "type": "range",
+      "id": "font_size",
+      "label": "Font size",
+      "min": 10,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "default": 14
+    },
+    {
+      "type": "range",
+      "id": "padding",
+      "label": "Vertical padding",
+      "min": 0,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "default": 4
+    },
+    {
+      "type": "range",
+      "id": "gap",
+      "label": "Space between messages",
+      "min": 10,
+      "max": 150,
+      "step": 5,
+      "unit": "px",
+      "default": 50
+    },
+    {
+      "type": "range",
+      "id": "duration",
+      "label": "Scroll duration",
+      "info": "Seconds for one loop. Lower is faster.",
+      "min": 5,
+      "max": 60,
+      "step": 1,
+      "unit": "s",
+      "default": 20
+    },
+    {
+      "type": "checkbox",
+      "id": "pause_on_hover",
+      "label": "Pause on hover",
+      "default": false
+    }
+  ],
+  "blocks": [
+    {
+      "type": "message",
+      "name": "Message",
+      "settings": [
+        {
+          "type": "text",
+          "id": "text",
+          "label": "Text",
+          "default": "100-Night Risk-Free Trial"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Ticker bar",
+      "blocks": [
+        {
+          "type": "message",
+          "settings": {
+            "text": "Proudly Supporting Deaf Charities"
+          }
+        },
+        {
+          "type": "message",
+          "settings": {
+            "text": "100-Night Risk-Free Trial"
+          }
+        },
+        {
+          "type": "message",
+          "settings": {
+            "text": "50,267+ Deaf & HoH Customers"
+          }
+        }
+      ]
+    }
+  ],
+  "enabled_on": {
+    "groups": ["header"]
+  }
+}
+{% endschema %}

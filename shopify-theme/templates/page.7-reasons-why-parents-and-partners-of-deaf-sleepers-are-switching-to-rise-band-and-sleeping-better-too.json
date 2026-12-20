@@ -1,0 +1,13 @@
+{
+  "sections": {
+    "main": {
+      "type": "adv-7r-parents",
+      "settings": {
+        "product_handle": "deaf-band"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

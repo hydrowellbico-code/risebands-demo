@@ -1,0 +1,53 @@
+{
+  "type": "footer",
+  "name": "Footer group",
+  "sections": {
+    "wave_divider": {
+      "type": "section-divider",
+      "settings": {
+        "shape_color": "#13294b",
+        "top_padding": 0,
+        "bottom_padding": 0,
+        "flip": false,
+        "only_templates": "index"
+      }
+    },
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "email_signup": {
+          "type": "newsletter",
+          "settings": {
+            "heading": "Subscribe to our emails",
+            "text": "<p>Join 50,267+ Deaf & HoH customers. Tips, updates, and community stories, straight to your inbox.</p>",
+            "button_label": "Sign up",
+            "tags": "newsletter",
+            "desktop_width": 3
+          }
+        },
+        "quick_links": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Quick links",
+            "menu": "footer",
+            "desktop_width": 4
+          }
+        }
+      },
+      "block_order": ["email_signup", "quick_links"],
+      "settings": {
+        "background": "#13294b",
+        "text_color": "#ffffff",
+        "button_color": "#ffffff",
+        "button_text_color": "#121212",
+        "show_social": true,
+        "payment_enable": true,
+        "show_policy": false,
+        "margin_top": 0,
+        "padding_top": 32,
+        "padding_bottom": 20
+      }
+    }
+  },
+  "order": ["wave_divider", "footer"]
+}

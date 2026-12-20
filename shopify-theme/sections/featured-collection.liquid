@@ -1,0 +1,253 @@
+{%- liquid
+  assign sid = section.id
+  assign collection = section.settings.collection
+  assign limit = section.settings.products_to_show
+  assign exclude = section.settings.exclude_handles | remove: ' ' | split: ','
+-%}
+<style>
+  .featured-collection-{{ sid }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+  @media screen and (min-width: 750px) {
+    .featured-collection-{{ sid }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+  .featured-collection-{{ sid }}-padding .color-swatches-container { --swatch-size: 2.4rem; }
+  @media screen and (min-width: 750px) {
+    .featured-collection-{{ sid }}-padding .color-swatches-container { --swatch-size: 3.6rem; }
+  }
+</style>
+
+<div class="color-{{ section.settings.color_scheme }} isolate gradient content-for-grouping animate-section animate--shown always-display">
+  <div class="collection featured-collection-{{ sid }}-padding">
+    {%- if section.settings.title != blank -%}
+      <div class="collection__title animate-item animate-item--child index-0 title-wrapper title-wrapper--no-top-margin page-width">
+        <h2
+          class="title heading center {{ section.settings.heading_size }} title-with-highlight-1--color title-with-highlight-2--italic"
+          style="--hightlight-1--color: {{ settings.colors_highlight }}; --hightlight-1--underline-thickness: 2px; --hightlight-2--underline-thickness: 2px;"
+        >
+          {{ section.settings.title }}
+        </h2>
+        {%- if section.settings.description != blank -%}
+          <div class="collection__description rte center">{{ section.settings.description }}</div>
+        {%- endif -%}
+      </div>
+    {%- endif -%}
+
+    <div class="featured-collection-wrapper page-width{% if section.settings.mobile_slider %} mobile-full-page{% endif %}">
+      <div
+        class="product-grid contains-card contains-card--product"
+        style="--columns-desktop: {{ section.settings.columns_desktop }}; --columns-mobile: 2; --gap-desktop: 40px; --gap-mobile: 1.5rem; --right-padding-desktop: 0px; --left-padding-desktop: 0px; --side-padding-mobile: 15px;"
+      >
+        <div
+          class="splide splide--desktop-dots-under splide--mobile-dots-under splide--desktop-arrows-sides splide--desktop-arrows-outside splide--mobile-arrows-under splide--transparent-arrows splide--destroy-desktop {% if section.settings.mobile_slider %}listing-mobile-slider{% else %}splide--destroy-mobile{% endif %}"
+          data-slider
+        >
+          <div class="splide__track">
+            <ul class="splide__list" data-slider-list>
+              {%- if collection != blank -%}
+                {%- assign shown = 0 -%}
+                {%- for product in collection.products -%}
+                  {%- if exclude contains product.handle -%}{%- continue -%}{%- endif -%}
+                  {%- if shown >= limit -%}{%- break -%}{%- endif -%}
+                  {%- assign shown = shown | plus: 1 -%}
+                  <li class="splide__slide">
+                    <div
+                      class="splide__slide__container splide__slide__container--card slider__slide collection-list__item collection-list__item--no-media animate-item animate-item--child"
+                      style="--index: {{ shown }};"
+                      data-mobile-columns="2"
+                    >
+                      {% render 'card-product',
+                        card_product: product,
+                        quick_add: section.settings.quick_add,
+                        show_secondary_image: section.settings.show_secondary_image,
+                        section_id: sid
+                      %}
+                    </div>
+                  </li>
+                {%- endfor -%}
+              {%- else -%}
+                {%- for i in (1..limit) -%}
+                  <li class="splide__slide">
+                    <div class="splide__slide__container splide__slide__container--card slider__slide collection-list__item" data-mobile-columns="2">
+                      {% render 'card-product', card_product: blank %}
+                    </div>
+                  </li>
+                {%- endfor -%}
+              {%- endif -%}
+            </ul>
+          </div>
+          <div class="splide__dots-and-arrows">
+            <ul class="splide__pagination"></ul>
+            <div class="splide__arrows">
+              {%- if section.settings.mobile_slider -%}
+                <div class="listing-mobile-arrows small-up-hide">
+                  <button type="button" aria-label="{{ 'accessibility.previous_slide' | t }}" data-slider-step="-1" disabled>
+                    {% render 'icon', icon: 'caret', class: 'listing-arrow-prev' %}
+                  </button>
+                  <button type="button" aria-label="{{ 'accessibility.next_slide' | t }}" data-slider-step="1">
+                    {% render 'icon', icon: 'caret', class: 'listing-arrow-next' %}
+                  </button>
+                </div>
+              {%- endif -%}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    {%- if section.settings.show_view_all and collection != blank -%}
+      <div class="center collection__view-all animate-item animate-item--child index-2">
+        <a
+          href="{{ collection.url }}"
+          class="button"
+          aria-label="{{ 'sections.featured_collection.view_all_label' | t: collection_name: collection.title | escape }}"
+        >
+          {{- 'sections.featured_collection.view_all' | t -}}
+        </a>
+      </div>
+    {%- endif -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Featured collection",
+  "tag": "section",
+  "class": "section section-featured-collection",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "title",
+      "label": "Heading",
+      "default": "Everything you need"
+    },
+    {
+      "type": "richtext",
+      "id": "description",
+      "label": "Description"
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "label": "Heading size",
+      "options": [
+        {
+          "value": "h2",
+          "label": "Small"
+        },
+        {
+          "value": "h1",
+          "label": "Medium"
+        },
+        {
+          "value": "h0",
+          "label": "Large"
+        }
+      ],
+      "default": "h1"
+    },
+    {
+      "type": "collection",
+      "id": "collection",
+      "label": "Collection"
+    },
+    {
+      "type": "text",
+      "id": "exclude_handles",
+      "label": "Hide products (handles, comma separated)",
+      "default": "shipping-insurance"
+    },
+    {
+      "type": "range",
+      "id": "products_to_show",
+      "label": "Maximum products to show",
+      "min": 1,
+      "max": 12,
+      "step": 1,
+      "default": 3
+    },
+    {
+      "type": "range",
+      "id": "columns_desktop",
+      "label": "Columns on desktop",
+      "min": 1,
+      "max": 5,
+      "step": 1,
+      "default": 3
+    },
+    {
+      "type": "checkbox",
+      "id": "mobile_slider",
+      "label": "Swipe on mobile (2 per view + arrows)",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "quick_add",
+      "label": "Show quick add button",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "show_secondary_image",
+      "label": "Show second image on hover",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "show_view_all",
+      "label": "Show View all button",
+      "default": false
+    },
+    {
+      "type": "select",
+      "id": "color_scheme",
+      "label": "Color scheme",
+      "options": [
+        {
+          "value": "background-1",
+          "label": "Background 1"
+        },
+        {
+          "value": "background-2",
+          "label": "Background 2"
+        },
+        {
+          "value": "inverse",
+          "label": "Inverse"
+        }
+      ],
+      "default": "background-1"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top padding (mobile = 75%)",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom padding (mobile = 75%)",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 36
+    }
+  ],
+  "presets": [
+    {
+      "name": "Featured collection"
+    }
+  ]
+}
+{% endschema %}

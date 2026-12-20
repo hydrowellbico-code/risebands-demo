@@ -1,0 +1,422 @@
+{%- liquid
+  assign sid = section.id
+  assign bg = section.settings.background
+  assign fg = section.settings.text_color
+  assign btn = section.settings.button_color
+  assign btn_text = section.settings.button_text_color
+-%}
+<style>
+  .footer-{{ sid }} { margin-top: {{ section.settings.margin_top }}px; }
+  .footer-{{ sid }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+  @media screen and (min-width: 750px) {
+    .footer-{{ sid }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+  .footer-{{ sid }}.color-custom {
+    --color-background: {{ bg.red }}, {{ bg.green }}, {{ bg.blue }};
+    --gradient-background: {% if section.settings.background_gradient != blank %}{{ section.settings.background_gradient }}{% else %}{{ bg }}{% endif %};
+    --color-foreground: {{ fg.red }}, {{ fg.green }}, {{ fg.blue }};
+    --color-button: {{ btn.red }}, {{ btn.green }}, {{ btn.blue }};
+    --color-button-text: {{ btn_text.red }}, {{ btn_text.green }}, {{ btn_text.blue }};
+    --color-base-outline-button-labels: {{ fg.red }}, {{ fg.green }}, {{ fg.blue }};
+  }
+  .footer-{{ sid }} .footer-block__heading {
+    font-size: calc(var(--font-heading-scale) * 1.6rem);
+  }
+  @media screen and (min-width: 990px) {
+    .footer-{{ sid }} .footer-block__heading {
+      font-size: calc(var(--font-heading-scale) * 1.8rem);
+    }
+  }
+  .footer-{{ sid }} .footer-block--menu .link { font-size: 1.4rem; }
+</style>
+
+<footer class="footer footer-{{ sid }} color-custom gradient footer-{{ sid }}-padding">
+  {%- if section.blocks.size > 0 -%}
+    <div class="footer__content-top page-width">
+      <div class="footer__blocks-wrapper grid">
+        {%- for block in section.blocks -%}
+          {%- case block.type -%}
+            {%- when 'newsletter' -%}
+              <div
+                class="footer-block grid__item footer-block--desktop-{{ block.settings.desktop_width }} footer-block--mobile-2"
+                style="--index: {{ forloop.index0 }};"
+                {{ block.shopify_attributes }}
+              >
+                {%- if block.settings.heading != blank -%}
+                  <h2 class="footer-block__heading">{{ block.settings.heading | escape }}</h2>
+                {%- endif -%}
+                <div>
+                  {%- if block.settings.text != blank -%}
+                    <div class="footer-block__details-content footer-block__details-content-mb rte">{{ block.settings.text }}</div>
+                  {%- endif -%}
+                  {%- form 'customer', id: 'ContactFooter', class: 'footer__newsletter newsletter-form' -%}
+                    <input type="hidden" name="contact[tags]" value="{{ block.settings.tags | default: 'newsletter' | escape }}">
+                    <div class="newsletter-form__field-wrapper">
+                      <div class="field">
+                        <input
+                          id="NewsletterForm--{{ sid }}"
+                          type="email"
+                          name="contact[email]"
+                          class="field__input"
+                          value="{{ form.email }}"
+                          aria-required="true"
+                          autocorrect="off"
+                          autocapitalize="off"
+                          autocomplete="email"
+                          {% if form.errors %}
+                            autofocus
+                            aria-invalid="true"
+                            aria-describedby="ContactFooter-error"
+                          {% elsif form.posted_successfully? %}
+                            aria-describedby="ContactFooter-success"
+                          {% endif %}
+                          placeholder="{{ 'newsletter.label' | t }}"
+                          required
+                        >
+                        <label class="field__label" for="NewsletterForm--{{ sid }}">{{ 'newsletter.label' | t }}</label>
+                      </div>
+                    </div>
+                    {%- if form.errors -%}
+                      <small class="newsletter-form__message form__message" id="ContactFooter-error">
+                        {% render 'icon', icon: 'error' %}
+                        {{- form.errors.translated_fields.email | capitalize }} {{ form.errors.messages.email -}}
+                      </small>
+                    {%- endif -%}
+                    {%- if form.posted_successfully? -%}
+                      <h3 class="newsletter-form__message newsletter-form__message--success form__message" id="ContactFooter-success" tabindex="-1" autofocus>
+                        {% render 'icon', icon: 'success' %}
+                        {{- 'newsletter.success' | t }}
+                      </h3>
+                    {%- endif -%}
+                    <button
+                      type="submit"
+                      class="button newsletter__solid-btn button--full-width"
+                      name="commit"
+                      id="Subscribe"
+                      aria-label="{{ 'newsletter.button_label' | t }}"
+                    >
+                      {{ block.settings.button_label | escape }}
+                    </button>
+                  {%- endform -%}
+                </div>
+              </div>
+            {%- when 'link_list' -%}
+              <div
+                class="footer-block grid__item footer-block--menu footer-block--desktop-{{ block.settings.desktop_width }} footer-block--mobile-2"
+                style="--index: {{ forloop.index0 }};"
+                {{ block.shopify_attributes }}
+              >
+                {%- if block.settings.heading != blank -%}
+                  <h2 class="footer-block__heading">{{ block.settings.heading | escape }}</h2>
+                {%- endif -%}
+                {%- if block.settings.menu != blank -%}
+                  <ul class="footer-block__details-content list-unstyled">
+                    {%- for link in block.settings.menu.links -%}
+                      <li>
+                        <a
+                          href="{{ link.url }}"
+                          class="link link--text list-menu__item list-menu__item--link{% if link.active %} list-menu__item--active{% endif %}"
+                        >
+                          {{- link.title | escape -}}
+                        </a>
+                      </li>
+                    {%- endfor -%}
+                  </ul>
+                {%- endif -%}
+              </div>
+            {%- when 'text' -%}
+              <div
+                class="footer-block grid__item footer-block--desktop-{{ block.settings.desktop_width }} footer-block--mobile-2"
+                style="--index: {{ forloop.index0 }};"
+                {{ block.shopify_attributes }}
+              >
+                {%- if block.settings.heading != blank -%}
+                  <h2 class="footer-block__heading">{{ block.settings.heading | escape }}</h2>
+                {%- endif -%}
+                <div class="footer-block__details-content rte">{{ block.settings.text }}</div>
+              </div>
+          {%- endcase -%}
+        {%- endfor -%}
+      </div>
+      <div class="footer-block--newsletter">
+        {%- if section.settings.show_social -%}
+          {%- liquid
+            assign socials = 'facebook,instagram,tiktok,youtube' | split: ','
+          -%}
+          <ul class="footer__list-social list-unstyled list-social" role="list">
+            {%- for name in socials -%}
+              {%- assign key = 'social_' | append: name | append: '_link' -%}
+              {%- if settings[key] != blank -%}
+                <li class="list-social__item">
+                  <a href="{{ settings[key] }}" class="link list-social__link" target="_blank" rel="noopener">
+                    {% render 'icon', icon: name %}
+                    <span class="visually-hidden">
+                      {%- case name -%}
+                        {%- when 'facebook' -%}{{ 'general.social.links.facebook' | t }}
+                        {%- when 'instagram' -%}{{ 'general.social.links.instagram' | t }}
+                        {%- when 'tiktok' -%}{{ 'general.social.links.tiktok' | t }}
+                        {%- when 'youtube' -%}{{ 'general.social.links.youtube' | t }}
+                      {%- endcase -%}
+                    </span>
+                  </a>
+                </li>
+              {%- endif -%}
+            {%- endfor -%}
+          </ul>
+        {%- endif -%}
+      </div>
+    </div>
+  {%- endif -%}
+
+  <div class="footer__content-bottom" style="--index: {{ section.blocks.size }};">
+    <div class="footer__content-bottom-wrapper page-width">
+      <div class="footer__column footer__localization isolate"></div>
+      <div class="footer__column footer__column--info">
+        {%- if section.settings.payment_enable -%}
+          <div class="footer__payment">
+            <span class="visually-hidden">{{ 'sections.footer.payment' | t }}</span>
+            <ul class="list list-payment" role="list">
+              {%- for type in shop.enabled_payment_types -%}
+                <li class="list-payment__item">
+                  {{ type | payment_type_svg_tag: class: 'icon icon--full-color' }}
+                </li>
+              {%- endfor -%}
+            </ul>
+          </div>
+        {%- endif -%}
+      </div>
+    </div>
+    <div class="footer__content-bottom-wrapper page-width">
+      <div class="footer__copyright caption">
+        <small class="copyright__content">
+          &copy; {{ 'now' | date: '%Y' }}, {{ shop.name | link_to: routes.root_url }}
+          {%- if section.settings.copyright_text != blank %} {{ section.settings.copyright_text }}{% endif -%}
+        </small>
+        {%- if section.settings.show_policy -%}
+          <ul class="policies list-unstyled">
+            {%- for policy in shop.policies -%}
+              {%- if policy != blank -%}
+                <li><small class="copyright__content"><a href="{{ policy.url }}">{{ policy.title | escape }}</a></small></li>
+              {%- endif -%}
+            {%- endfor -%}
+          </ul>
+        {%- endif -%}
+      </div>
+    </div>
+  </div>
+</footer>
+
+{% schema %}
+{
+  "name": "Footer",
+  "max_blocks": 6,
+  "settings": [
+    {
+      "type": "color",
+      "id": "background",
+      "label": "Background",
+      "default": "#13294b"
+    },
+    {
+      "type": "color_background",
+      "id": "background_gradient",
+      "label": "Background gradient"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "button_color",
+      "label": "Button",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "button_text_color",
+      "label": "Button label",
+      "default": "#121212"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_social",
+      "label": "Show social media icons",
+      "info": "Accounts are set in Theme settings > Social media.",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "payment_enable",
+      "label": "Show payment icons",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_policy",
+      "label": "Show policy links",
+      "default": false
+    },
+    {
+      "type": "inline_richtext",
+      "id": "copyright_text",
+      "label": "Text after the copyright"
+    },
+    {
+      "type": "header",
+      "content": "Spacing"
+    },
+    {
+      "type": "range",
+      "id": "margin_top",
+      "label": "Top margin",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top padding",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom padding",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 20
+    }
+  ],
+  "blocks": [
+    {
+      "type": "newsletter",
+      "name": "Email signup",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading",
+          "default": "Subscribe to our emails"
+        },
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "Text",
+          "default": "<p>Join 50,267+ Deaf & HoH customers. Tips, updates, and community stories, straight to your inbox.</p>"
+        },
+        {
+          "type": "text",
+          "id": "button_label",
+          "label": "Button label",
+          "default": "Sign up"
+        },
+        {
+          "type": "text",
+          "id": "tags",
+          "label": "Customer tags",
+          "default": "newsletter",
+          "info": "Added to the customer created in Shopify > Customers."
+        },
+        {
+          "type": "range",
+          "id": "desktop_width",
+          "label": "Desktop width (of 12 columns)",
+          "min": 2,
+          "max": 12,
+          "step": 1,
+          "default": 3
+        }
+      ]
+    },
+    {
+      "type": "link_list",
+      "name": "Menu",
+      "settings": [
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading",
+          "default": "Quick links"
+        },
+        {
+          "type": "link_list",
+          "id": "menu",
+          "label": "Menu",
+          "default": "footer"
+        },
+        {
+          "type": "range",
+          "id": "desktop_width",
+          "label": "Desktop width (of 12 columns)",
+          "min": 2,
+          "max": 12,
+          "step": 1,
+          "default": 4
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "name": "Text",
+      "settings": [
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading",
+          "default": "About RISE"
+        },
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "Text",
+          "default": "<p>Silent vibrating alarms for Deaf & Hard of Hearing people and deep sleepers.</p>"
+        },
+        {
+          "type": "range",
+          "id": "desktop_width",
+          "label": "Desktop width (of 12 columns)",
+          "min": 2,
+          "max": 12,
+          "step": 1,
+          "default": 3
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Footer",
+      "blocks": [
+        {
+          "type": "newsletter"
+        },
+        {
+          "type": "link_list"
+        }
+      ]
+    }
+  ],
+  "enabled_on": {
+    "groups": ["footer"]
+  }
+}
+{% endschema %}

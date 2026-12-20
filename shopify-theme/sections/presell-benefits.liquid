@@ -1,0 +1,246 @@
+{%- assign sid = section.id -%}
+{%- style -%}
+  .section-{{ sid }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round }}px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-{{ sid }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+  #PresellBenefits-{{ sid }} .presell-benefits__header {
+    text-align: center;
+    margin-bottom: 24px;
+  }
+  #PresellBenefits-{{ sid }} .presell-benefits__header h2 {
+    margin: 0 0 12px;
+  }
+  #PresellBenefits-{{ sid }} .presell-benefits__intro {
+    margin: 0 auto;
+    max-width: 62rem;
+  }
+  #PresellBenefits-{{ sid }} .presell-benefits__intro,
+  #PresellBenefits-{{ sid }} .presell-benefits__intro p {
+    line-height: 1.4;
+  }
+  #PresellBenefits-{{ sid }} .presell-benefits__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px 24px;
+  }
+  #PresellBenefits-{{ sid }} .presell-benefits__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 16px;
+  }
+  #PresellBenefits-{{ sid }} .presell-benefits__icon {
+    width: 56px;
+    height: 56px;
+  }
+  #PresellBenefits-{{ sid }} .presell-benefits__icon img,
+  #PresellBenefits-{{ sid }} .presell-benefits__icon svg {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+  #PresellBenefits-{{ sid }} .presell-benefits__icon-symbol {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 56px;
+    font-size: 56px;
+    line-height: 1;
+  }
+  #PresellBenefits-{{ sid }} .presell-benefits__icon-symbol .material-symbols-outlined {
+    font-size: 56px !important;
+    line-height: 1;
+  }
+  #PresellBenefits-{{ sid }} .presell-benefits__title {
+    margin: 0;
+    font-size: 1.4rem;
+  }
+  #PresellBenefits-{{ sid }} .presell-benefits__title:empty {
+    display: none;
+  }
+  #PresellBenefits-{{ sid }} .presell-benefits__item .rte,
+  #PresellBenefits-{{ sid }} .presell-benefits__item .rte p {
+    font-size: 16px;
+    line-height: 1.1;
+  }
+  @media screen and (min-width: 750px) {
+    #PresellBenefits-{{ sid }} .presell-benefits__grid {
+      grid-template-columns: repeat({{ section.settings.columns_desktop }}, 1fr);
+    }
+    #PresellBenefits-{{ sid }} .presell-benefits__title {
+      font-size: 1.6rem;
+    }
+  }
+{%- endstyle -%}
+<div id="PresellBenefits-{{ sid }}" class="{{ section.settings.color_scheme }} gradient section-{{ sid }}-padding">
+  <div class="page-width">
+    {%- if section.settings.show_line -%}
+      <div aria-hidden="true" style="display: block; width: 300px; max-width: 80%; height: 2px; border-radius: 2px; margin: 0 auto 24px; background: {{ section.settings.line_color }};"></div>
+    {%- endif -%}
+    <div class="presell-benefits__header">
+      {%- if section.settings.heading != blank -%}
+        <h2 class="h1">{{ section.settings.heading }}</h2>
+      {%- endif -%}
+      {%- if section.settings.intro != blank -%}
+        <div class="presell-benefits__intro rte">{{ section.settings.intro }}</div>
+      {%- endif -%}
+    </div>
+    <ul class="presell-benefits__grid list-unstyled" role="list">
+      {%- for block in section.blocks -%}
+        <li class="presell-benefits__item" {{ block.shopify_attributes }}>
+          {%- if block.settings.image != blank -%}
+            <div class="presell-benefits__icon">
+              {{ block.settings.image | image_url: width: 160 | image_tag: loading: 'lazy', width: 160, height: 160, alt: '' }}
+            </div>
+          {%- elsif block.settings.icon != blank -%}
+            <div class="presell-benefits__icon-symbol" aria-hidden="true">
+              <span class="material-icon material-symbols-outlined">{{ block.settings.icon }}</span>
+            </div>
+          {%- endif -%}
+          <h3 class="presell-benefits__title h5">{{ block.settings.title }}</h3>
+          <div class="rte">{{ block.settings.text }}</div>
+        </li>
+      {%- endfor -%}
+    </ul>
+    {%- if section.settings.button_label != blank -%}
+      <div class="presell-benefits__cta" style="text-align: center; margin-top: 2.4rem;">
+        <a href="{{ section.settings.button_link | default: '#offer' }}" class="button">{{ section.settings.button_label | escape }}</a>
+      </div>
+    {%- endif -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Presell benefits",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "show_line",
+      "label": "Show the line above",
+      "default": true
+    },
+    {
+      "type": "color",
+      "id": "line_color",
+      "label": "Line color",
+      "default": "#b46f31"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "From Your Hand To Waking Up On His Own"
+    },
+    {
+      "type": "richtext",
+      "id": "intro",
+      "label": "Intro"
+    },
+    {
+      "type": "range",
+      "id": "columns_desktop",
+      "label": "Columns (desktop)",
+      "min": 2,
+      "max": 6,
+      "step": 1,
+      "default": 4
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button label",
+      "default": "➜ Give Them Independence"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button link",
+      "info": "Leave blank to scroll to #offer."
+    },
+    {
+      "type": "select",
+      "id": "color_scheme",
+      "label": "Color scheme",
+      "options": [
+        { "value": "color-background-1", "label": "Background 1" },
+        { "value": "color-background-2", "label": "Background 2" },
+        { "value": "color-inverse", "label": "Inverse" }
+      ],
+      "default": "color-background-1"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top padding",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom padding",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 32
+    }
+  ],
+  "blocks": [
+    {
+      "type": "benefit",
+      "name": "Benefit",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Icon image",
+          "info": "Original SVGs: mute-button, high-quality, increase, goals."
+        },
+        {
+          "type": "text",
+          "id": "icon",
+          "label": "Fallback icon (Material Symbols name)",
+          "default": "check_circle"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        },
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "Text",
+          "default": "<p>Completely Silent</p>"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Presell benefits",
+      "blocks": [
+        { "type": "benefit" },
+        { "type": "benefit" },
+        { "type": "benefit" },
+        { "type": "benefit" }
+      ]
+    }
+  ]
+}
+{% endschema %}

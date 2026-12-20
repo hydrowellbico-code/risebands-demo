@@ -1,0 +1,33 @@
+{{ 'customer.css' | asset_url | stylesheet_tag }}
+<div class="ca-login">
+  <a class="ca-login__logo" href="{{ routes.root_url }}" aria-label="{{ shop.name | escape }}">
+    <img src="{{ 'rise-login-logo.jpg' | asset_url }}" alt="{{ shop.name | escape }}" width="190" height="48">
+  </a>
+  <div class="ca-login__card">
+    <h1 class="ca-login__title">{{ 'customer.activate_account.title' | t }}</h1>
+    <p class="ca-login__subtitle">{{ 'customer.activate_account.subtext' | t }}</p>
+    {%- form 'activate_customer_password' -%}
+      {%- if form.errors -%}
+        <div class="ca-login__message ca-login__message--error" role="alert">{{ form.errors | default_errors }}</div>
+      {%- endif -%}
+      <div class="ca-login__field">
+        <input type="password" name="customer[password]" id="CustomerPassword" autocomplete="new-password" placeholder="{{ 'customer.activate_account.password' | t }}" required>
+        <label for="CustomerPassword">{{ 'customer.activate_account.password' | t }}</label>
+      </div>
+      <div class="ca-login__field">
+        <input type="password" name="customer[password_confirmation]" id="CustomerPasswordConfirmation" autocomplete="new-password" placeholder="{{ 'customer.activate_account.password_confirm' | t }}" required>
+        <label for="CustomerPasswordConfirmation">{{ 'customer.activate_account.password_confirm' | t }}</label>
+      </div>
+      <button type="submit" class="ca-login__button">{{ 'customer.activate_account.submit' | t }}</button>
+      <button type="submit" name="decline" class="ca-login__button ca-login__button--secondary">{{ 'customer.activate_account.cancel' | t }}</button>
+    {%- endform -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Activate account",
+  "class": "section",
+  "settings": []
+}
+{% endschema %}

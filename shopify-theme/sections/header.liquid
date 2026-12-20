@@ -1,0 +1,358 @@
+{%- liquid
+  assign menu = section.settings.menu
+  assign is_home = false
+  if request.page_type == 'index'
+    assign is_home = true
+  endif
+  assign logo_ratio = 0.30305755395683455
+  if settings.logo != blank
+    assign logo_ratio = 1 | divided_by: settings.logo.aspect_ratio
+  endif
+  assign logo_ratio_percent = logo_ratio | times: 100
+-%}
+<style>
+  #shopify-section-{{ section.id }} .header {
+    padding-top: {{ section.settings.padding_top | times: 0.5 | round }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.5 | round }}px;
+  }
+  @media screen and (min-width: 990px) {
+    #shopify-section-{{ section.id }} .header {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+</style>
+
+<sticky-header
+  data-sticky-type="{{ section.settings.sticky_header_type }}"
+  class="header-wrapper color-{{ section.settings.color_scheme }} gradient{% if section.settings.show_line_separator %} header-wrapper--border-bottom{% endif %}"
+>
+  <header
+    class="header header--middle-left position-left header--mobile-center page-width{% if menu != blank %} header--has-menu{% endif %}"
+    style="--icons-thickness: 1.5px;"
+  >
+    {%- if menu != blank -%}
+      <header-drawer data-breakpoint="tablet" data-desktop-type="dropdown">
+        <details id="Details-menu-drawer-container" class="menu-drawer-container">
+          <summary
+            class="header__icon header__icon--menu header__icon--summary link focus-inset"
+            aria-label="{{ 'sections.header.menu' | t }}"
+            aria-expanded="false"
+          >
+            <span>
+              {% render 'icon', icon: 'hamburger' %}
+              {% render 'icon', icon: 'close' %}
+            </span>
+          </summary>
+          <div id="menu-drawer" class="gradient menu-drawer motion-reduce is-body-scroll" tabindex="-1">
+            <div class="menu-drawer__container">
+              <div id="HeaderDrawer_Header" class="header-drawer-v2__header menu-drawer__title-and-close-btn color-{{ section.settings.color_scheme }} gradient">
+                <div class="header-drawer__header__text">
+                  <span class="menu-drawer__title font-headings">{{ section.settings.drawer_title | default: menu.title }}</span>
+                </div>
+                <button
+                  type="button"
+                  class="menu-drawer__close-btn menu-drawer__close-menu-btn header__icon header__icon--menu header__icon--summary link focus-inset flex-center"
+                  aria-label="{{ 'accessibility.close' | t }}"
+                  data-drawer-close
+                >
+                  {% render 'icon', icon: 'x-close' %}
+                </button>
+              </div>
+              <div id="HeaderDrawer_Body" class="header-drawer-v2__body block-margins color-{{ section.settings.color_scheme }} gradient">
+                <nav class="menu-drawer__navigation">
+                  <ul class="menu-drawer__menu menu-drawer__menu--slide has-submenu list-menu" role="list">
+                    {%- for link in menu.links -%}
+                      <li>
+                        <a
+                          href="{{ link.url }}"
+                          class="menu-drawer__menu-item list-menu__item link link--text focus-inset{% if link.current %} menu-drawer__menu-item--active{% endif %}"
+                          {% if link.current %}aria-current="page"{% endif %}
+                        >
+                          {{- link.title | escape -}}
+                        </a>
+                        {%- if link.links != blank -%}
+                          <ul class="list-menu menu-drawer__submenu-list" role="list" style="padding-left: 1.6rem;">
+                            {%- for childlink in link.links -%}
+                              <li>
+                                <a
+                                  href="{{ childlink.url }}"
+                                  class="menu-drawer__menu-item list-menu__item link link--text focus-inset{% if childlink.current %} menu-drawer__menu-item--active{% endif %}"
+                                  {% if childlink.current %}aria-current="page"{% endif %}
+                                >
+                                  {{- childlink.title | escape -}}
+                                </a>
+                              </li>
+                            {%- endfor -%}
+                          </ul>
+                        {%- endif -%}
+                      </li>
+                    {%- endfor -%}
+                  </ul>
+                </nav>
+              </div>
+            </div>
+          </div>
+        </details>
+      </header-drawer>
+    {%- endif -%}
+
+    {%- capture logo_markup -%}
+      <a
+        href="{{ routes.root_url }}"
+        class="header__heading-link link link--text focus-inset media media--transparent ratio"
+        style="--ratio-percent: {{ logo_ratio_percent }}%;"
+      >
+        {%- if settings.logo != blank -%}
+          {%- liquid
+            assign logo_alt = settings.logo.alt | default: shop.name | escape
+            assign logo_height = settings.logo_width | times: logo_ratio | round
+          -%}
+          {{
+            settings.logo
+            | image_url: width: 600
+            | image_tag:
+              class: 'header__heading-logo header__heading-logo--main header__heading-logo--main-desktop',
+              widths: '100, 150, 200, 300, 400, 600',
+              height: logo_height,
+              width: settings.logo_width,
+              alt: logo_alt
+          }}
+        {%- else -%}
+          <img
+            src="{{ 'rise-logo.png' | asset_url }}"
+            alt="{{ shop.name | escape }}"
+            width="{{ settings.logo_width }}"
+            height="{{ settings.logo_width | times: logo_ratio | round }}"
+            class="header__heading-logo header__heading-logo--main header__heading-logo--main-desktop"
+          >
+        {%- endif -%}
+      </a>
+    {%- endcapture -%}
+    {%- if is_home -%}
+      <h1 class="header__heading">{{ logo_markup }}</h1>
+    {%- else -%}
+      {{ logo_markup }}
+    {%- endif -%}
+
+    {%- if menu != blank -%}
+      <nav class="header__inline-menu">
+        <ul class="list-menu list-menu--inline" role="list">
+          {%- for link in menu.links -%}
+            <li>
+              {%- if link.links != blank -%}
+                <details class="header__submenu-details">
+                  <summary class="header__menu-item header__menu-item--main list-menu__item link focus-inset">
+                    <span{% if link.child_active %} class="header__active-menu-item-v2 color-accent-1"{% endif %}>{{ link.title | escape }}</span>
+                    {% render 'icon', icon: 'caret' %}
+                  </summary>
+                  <ul class="header__submenu list-menu list-menu--disclosure gradient caption-large motion-reduce global-settings-popup" role="list" tabindex="-1">
+                    {%- for childlink in link.links -%}
+                      <li>
+                        <a
+                          href="{{ childlink.url }}"
+                          class="header__menu-item list-menu__item link link--text focus-inset caption-large"
+                          {% if childlink.current %}aria-current="page"{% endif %}
+                        >
+                          {{- childlink.title | escape -}}
+                        </a>
+                      </li>
+                    {%- endfor -%}
+                  </ul>
+                </details>
+              {%- else -%}
+                <a
+                  href="{{ link.url }}"
+                  class="header__menu-item header__menu-item--main list-menu__item link link--text focus-inset"
+                  {% if link.current %}aria-current="page"{% endif %}
+                >
+                  {%- if link.current -%}
+                    <span class="header__active-menu-item-v2 color-accent-1">{{ link.title | escape }}</span>
+                  {%- else -%}
+                    <span>{{ link.title | escape }}</span>
+                  {%- endif -%}
+                </a>
+              {%- endif -%}
+            </li>
+          {%- endfor -%}
+        </ul>
+      </nav>
+    {%- endif -%}
+
+    <div class="header__icons">
+      {%- if section.settings.show_search -%}
+        <details-modal class="header__search">
+          <details>
+            <summary
+              class="header__icon header__icon--search header__icon--summary link focus-inset modal__toggle"
+              aria-haspopup="dialog"
+              aria-label="{{ 'general.search.search' | t }}"
+            >
+              <span>
+                {% render 'icon', icon: 'search-thin', class: 'modal__toggle-open' %}
+                {% render 'icon', icon: 'close', class: 'modal__toggle-close' %}
+              </span>
+            </summary>
+            <div class="search-modal modal__content gradient" role="dialog" aria-modal="true" aria-label="{{ 'general.search.search' | t }}">
+              <div class="modal-overlay"></div>
+              <div class="search-modal__content search-modal__content--right search-modal__content-bottom" tabindex="-1">
+                <form action="{{ routes.search_url }}" method="get" role="search" class="search search-modal__form search-modal__form--border-light search-modal__form--polyfill">
+                  <div class="field">
+                    <input
+                      class="search__input field__input"
+                      id="Search-In-Modal"
+                      type="search"
+                      name="q"
+                      value="{{ search.terms | escape }}"
+                      placeholder="{{ 'general.search.search' | t }}"
+                      autocorrect="off"
+                      autocomplete="off"
+                      autocapitalize="off"
+                      spellcheck="false"
+                    >
+                    <label class="field__label" for="Search-In-Modal">{{ 'general.search.search' | t }}</label>
+                    <input type="hidden" name="options[prefix]" value="last">
+                    <button class="search__button field__button" aria-label="{{ 'general.search.search' | t }}">
+                      {% render 'icon', icon: 'search' %}
+                    </button>
+                  </div>
+                </form>
+                <button type="button" class="search-modal__close-button modal__close-button link link--text focus-inset" aria-label="{{ 'accessibility.close' | t }}" data-modal-close>
+                  {% render 'icon', icon: 'close' %}
+                </button>
+              </div>
+            </div>
+          </details>
+        </details-modal>
+      {%- endif -%}
+
+      {%- if shop.customer_accounts_enabled and section.settings.show_account -%}
+        <a href="{% if customer %}{{ routes.account_url }}{% else %}{{ routes.account_login_url }}{% endif %}" class="header__icon header__icon--account link focus-inset small-hide">
+          {% render 'icon', icon: 'account' %}
+          <span class="visually-hidden">
+            {%- if customer -%}{{ 'customer.account_fallback' | t }}{%- else -%}{{ 'customer.log_in' | t }}{%- endif -%}
+          </span>
+        </a>
+      {%- endif -%}
+
+      <a href="{{ routes.cart_url }}" class="header__icon header__icon--cart link focus-inset" id="cart-icon-bubble" data-cart-icon-bubble data-cart-drawer-open>
+        {% render 'cart-icon-bubble' %}
+      </a>
+    </div>
+  </header>
+</sticky-header>
+
+{% schema %}
+{
+  "name": "Header",
+  "class": "section-header",
+  "settings": [
+    {
+      "type": "link_list",
+      "id": "menu",
+      "label": "Menu",
+      "default": "main-menu",
+      "info": "Used by the desktop bar and the mobile drawer. One level of dropdown is supported."
+    },
+    {
+      "type": "text",
+      "id": "drawer_title",
+      "label": "Mobile drawer title",
+      "default": "Menu"
+    },
+    {
+      "type": "select",
+      "id": "sticky_header_type",
+      "label": "Sticky header",
+      "options": [
+        {
+          "value": "none",
+          "label": "None"
+        },
+        {
+          "value": "on-scroll-up",
+          "label": "On scroll up"
+        },
+        {
+          "value": "always",
+          "label": "Always"
+        }
+      ],
+      "default": "on-scroll-up"
+    },
+    {
+      "type": "select",
+      "id": "color_scheme",
+      "label": "Color scheme",
+      "options": [
+        {
+          "value": "background-1",
+          "label": "Background 1"
+        },
+        {
+          "value": "background-2",
+          "label": "Background 2"
+        },
+        {
+          "value": "inverse",
+          "label": "Inverse"
+        },
+        {
+          "value": "accent-1",
+          "label": "Accent 1"
+        },
+        {
+          "value": "accent-2",
+          "label": "Accent 2"
+        }
+      ],
+      "default": "background-1"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_line_separator",
+      "label": "Show separator line",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_search",
+      "label": "Show search icon",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_account",
+      "label": "Show account icon",
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": "Padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top padding (desktop, mobile = half)",
+      "min": 0,
+      "max": 36,
+      "step": 2,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom padding (desktop, mobile = half)",
+      "min": 0,
+      "max": 36,
+      "step": 2,
+      "unit": "px",
+      "default": 16
+    }
+  ],
+  "enabled_on": {
+    "groups": ["header"]
+  }
+}
+{% endschema %}

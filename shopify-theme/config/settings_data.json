@@ -1,0 +1,198 @@
+{
+  "current": {
+    "logo_width": 100,
+    "logo_width_mobile": 80,
+    "colors_text": "#13294b",
+    "colors_background_1": "#f9f9f9",
+    "colors_background_2": "#fdf6f0",
+    "colors_solid_button_labels": "#ffffff",
+    "colors_outline_button_labels": "#13294b",
+    "colors_accent_1": "#b46f31",
+    "colors_accent_2": "#1d1d1d",
+    "gradient_accent_2": "linear-gradient(54deg, rgba(228, 170, 69, 1) 15%, rgba(228, 198, 77, 1) 100%)",
+    "colors_highlight": "#6d388b",
+    "price_color": "#13294b",
+    "divider_wave_color": "#13294b",
+    "type_header_font": "inter_n4",
+    "heading_scale": 120,
+    "type_body_font": "muli_n4",
+    "body_scale": 100,
+    "material_symbols": true,
+    "page_width": 1400,
+    "media_radius": 12,
+    "buttons_radius": 6,
+    "buttons_border_thickness": 2,
+    "inputs_radius": 6,
+    "variant_pills_radius": 40,
+    "card_corner_radius": 12,
+    "card_shadow_opacity": 10,
+    "badge_corner_radius": 6,
+    "cart_type": "drawer",
+    "reviews_default_rating": "4.72",
+    "reviews_default_count": "1628",
+    "promo_popup_enable": true,
+    "sections": {
+      "cart-drawer": {
+        "type": "cart-drawer",
+        "blocks": {
+          "upsell_charger": {
+            "type": "upsell",
+            "settings": {
+              "product": "rise-band-charger",
+              "title": "Frequently Bought Together:",
+              "button_label": "Add",
+              "style": "light",
+              "background": "#f2f2f2"
+            }
+          },
+          "upsell_white": {
+            "type": "upsell",
+            "settings": {
+              "product": "rise-band-white",
+              "title": "Limited Edition:",
+              "button_label": "Add",
+              "style": "dark",
+              "background": "#1d1d1d"
+            }
+          }
+        },
+        "block_order": [
+          "upsell_charger",
+          "upsell_white"
+        ],
+        "settings": {
+          "heading": "Cart • [count] items",
+          "show_timer": true,
+          "timer_text": "Cart reserved for",
+          "timer_minutes": 5,
+          "timer_color_scheme": "accent-2",
+          "show_insurance": true,
+          "insurance_product": "shipping-insurance",
+          "insurance_default_on": true,
+          "insurance_title": "Shipping Insurance",
+          "insurance_text": "Full coverage on lost, stolen or damaged packages.",
+          "checkout_label": "CHECKOUT",
+          "show_savings": false,
+          "show_payment_icons": true,
+          "button_label_color": "#ffffff",
+          "image_radius": 6
+        }
+      },
+      "promo-popup": {
+        "type": "promo-popup",
+        "blocks": {
+          "answer_deaf": {
+            "type": "answer",
+            "settings": {
+              "label": "🧏 I’m deaf / hard of hearing",
+              "tag": "quiz-deaf-hoh"
+            }
+          },
+          "answer_aids": {
+            "type": "answer",
+            "settings": {
+              "label": "🦻 I use hearing aids / CI",
+              "tag": "quiz-hearing-aids"
+            }
+          },
+          "answer_sleeper": {
+            "type": "answer",
+            "settings": {
+              "label": "😴 I’m a heavy sleeper",
+              "tag": "quiz-heavy-sleeper"
+            }
+          },
+          "answer_adhd": {
+            "type": "answer",
+            "settings": {
+              "label": "⚡ I have ADHD",
+              "tag": "quiz-adhd"
+            }
+          },
+          "answer_gift": {
+            "type": "answer",
+            "settings": {
+              "label": "🎁 Shopping for a gift",
+              "tag": "quiz-gift"
+            }
+          }
+        },
+        "block_order": [
+          "answer_deaf",
+          "answer_aids",
+          "answer_sleeper",
+          "answer_adhd",
+          "answer_gift"
+        ],
+        "settings": {
+          "enable": true,
+          "delay": 5,
+          "hide_for_customers": false,
+          "pre_title": "You've Got A",
+          "title": "Mystery Discount",
+          "question": "Which sounds like you?",
+          "skip_label": "✕ No thanks, I’d rather not say",
+          "skip_tag": "quiz-skipped",
+          "email_text": "Enter your email and we'll send your mystery offer straight to your inbox.",
+          "email_placeholder": "Your email address",
+          "submit_label": "claim now",
+          "tags": "newsletter, mystery-discount",
+          "success_title": "Check your inbox!",
+          "success_text": "Your mystery offer is on its way to [email].",
+          "success_button": "Continue shopping",
+          "background": "#ffffff",
+          "text_color": "#000000",
+          "accent": "#ff8c42",
+          "accent_2": "#f3c94b"
+        }
+      },
+      "scroll-to-top": {
+        "type": "scroll-to-top",
+        "settings": {
+          "enable": true,
+          "only_templates": "product",
+          "position": "bottom-right",
+          "color_scheme": "accent-1",
+          "show_after": 400,
+          "offset_x": 2,
+          "offset_y": 2
+        }
+      }
+    }
+  },
+  "presets": {
+    "RISE": {
+      "logo_width": 100,
+      "logo_width_mobile": 80,
+      "colors_text": "#13294b",
+      "colors_background_1": "#f9f9f9",
+      "colors_background_2": "#fdf6f0",
+      "colors_solid_button_labels": "#ffffff",
+      "colors_outline_button_labels": "#13294b",
+      "colors_accent_1": "#b46f31",
+      "colors_accent_2": "#1d1d1d",
+      "gradient_accent_2": "linear-gradient(54deg, rgba(228, 170, 69, 1) 15%, rgba(228, 198, 77, 1) 100%)",
+      "colors_highlight": "#6d388b",
+      "price_color": "#13294b",
+      "divider_wave_color": "#13294b",
+      "type_header_font": "inter_n4",
+      "heading_scale": 120,
+      "type_body_font": "muli_n4",
+      "body_scale": 100,
+      "material_symbols": true,
+      "page_width": 1400,
+      "media_radius": 12,
+      "buttons_radius": 6,
+      "buttons_border_thickness": 2,
+      "inputs_radius": 6,
+      "variant_pills_radius": 40,
+      "card_corner_radius": 12,
+      "card_shadow_opacity": 10,
+      "badge_corner_radius": 6,
+      "cart_type": "drawer",
+      "reviews_default_rating": "4.72",
+      "reviews_default_count": "1628",
+      "promo_popup_enable": true
+    }
+  }
+}

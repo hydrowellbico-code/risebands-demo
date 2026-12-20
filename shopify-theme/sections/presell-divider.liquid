@@ -1,0 +1,123 @@
+{%- liquid
+  assign sid = section.id
+  assign shape = section.settings.shape_color
+  assign bg = section.settings.background_color
+  assign sy = 1
+  if section.settings.flip
+    assign sy = -1
+  endif
+-%}
+{%- style -%}
+  .presell-divider-{{ sid }}-shape.color-custom {
+    --color-background: {{ shape.red }}, {{ shape.green }}, {{ shape.blue }};
+    --gradient-background: {{ shape }};
+  }
+  .presell-divider-{{ sid }}-bg.color-custom {
+    --color-background: {{ bg.red }}, {{ bg.green }}, {{ bg.blue }};
+    --gradient-background: {{ bg }};
+    background: {{ bg }};
+  }
+  .presell-divider-{{ sid }}-wave {
+    transform: scaleX(1) scaleY({{ sy }});
+  }
+  .presell-divider-{{ sid }}-wave .section-divider__svg {
+    --max-height: {{ section.settings.max_height }}px;
+  }
+  .presell-divider-{{ sid }}-top {
+    height: {{ section.settings.top_padding | times: 0.75 | round }}px;
+  }
+  .presell-divider-{{ sid }}-bottom {
+    height: {{ section.settings.bottom_padding | times: 0.75 | round }}px;
+  }
+  .presell-divider-{{ sid }}-top.color-custom,
+  .presell-divider-{{ sid }}-bottom.color-custom {
+    background: rgb(var(--color-background));
+  }
+  @media screen and (min-width: 750px) {
+    .presell-divider-{{ sid }}-top {
+      height: {{ section.settings.top_padding }}px;
+    }
+    .presell-divider-{{ sid }}-bottom {
+      height: {{ section.settings.bottom_padding }}px;
+    }
+  }
+{%- endstyle -%}
+{%- if section.settings.flip -%}
+  <div class="presell-divider-{{ sid }}-top color-custom presell-divider-{{ sid }}-shape always-display"></div>
+{%- else -%}
+  <div class="presell-divider-{{ sid }}-top color-custom presell-divider-{{ sid }}-bg always-display"></div>
+{%- endif -%}
+<div class="section-divider presell-divider-{{ sid }}-wave color-custom presell-divider-{{ sid }}-bg always-display">
+  <div class="section-divider__svg color-custom presell-divider-{{ sid }}-shape">
+    <svg viewBox="0 35 1440 127" xmlns="http://www.w3.org/2000/svg" height="200" width="100%" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+      <path style="transform:translate(-5%, -5%); opacity:0.3" fill="currentColor" d="M0,100L30,100C60,100,120,100,180,83.3C240,67,300,33,360,45.8C420,58,480,117,540,133.3C600,150,660,125,720,133.3C780,142,840,183,900,175C960,167,1020,108,1080,91.7C1140,75,1200,100,1260,104.2C1320,108,1380,92,1440,108.3C1500,125,1560,175,1620,166.7C1680,158,1740,92,1800,83.3C1860,75,1920,125,1980,137.5C2040,150,2100,125,2160,120.8C2220,117,2280,133,2340,120.8C2400,108,2460,67,2520,41.7C2580,17,2640,8,2700,12.5C2760,17,2820,33,2880,41.7C2940,50,3000,50,3060,79.2C3120,108,3180,167,3240,187.5C3300,208,3360,192,3420,187.5C3480,183,3540,192,3600,195.8C3660,200,3720,200,3780,187.5C3840,175,3900,150,3960,133.3C4020,117,4080,108,4140,125C4200,142,4260,183,4290,204.2L4320,225L4320,250L4290,250C4260,250,4200,250,4140,250C4080,250,4020,250,3960,250C3900,250,3840,250,3780,250C3720,250,3660,250,3600,250C3540,250,3480,250,3420,250C3360,250,3300,250,3240,250C3180,250,3120,250,3060,250C3000,250,2940,250,2880,250C2820,250,2760,250,2700,250C2640,250,2580,250,2520,250C2460,250,2400,250,2340,250C2280,250,2220,250,2160,250C2100,250,2040,250,1980,250C1920,250,1860,250,1800,250C1740,250,1680,250,1620,250C1560,250,1500,250,1440,250C1380,250,1320,250,1260,250C1200,250,1140,250,1080,250C1020,250,960,250,900,250C840,250,780,250,720,250C660,250,600,250,540,250C480,250,420,250,360,250C300,250,240,250,180,250C120,250,60,250,30,250L0,250Z"></path>
+      <path style="transform:translate(0, 0); opacity:1" fill="currentColor" d="M0,75L30,87.5C60,100,120,125,180,116.7C240,108,300,67,360,66.7C420,67,480,108,540,133.3C600,158,660,167,720,154.2C780,142,840,108,900,112.5C960,117,1020,158,1080,154.2C1140,150,1200,100,1260,91.7C1320,83,1380,117,1440,141.7C1500,167,1560,183,1620,162.5C1680,142,1740,83,1800,54.2C1860,25,1920,25,1980,58.3C2040,92,2100,158,2160,183.3C2220,208,2280,192,2340,187.5C2400,183,2460,192,2520,183.3C2580,175,2640,150,2700,154.2C2760,158,2820,192,2880,175C2940,158,3000,92,3060,91.7C3120,92,3180,158,3240,154.2C3300,150,3360,75,3420,41.7C3480,8,3540,17,3600,54.2C3660,92,3720,158,3780,158.3C3840,158,3900,92,3960,79.2C4020,67,4080,108,4140,133.3C4200,158,4260,167,4290,170.8L4320,175L4320,250L4290,250C4260,250,4200,250,4140,250C4080,250,4020,250,3960,250C3900,250,3840,250,3780,250C3720,250,3660,250,3600,250C3540,250,3480,250,3420,250C3360,250,3300,250,3240,250C3180,250,3120,250,3060,250C3000,250,2940,250,2880,250C2820,250,2760,250,2700,250C2640,250,2580,250,2520,250C2460,250,2400,250,2340,250C2280,250,2220,250,2160,250C2100,250,2040,250,1980,250C1920,250,1860,250,1800,250C1740,250,1680,250,1620,250C1560,250,1500,250,1440,250C1380,250,1320,250,1260,250C1200,250,1140,250,1080,250C1020,250,960,250,900,250C840,250,780,250,720,250C660,250,600,250,540,250C480,250,420,250,360,250C300,250,240,250,180,250C120,250,60,250,30,250L0,250Z"></path>
+    </svg>
+  </div>
+</div>
+{%- if section.settings.flip -%}
+  <div class="presell-divider-{{ sid }}-bottom color-custom presell-divider-{{ sid }}-bg always-display"></div>
+{%- else -%}
+  <div class="presell-divider-{{ sid }}-bottom color-custom presell-divider-{{ sid }}-shape always-display"></div>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Layered wave divider",
+  "settings": [
+    {
+      "type": "color",
+      "id": "shape_color",
+      "label": "Wave color",
+      "default": "#fdf6f0"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "checkbox",
+      "id": "flip",
+      "label": "Flip vertically",
+      "default": false
+    },
+    {
+      "type": "range",
+      "id": "max_height",
+      "label": "Wave height",
+      "min": 20,
+      "max": 200,
+      "step": 10,
+      "unit": "px",
+      "default": 80
+    },
+    {
+      "type": "range",
+      "id": "top_padding",
+      "label": "Space above",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "bottom_padding",
+      "label": "Space below",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 0
+    }
+  ],
+  "presets": [
+    {
+      "name": "Layered wave divider"
+    }
+  ]
+}
+{% endschema %}

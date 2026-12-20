@@ -1,0 +1,654 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "badge": {
+          "type": "judgeme_badge",
+          "settings": {
+            "rating": "4.72",
+            "count": 1628,
+            "suffix": "reviews",
+            "anchor": "judgeme_product_reviews",
+            "margin_top": 0,
+            "margin_bottom": 0
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "alignment": "left",
+            "size_desktop": 36,
+            "size_mobile": 26,
+            "margin_top": 9,
+            "margin_bottom": 9
+          }
+        },
+        "icon_text_1": {
+          "type": "icon_text",
+          "settings": {
+            "icon_1": "alarm",
+            "text_1": "Wakes up every heavy sleeper silently",
+            "icon_2": "favorite",
+            "text_2": "Doesn't wake up your partner",
+            "icon_3": "light_mode",
+            "text_3": "100% Guaranteed Happier Mornings",
+            "alignment": "left",
+            "text_color": "#121212",
+            "icon_color": "#121212",
+            "background": "",
+            "corner_radius": 0,
+            "padding": 0,
+            "text_size_desktop": 16,
+            "text_size_mobile": 14,
+            "margin_top": 0,
+            "margin_bottom": 15
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "hidden_options": "",
+            "hide_picker": false,
+            "show_selected_value": true,
+            "margin_top": 15,
+            "margin_bottom": 15
+          }
+        },
+        "quantity_breaks": {
+          "type": "quantity_breaks",
+          "settings": {
+            "heading": "",
+            "option_name": "",
+            "per_item_variants": true,
+            "per_item_single": true,
+            "hide_variant_picker": true,
+            "no_decimals": true,
+            "corner_radius": 8,
+            "spacing": 7,
+            "image_size": 80,
+            "margin_top": 0,
+            "margin_bottom": 0
+          }
+        },
+        "qb_1": {
+          "type": "quantity_break",
+          "settings": {
+            "title": "Single",
+            "subtitle": "",
+            "label": "SAVE {saved_total}",
+            "badge": "",
+            "quantity": 1,
+            "option_value": "",
+            "discount_type": "none",
+            "discount_value": 0,
+            "preselected": false
+          }
+        },
+        "qb_2": {
+          "type": "quantity_break",
+          "settings": {
+            "title": "Double",
+            "subtitle": "",
+            "label": "SAVE {saved_total}",
+            "badge": "",
+            "quantity": 2,
+            "option_value": "",
+            "discount_type": "amount",
+            "discount_value": 15.5,
+            "preselected": true
+          }
+        },
+        "qb_3": {
+          "type": "quantity_break",
+          "settings": {
+            "title": "3-Pack",
+            "subtitle": "",
+            "label": "SAVE {saved_total}",
+            "badge": "",
+            "quantity": 3,
+            "option_value": "",
+            "discount_type": "amount",
+            "discount_value": 22,
+            "preselected": false
+          }
+        },
+        "qb_4": {
+          "type": "quantity_break",
+          "settings": {
+            "title": "4-Pack",
+            "subtitle": "",
+            "label": "SAVE {saved_total}",
+            "badge": "",
+            "quantity": 4,
+            "option_value": "",
+            "discount_type": "amount",
+            "discount_value": 25.25,
+            "preselected": false
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "button_label": "Add to cart",
+            "button_color": "#b46f31",
+            "button_text_color": "#ffffff",
+            "show_dynamic_checkout": false,
+            "margin_top": 15,
+            "margin_bottom": 9
+          }
+        },
+        "icon_text_2": {
+          "type": "icon_text",
+          "settings": {
+            "icon_1": "verified_user",
+            "text_1": "100 Nights Risk-Free Trial",
+            "alignment": "center",
+            "text_color": "#13294b",
+            "icon_color": "#13294b",
+            "background": "",
+            "corner_radius": 0,
+            "padding": 0,
+            "text_size_desktop": 16,
+            "text_size_mobile": 14,
+            "margin_top": 3,
+            "margin_bottom": 3
+          }
+        },
+        "review_items_1": {
+          "type": "review_items",
+          "settings": {
+            "text_1": "<p>These Rise bands are really great. My girlfriend and I use them so we don't wake each other up. They also fit very comfortably, after a few days, I barely noticed I was wearing it.</p>",
+            "author_1": "Client vérifié",
+            "text_2": "<p>Easy to use. Doesn't attract attention. So helpful to my memory to take daily medication. I've been in less pain because I remember to take my prescriptions on time!</p>",
+            "author_2": "Client vérifié",
+            "text_3": "<p>Just got it last night. This morning, waking up was easy and felt so goood :)</p>",
+            "author_3": "Client vérifié",
+            "star_color": "#13294b",
+            "background": "#f2f2f2",
+            "corner_radius": 12,
+            "autoplay": true,
+            "autoplay_speed": 5,
+            "margin_top": 24,
+            "margin_bottom": 24
+          }
+        },
+        "icon_with_text_1": {
+          "type": "icon_with_text",
+          "settings": {
+            "heading_1": "2-year warranty",
+            "icon_1": "workspace_premium",
+            "heading_2": "125,000+ Happy customers",
+            "icon_2": "star",
+            "heading_3": "Worldwide Shipping",
+            "icon_3": "local_shipping",
+            "icon_size_desktop": 48,
+            "icon_size_mobile": 40,
+            "text_size_desktop": 18,
+            "text_size_mobile": 14,
+            "margin_top": 24,
+            "margin_bottom": 24
+          }
+        },
+        "collapsible_tab_1": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Who's Rise perfect for?",
+            "icon": "",
+            "content": "<ul><li><strong>For those who don’t want to disturb others</strong><br>Wake up silently with gentle wrist vibrations—no loud alarms. Great for couples, parents, or housemates.<br></li><li><strong>For deep sleepers</strong><br>Traditional alarms and wake-up lights don’t always work. The Rise Band’s vibrations ensure you actually wake up.<br></li><li><strong>For people who oversleep or hit snooze</strong><br>If you tend to miss alarms or snooze too much, the Rise Band helps you get up on time and feel more rested.<br></li><li><strong>For anyone seeking a healthier morning</strong><br>No screens or distractions by your bed. Rise Band keeps your phone out of reach so you sleep better and wake easier.<br></li><li><strong>For people with hearing difficulties</strong><br>Rise Band offers a quiet, reliable vibration alarm that works without sound.</li></ul>",
+            "open": false,
+            "margin_top": 24,
+            "margin_bottom": 0
+          }
+        },
+        "collapsible_tab_2": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How it works",
+            "icon": "",
+            "content": "<p><strong>Vibration is physical.</strong> Unlike <strong>sound</strong>, your body cannot <strong>tune it out</strong>. Rise’s <strong>gentle pulses</strong> go straight to your <strong>nervous system</strong>, telling your body it’s time to <strong>wake up</strong>.</p><p><strong>Noise can be ignored. Movement cannot.</strong> That’s why Rise works even when <strong>normal alarms fail</strong>.</p><p>Whether you’re a <strong>deep sleeper</strong>, an <strong>early gym-goer</strong>, a <strong>student in a dorm</strong>, or <strong>traveling in a hostel</strong>, Rise helps you <strong>wake up without disturbing anyone else</strong>. It’s <strong>light, comfortable, and simple to use</strong>, just set the time and wear it.</p><p>Rise feels <strong>light and soft all night</strong>, but still gives a <strong>premium experience</strong> with every detail. The strap is <strong>breathable and adjustable</strong>, so it feels <strong>good on your wrist</strong> while you sleep. You’ll <strong>forget you’re even wearing it</strong> until it <strong>wakes you up</strong>.</p><p>Most people use their <strong>phone as an alarm</strong>, but that causes <strong>distractions and poor sleep</strong>. With Rise you <strong>don’t need your phone</strong>. Just <strong>set the alarm</strong> and enjoy <strong>deeper rest</strong>.</p><p><strong>Better mornings mean better days.</strong><br>Rise gives you <strong>calm, reliable wake-ups</strong> that protect your <strong>sleep</strong>, your <strong>health</strong>, and your <strong>relationships</strong>. Just <strong>charge, wear, and enjoy peaceful mornings</strong>, every day.<br><br></p>",
+            "open": false,
+            "margin_top": 24,
+            "margin_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "badge",
+        "title",
+        "icon_text_1",
+        "variant_picker",
+        "quantity_breaks",
+        "qb_1",
+        "qb_2",
+        "qb_3",
+        "qb_4",
+        "buy_buttons",
+        "icon_text_2",
+        "review_items_1",
+        "icon_with_text_1",
+        "collapsible_tab_1",
+        "collapsible_tab_2"
+      ],
+      "settings": {
+        "update_url": true,
+        "sticky": true,
+        "desktop_thumbnails": 5,
+        "mobile_thumbnails": 5,
+        "mobile_media_radius": 8,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 16
+      }
+    },
+    "image_with_text": {
+      "type": "image-with-text",
+      "settings": {
+        "image_ratio": "adapt",
+        "media_width": 50,
+        "layout": "image_first",
+        "mobile_layout": "normal",
+        "desktop_media_alignment": "top",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "color-background-1",
+        "color_scheme": "color-background-1",
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 16,
+        "padding_top": 36,
+        "padding_bottom": 8
+      },
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Wake up without noise or stress!",
+            "heading_size": "h2",
+            "highlight_color": "#6d388b",
+            "margin_top": 15,
+            "margin_bottom": 15
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Rise Band wakes you with gentle wrist vibrations—no noise, no distractions. Comfortable, discreet, and effective, it helps you start the day without disturbing anyone.</p>",
+            "text_size": 14,
+            "margin_top": 15,
+            "margin_bottom": 15
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text"
+      ]
+    },
+    "image_with_text_2": {
+      "type": "image-with-text",
+      "settings": {
+        "image_ratio": "adapt",
+        "media_width": 50,
+        "layout": "image_first",
+        "mobile_layout": "normal",
+        "desktop_media_alignment": "top",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "color-background-1",
+        "color_scheme": "color-background-1",
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 16,
+        "padding_top": 36,
+        "padding_bottom": 4
+      }
+    },
+    "facebook_testimonials": {
+      "type": "facebook-testimonials",
+      "blocks": {
+        "post_1": {
+          "type": "post",
+          "settings": {
+            "author": "Client vérifié",
+            "verified": true,
+            "time": "2h ago",
+            "text": "<p>Exceeded my expectations! As a deaf person, waking up on time was always a struggle. This alarm makes it stress-free with vibration and light.</p>",
+            "reactions": "236",
+            "comments": "14 Comments"
+          }
+        },
+        "post_2": {
+          "type": "post",
+          "settings": {
+            "author": "Client vérifié",
+            "verified": true,
+            "time": "4 days ago",
+            "text": "<p>Rise band changed my mornings. I wake up calm and ready, and my partner says it’s the best gift I ever bought for us.</p>",
+            "reactions": "673",
+            "comments": "26 Comments"
+          }
+        },
+        "post_3": {
+          "type": "post",
+          "settings": {
+            "author": "Client vérifié",
+            "verified": true,
+            "time": "2 weeks ago",
+            "text": "<p>It’s easy to program and works great. I set mind for three different times it reminds me to take my medication. A bit pricey but definitely worth the money.</p>",
+            "reactions": "1.1k",
+            "comments": "74 Comments"
+          }
+        }
+      },
+      "block_order": [
+        "post_1",
+        "post_2",
+        "post_3"
+      ],
+      "settings": {
+        "heading": "Facebook testimonials",
+        "heading_size": "h1",
+        "columns_desktop": 3,
+        "autoplay": true,
+        "autoplay_speed": 5,
+        "color_scheme": "color-background-1",
+        "post_background": "#ffffff",
+        "post_text": "#101010",
+        "border_color": "#dfdfdf",
+        "padding_top_mobile": 28,
+        "padding_bottom_mobile": 28,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_3": {
+      "type": "image-with-text",
+      "settings": {
+        "image_ratio": "adapt",
+        "media_width": 50,
+        "layout": "image_first",
+        "mobile_layout": "normal",
+        "desktop_media_alignment": "top",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "color-background-1",
+        "color_scheme": "color-background-1",
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 16,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_4": {
+      "type": "image-with-text",
+      "settings": {
+        "image_ratio": "adapt",
+        "media_width": 50,
+        "layout": "image_first",
+        "mobile_layout": "reverse",
+        "desktop_media_alignment": "top",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "color-background-1",
+        "color_scheme": "color-background-1",
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 16,
+        "padding_top": 36,
+        "padding_bottom": 36
+      },
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "How it works",
+            "heading_size": "h1",
+            "highlight_color": "#6d388b",
+            "margin_top": 15,
+            "margin_bottom": 15
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>You put the wristband on before you go to sleep and easily set the alarm clock. When the alarm clock goes off, you turn it off and put the wristband back on your nightstand.</p>",
+            "text_size": 14,
+            "margin_top": 15,
+            "margin_bottom": 15
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text"
+      ]
+    },
+    "faq": {
+      "type": "collapsible-content",
+      "settings": {
+        "heading": "Frequently Asked Questions",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "highlight_color": "#6d388b",
+        "layout": "none",
+        "open_first": false,
+        "image_position": "right",
+        "background": "#f9f9f9",
+        "container_background": "#ffffff",
+        "text_color": "#2e2a39",
+        "padding_top_mobile": 28,
+        "padding_bottom_mobile": 28,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "icon_bar": {
+      "type": "icon-bar",
+      "blocks": {
+        "item_1": {
+          "type": "item",
+          "settings": {
+            "icon": "mail",
+            "title": "",
+            "text": "<p>Send an email to support@risebands.com</p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_1"
+      ],
+      "settings": {
+        "heading": "Get in touch with our team",
+        "heading_size": "h2",
+        "columns_desktop": 4,
+        "background": "#ffffff",
+        "card_background": "#ffffff",
+        "text_color": "#2e2a39",
+        "padding_top_mobile": 28,
+        "padding_bottom_mobile": 36,
+        "padding_top": 36,
+        "padding_bottom": 48
+      }
+    },
+    "reviews": {
+      "type": "product-reviews",
+      "blocks": {
+        "review_1": {
+          "type": "review",
+          "settings": {
+            "rating": 4,
+            "date": "10/24/2026",
+            "author": "Anonymous",
+            "verified": "verified",
+            "title": "",
+            "body": "<p>Love color white, it’s really comfortable to wear, I love that it wakes me up no problem but hate that I can not set time different days as do not need to wake up same time each day</p>",
+            "note": ""
+          }
+        },
+        "review_2": {
+          "type": "review",
+          "settings": {
+            "rating": 3,
+            "date": "08/18/2026",
+            "author": "Anonymous",
+            "verified": "verified",
+            "title": "",
+            "body": "<p>Work well best time wake me up nice</p>",
+            "note": ""
+          }
+        },
+        "review_3": {
+          "type": "review",
+          "settings": {
+            "rating": 4,
+            "date": "06/12/2026",
+            "author": "Client vérifié",
+            "verified": "verified",
+            "title": "",
+            "body": "<p>I am very happy with my Rise Band alarm purchase. It is comfortable to wear while sleeping and feels nice on my wrist.</p> <p>One area that could be improved is the band closure. Since I live alone and have some difficulty with my hands, I find it challenging to fasten the band securely around my wrist by myself. I think the design could be made easier to use for people with limited hand dexterity.</p> <p>Otherwise, the vibration feature is exactly what I was looking for. The vibration strength and pattern work very well for me.</p> <p>Thank you for creating a product that helps me wake up reliably.</p>",
+            "note": ""
+          }
+        },
+        "review_4": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "05/28/2026",
+            "author": "Anonymous",
+            "verified": "verified",
+            "title": "",
+            "body": "<p>The silent vibrating alarm help me very much every morning before going to work . Thank you for it for all deaf world. However, I would like having charging plug suitable for Europe. It would be good for us. Thanks .</p>",
+            "note": ""
+          }
+        },
+        "review_5": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "03/21/2026",
+            "author": "Client vérifié",
+            "verified": "verified",
+            "title": "",
+            "body": "<p>Wow it was awesome!!'when I set up my Rise band remind me had appointment for visit my doctor in the morning. Cuz sometime I was nap miss watch my appointment, but awesome rise keep vibrating make me wake up on time. I really appreciate it and love it so much.</p>",
+            "note": ""
+          }
+        },
+        "review_6": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "03/21/2026",
+            "author": "Anonymous",
+            "verified": "verified",
+            "title": "",
+            "body": "<p>I like Rise bands make me wake up</p>",
+            "note": ""
+          }
+        },
+        "review_7": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "03/13/2026",
+            "author": "Anonymous",
+            "verified": "verified",
+            "title": "",
+            "body": "<p>Lovely vibration watch band very comfortable thank you</p>",
+            "note": ""
+          }
+        },
+        "review_8": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "03/05/2026",
+            "author": "Client vérifié",
+            "verified": "verified",
+            "title": "",
+            "body": "<p>I am deaf. I ‘m wake up the riseband on vibration. I like an Alarm RiseBand. Thank you 👍😃</p>",
+            "note": ""
+          }
+        },
+        "review_9": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "02/27/2026",
+            "author": "Client vérifié",
+            "verified": "verified",
+            "title": "",
+            "body": "<p>I love it. Kissfist Rise Band Champ!!!</p>",
+            "note": ""
+          }
+        },
+        "review_10": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "02/27/2026",
+            "author": "Client vérifié",
+            "verified": "verified",
+            "title": "",
+            "body": "<p>I really love it!! It is the best thing I ever had! Normally I don’t wear watches. It is very comfortable and it does alert me in early morning without waking up my spouse. Highly recommended!!</p>",
+            "note": ""
+          }
+        }
+      },
+      "block_order": [
+        "review_1",
+        "review_2",
+        "review_3",
+        "review_4",
+        "review_5",
+        "review_6",
+        "review_7",
+        "review_8",
+        "review_9",
+        "review_10"
+      ],
+      "settings": {
+        "title": "Customer Reviews",
+        "average": "4.72",
+        "count": 1628,
+        "count_5": 1368,
+        "count_4": 148,
+        "count_3": 53,
+        "count_2": 32,
+        "count_1": 27,
+        "show_sort": true,
+        "show_load_more": true,
+        "per_page": 10,
+        "anchor": "judgeme_product_reviews",
+        "padding_top": 0,
+        "padding_bottom": 36,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 26
+      }
+    },
+    "divider": {
+      "type": "section-divider",
+      "settings": {
+        "shape_color": "#13294b",
+        "background_color": "#ffffff",
+        "top_padding": 0,
+        "bottom_padding": 0,
+        "flip": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text",
+    "image_with_text_2",
+    "facebook_testimonials",
+    "image_with_text_3",
+    "image_with_text_4",
+    "faq",
+    "icon_bar",
+    "reviews",
+    "divider"
+  ]
+}

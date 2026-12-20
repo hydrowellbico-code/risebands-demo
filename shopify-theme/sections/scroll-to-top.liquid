@@ -1,0 +1,124 @@
+{%- liquid
+  assign show = true
+  assign only = section.settings.only_templates | strip
+  if section.settings.enable == false
+    assign show = false
+  elsif only != blank
+    assign show = false
+    assign wanted = only | remove: ' ' | split: ','
+    for name in wanted
+      if name == template.name
+        assign show = true
+      endif
+    endfor
+  endif
+-%}
+{%- if show -%}
+  <style>
+    .scroll-to-top-btn { --offset-x: {{ section.settings.offset_x }}rem; --offset-y: {{ section.settings.offset_y }}rem; }
+    @media screen and (max-width: 749px) {
+      .scroll-to-top-btn { --offset-x: {{ section.settings.offset_x | times: 0.75 }}rem; --offset-y: {{ section.settings.offset_y | times: 0.75 }}rem; }
+    }
+  </style>
+  <scroll-to-top data-offset="{{ section.settings.show_after }}">
+    <button
+      type="button"
+      aria-label="{{ 'accessibility.scroll_to_top' | t }}"
+      class="floating-btn scroll-to-top-btn scroll-to-top-btn-{{ section.settings.position }} color-{{ section.settings.color_scheme }}"
+      style="display: none;"
+    >
+      {% render 'icon', icon: 'chevron-up' %}
+    </button>
+  </scroll-to-top>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Scroll to top",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "enable",
+      "label": "Enable",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "only_templates",
+      "label": "Only show on these templates",
+      "default": "product",
+      "info": "Comma separated template names (index, product, collection…). Empty = every page. Live store: product only."
+    },
+    {
+      "type": "select",
+      "id": "position",
+      "label": "Position",
+      "options": [
+        {
+          "value": "bottom-right",
+          "label": "Bottom right"
+        },
+        {
+          "value": "bottom-left",
+          "label": "Bottom left"
+        }
+      ],
+      "default": "bottom-right"
+    },
+    {
+      "type": "select",
+      "id": "color_scheme",
+      "label": "Color scheme",
+      "options": [
+        {
+          "value": "accent-1",
+          "label": "Accent 1"
+        },
+        {
+          "value": "accent-2",
+          "label": "Accent 2"
+        },
+        {
+          "value": "background-1",
+          "label": "Background 1"
+        },
+        {
+          "value": "inverse",
+          "label": "Inverse"
+        }
+      ],
+      "default": "accent-1"
+    },
+    {
+      "type": "range",
+      "id": "show_after",
+      "label": "Show after scrolling",
+      "min": 100,
+      "max": 1500,
+      "step": 50,
+      "unit": "px",
+      "default": 400
+    },
+    {
+      "type": "range",
+      "id": "offset_x",
+      "label": "Horizontal offset",
+      "min": 0,
+      "max": 6,
+      "step": 0.5,
+      "unit": "rem",
+      "default": 2
+    },
+    {
+      "type": "range",
+      "id": "offset_y",
+      "label": "Vertical offset",
+      "min": 0,
+      "max": 6,
+      "step": 0.5,
+      "unit": "rem",
+      "default": 2
+    }
+  ]
+}
+{% endschema %}

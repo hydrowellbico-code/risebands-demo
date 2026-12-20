@@ -1,0 +1,89 @@
+{%- comment -%}
+  Dawn / Shrine PRO price markup.
+  Usage:
+    {% render 'price', product: product %}                                   card price (cheapest variant, "From" when prices vary)
+    {% render 'price', product: product, variant: variant, class: 'price--large', show_badges: true %}
+  Params:
+    product       (required)
+    variant       optional; when given the variant price / compare-at are used ("From" is never shown)
+    class         extra classes on the .price wrapper (price--large, price--end…)
+    show_badges   renders the "SAVE xx%" (percentage rounded DOWN like the live store) and "Sold out" badges
+    price_class   extra classes on the current price items (e.g. 'main-price accent-color-accent-1')
+    compare_class extra classes on the struck compare-at price (e.g. 'main-comapre-price accent-color-text')
+    id            optional id on the .price wrapper (to refresh it from JS)
+{%- endcomment -%}
+{%- liquid
+  if variant != blank
+    assign target = variant
+    assign price = variant.price
+    assign compare_at_price = variant.compare_at_price
+    assign available = variant.available
+    assign price_varies = false
+  else
+    assign target = product.selected_or_first_available_variant
+    assign price = product.price
+    assign compare_at_price = product.compare_at_price
+    assign available = product.available
+    assign price_varies = product.price_varies
+  endif
+
+  assign on_sale = false
+  if compare_at_price > price
+    assign on_sale = true
+  endif
+
+  assign money_price = price | money
+  if price_varies
+    assign money_price = 'products.product.price.from_price_html' | t: price: money_price
+  endif
+
+  assign saved_percent = 0
+  if on_sale
+    assign saved_percent = compare_at_price | minus: price | times: 100 | divided_by: compare_at_price
+  endif
+-%}
+<div
+  {% if id != blank %}id="{{ id }}"{% endif %}
+  class="price {{ class }}{% if on_sale %} price--on-sale{% endif %}{% if available == false %} price--sold-out{% endif %}{% if show_badges %} price--show-badge{% endif %}"
+  data-price-wrapper
+>
+  <div class="price__container">
+    <div class="price__regular">
+      <span class="visually-hidden visually-hidden--inline">{{ 'products.product.price.regular_price' | t }}</span>
+      <span class="price-item price-item--regular {{ price_class }}" data-price-current>{{ money_price }}</span>
+    </div>
+    <div class="price__sale ">
+      <span class="visually-hidden visually-hidden--inline compare-price-label">{{ 'products.product.price.regular_price' | t }}</span>
+      <span class="price-item price-item--sale price-item--last {{ price_class }}" data-price-current>{{ money_price }}</span>
+      <span class="visually-hidden visually-hidden--inline regular-price-label">{{ 'products.product.price.sale_price' | t }}</span>
+      <span class="price__compare-price">
+        <s class="price-item price-item--regular {{ compare_class }}" data-price-compare>
+          {%- if on_sale -%}{{ compare_at_price | money }}{%- endif -%}
+        </s>
+      </span>
+    </div>
+    <small class="unit-price caption{% if target.unit_price_measurement == nil %} hidden{% endif %}">
+      <span class="visually-hidden">{{ 'products.product.price.unit_price' | t }}</span>
+      <span class="price-item price-item--last">
+        <span>{{- target.unit_price | money -}}</span>
+        <span aria-hidden="true">/</span>
+        <span class="visually-hidden">&nbsp;{{ 'accessibility.unit_price_separator' | t }}&nbsp;</span>
+        <span>
+          {%- if target.unit_price_measurement.reference_value != 1 -%}
+            {{- target.unit_price_measurement.reference_value -}}
+          {%- endif -%}
+          {{ target.unit_price_measurement.reference_unit }}
+        </span>
+      </span>
+    </small>
+  </div>
+  {%- if show_badges -%}
+    <span class="badge price__badge-sale color-accent-2"{% unless on_sale %} hidden{% endunless %} data-price-badge>
+      {% render 'icon', icon: 'discount' %}
+      <span class="nowrap">
+        {{- 'products.product.price.save_html' | t: percentage: saved_percent -}}
+      </span>
+    </span>
+    <span class="badge price__badge-sold-out color-inverse">{{ 'products.product.sold_out' | t }}</span>
+  {%- endif -%}
+</div>

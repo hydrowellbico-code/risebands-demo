@@ -1,0 +1,245 @@
+{%- liquid
+  assign sid = section.id
+  assign bg = section.settings.background
+  assign fg = section.settings.text_color
+  assign btn = section.settings.button_color
+-%}
+<style>
+  .rich-text-{{ sid }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+  @media screen and (min-width: 750px) {
+    .rich-text-{{ sid }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+  .rich-text-{{ sid }}-scheme.color-custom {
+    --color-background: {{ bg.red }}, {{ bg.green }}, {{ bg.blue }};
+    --gradient-background: {{ bg }};
+    --color-foreground: {{ fg.red }}, {{ fg.green }}, {{ fg.blue }};
+    --color-button: {{ btn.red }}, {{ btn.green }}, {{ btn.blue }};
+    --color-button-text: 255, 255, 255;
+    --color-base-outline-button-labels: {{ btn.red }}, {{ btn.green }}, {{ btn.blue }};
+  }
+</style>
+<div class="isolate content-for-grouping animate-section animate--shown always-display">
+  <div class="rich-text content-container color-custom rich-text-{{ sid }}-scheme gradient rich-text--full-width content-container--full-width rich-text-{{ sid }}-padding">
+    <div class="rich-text__wrapper rich-text__wrapper--{{ section.settings.desktop_alignment }} page-width">
+      <div class="rich-text__blocks {{ section.settings.desktop_alignment }} mobile-{{ section.settings.mobile_alignment }} animate-item block-margins">
+        {%- for block in section.blocks -%}
+          {%- case block.type -%}
+            {%- when 'heading' -%}
+              <h2
+                class="heading {{ block.settings.heading_size }} title-with-highlight-1--color title-with-highlight-2--italic always-display"
+                style="margin-top: {{ block.settings.margin_top | divided_by: 10.0 }}rem; margin-bottom: {{ block.settings.margin_bottom | divided_by: 10.0 }}rem; --hightlight-1--color: {{ settings.colors_highlight }}; --hightlight-1--underline-thickness: 2px; --hightlight-2--underline-thickness: 2px;"
+                {{ block.shopify_attributes }}
+              >
+                {{ block.settings.heading }}
+              </h2>
+            {%- when 'text' -%}
+              <div class="rich-text__text rte" {{ block.shopify_attributes }}>{{ block.settings.text }}</div>
+            {%- when 'button' -%}
+              <div class="rich-text__buttons" {{ block.shopify_attributes }}>
+                <a
+                  {% if block.settings.link == blank %}role="link" aria-disabled="true"{% else %}href="{{ block.settings.link }}"{% endif %}
+                  class="button{% if block.settings.outline %} button--secondary{% else %} button--primary{% endif %}"
+                >
+                  {{- block.settings.label | escape -}}
+                </a>
+              </div>
+          {%- endcase -%}
+        {%- endfor -%}
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Rich text",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "select",
+      "id": "desktop_alignment",
+      "label": "Desktop alignment",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "center",
+          "label": "Center"
+        },
+        {
+          "value": "right",
+          "label": "Right"
+        }
+      ],
+      "default": "center"
+    },
+    {
+      "type": "select",
+      "id": "mobile_alignment",
+      "label": "Mobile alignment",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "center",
+          "label": "Center"
+        },
+        {
+          "value": "right",
+          "label": "Right"
+        }
+      ],
+      "default": "center"
+    },
+    {
+      "type": "color",
+      "id": "background",
+      "label": "Background",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text",
+      "default": "#2e2a39"
+    },
+    {
+      "type": "color",
+      "id": "button_color",
+      "label": "Button",
+      "default": "#dd1d1d"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top padding (mobile = 75%)",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom padding (mobile = 75%)",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 28
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "name": "Heading",
+      "settings": [
+        {
+          "type": "inline_richtext",
+          "id": "heading",
+          "label": "Heading",
+          "default": "Wake up on your own. Every morning.",
+          "info": "Bold words take the highlight colour, italic words are italic."
+        },
+        {
+          "type": "select",
+          "id": "heading_size",
+          "label": "Size",
+          "options": [
+            {
+              "value": "h2",
+              "label": "Small"
+            },
+            {
+              "value": "h1",
+              "label": "Medium"
+            },
+            {
+              "value": "h0",
+              "label": "Large"
+            }
+          ],
+          "default": "h1"
+        },
+        {
+          "type": "range",
+          "id": "margin_top",
+          "label": "Top margin",
+          "min": 0,
+          "max": 50,
+          "step": 1,
+          "unit": "px",
+          "default": 15
+        },
+        {
+          "type": "range",
+          "id": "margin_bottom",
+          "label": "Bottom margin",
+          "min": 0,
+          "max": 50,
+          "step": 1,
+          "unit": "px",
+          "default": 15
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "name": "Text",
+      "settings": [
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "Text",
+          "default": "<p>Share information about your brand with your customers.</p>"
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "name": "Button",
+      "settings": [
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Label",
+          "default": "Shop now"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link"
+        },
+        {
+          "type": "checkbox",
+          "id": "outline",
+          "label": "Outline style",
+          "default": false
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Rich text",
+      "blocks": [
+        {
+          "type": "heading"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

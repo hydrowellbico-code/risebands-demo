@@ -1,0 +1,87 @@
+<div class="page-width{% if cart == empty %} is-empty{% endif %}" id="main-cart-footer" data-cart-section="{{ section.id }}">
+  <div>
+    <div class="cart__footer">
+      {%- if section.settings.show_cart_note -%}
+        <cart-note class="cart__note field">
+          <label for="Cart-note">{{ 'sections.cart.note' | t }}</label>
+          <textarea class="text-area field__input" name="note" form="cart" id="Cart-note" placeholder="{{ 'sections.cart.note' | t }}">{{ cart.note }}</textarea>
+        </cart-note>
+      {%- endif -%}
+      <div class="cart__blocks">
+        <div class="js-contents">
+          {%- if cart.cart_level_discount_applications.size > 0 -%}
+            <ul class="discounts list-unstyled" role="list" aria-label="{{ 'sections.cart.discount' | t }}">
+              {%- for discount in cart.cart_level_discount_applications -%}
+                <li class="discounts__discount discounts__discount--position">
+                  {% render 'icon', icon: 'discount' %}
+                  {{ discount.title | escape }} (-{{ discount.total_allocated_amount | money }})
+                </li>
+              {%- endfor -%}
+            </ul>
+          {%- endif -%}
+          <div class="totals">
+            <h2 class="totals__subtotal">{{ 'sections.cart.subtotal' | t }}</h2>
+            <p class="totals__subtotal-value">{{ cart.total_price | money_with_currency }}</p>
+          </div>
+          <div>
+            {%- if section.settings.show_tax_note -%}
+              <small class="tax-note caption-large rte">
+                {%- if cart.taxes_included -%}
+                  {{ 'sections.cart.taxes_included_and_shipping_policy_html' | t: link: shop.shipping_policy.url }}
+                {%- else -%}
+                  {{ 'sections.cart.taxes_and_shipping_policy_at_checkout_html' | t: link: shop.shipping_policy.url }}
+                {%- endif -%}
+              </small>
+            {%- endif -%}
+          </div>
+        </div>
+        <div class="cart__ctas">
+          <button type="submit" id="checkout" class="cart__checkout-button button" name="checkout"{% if cart == empty %} disabled{% endif %} form="cart">
+            {{ section.settings.checkout_label | escape }}
+          </button>
+        </div>
+        {%- if additional_checkout_buttons and section.settings.show_dynamic_checkout -%}
+          <div class="cart__dynamic-checkout-buttons additional-checkout-buttons">
+            <div class="dynamic-checkout__content" id="dynamic-checkout-cart" data-shopify="dynamic-checkout-cart">
+              {{ content_for_additional_checkout_buttons }}
+            </div>
+          </div>
+        {%- endif -%}
+        <div id="cart-errors"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Subtotal",
+  "class": "section cart__footer-wrapper",
+  "settings": [
+    {
+      "type": "text",
+      "id": "checkout_label",
+      "label": "Checkout button label",
+      "default": "CHECKOUT"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_dynamic_checkout",
+      "label": "Show accelerated checkout buttons (Shop Pay, PayPal…)",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_cart_note",
+      "label": "Enable cart note",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "show_tax_note",
+      "label": "Show taxes and shipping note",
+      "default": false
+    }
+  ]
+}
+{% endschema %}

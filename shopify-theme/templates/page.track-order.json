@@ -1,0 +1,26 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-track-order",
+      "settings": {
+        "mode": "message",
+        "app_path": "/apps/track123",
+        "heading": "",
+        "order_tab": "Order Number",
+        "tracking_tab": "Tracking Number",
+        "order_label": "Order Number",
+        "contact_label": "Email or Phone Number",
+        "tracking_label": "Tracking Number",
+        "button_label": "Track Your Order",
+        "button_color": "#b46f31",
+        "message": "Could not find order. Please check your information and try again.",
+        "collection": "track-my-order-collection",
+        "recommend_heading": "You may also like...",
+        "products_to_show": 4
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

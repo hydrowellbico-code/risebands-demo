@@ -1,0 +1,51 @@
+{%- comment -%} Price range filter: number fields + dual-handle slider (theme.js <price-range>). Params: filter, prefix {%- endcomment -%}
+{%- liquid
+  assign currency = cart.currency.symbol
+  assign max_major = filter.range_max | divided_by: 100.0 | ceil
+  assign gte = filter.min_value.value | divided_by: 100.0
+  assign lte = filter.max_value.value | divided_by: 100.0
+-%}
+<price-range class="facets__price facets__price--top accent-color-accent-1" style="--handle-border-width: 3px; display: block;" data-max="{{ max_major }}">
+  <div class="price-range__fields">
+    <span class="field-currency">{{ currency }}</span>
+    <div class="field">
+      <input
+        class="field__input"
+        name="{{ filter.min_value.param_name }}"
+        id="{{ prefix }}Filter-{{ filter.label | handle }}-GTE"
+        {% if filter.min_value.value %}value="{{ gte }}"{% endif %}
+        type="number"
+        inputmode="decimal"
+        placeholder="0"
+        min="0"
+        max="{{ max_major }}"
+      >
+      <label class="field__label" for="{{ prefix }}Filter-{{ filter.label | handle }}-GTE">{{ 'products.facets.from' | t }}</label>
+    </div>
+    <span class="field-currency">{{ currency }}</span>
+    <div class="field">
+      <input
+        class="field__input"
+        name="{{ filter.max_value.param_name }}"
+        id="{{ prefix }}Filter-{{ filter.label | handle }}-LTE"
+        {% if filter.max_value.value %}value="{{ lte }}"{% endif %}
+        type="number"
+        inputmode="decimal"
+        placeholder="{{ max_major }}"
+        min="0"
+        max="{{ max_major }}"
+      >
+      <label class="field__label" for="{{ prefix }}Filter-{{ filter.label | handle }}-LTE">{{ 'products.facets.to' | t }}</label>
+    </div>
+  </div>
+  <div class="price-slider no-js-hidden" role="group" aria-label="{{ 'products.facets.price_range' | t }}">
+    <div class="price-slider__track" aria-hidden="true">&nbsp;</div>
+    <div class="price-slider__range" aria-hidden="true">&nbsp;</div>
+    <button type="button" class="price-slider__handle price-slider__handle--min price-slider__handle--outline" aria-label="{{ 'products.facets.minimum_price' | t }}">&nbsp;</button>
+    <button type="button" class="price-slider__handle price-slider__handle--max price-slider__handle--outline" aria-label="{{ 'products.facets.maximum_price' | t }}">&nbsp;</button>
+  </div>
+  <div class="price-slider__labels no-js-hidden">
+    <span class="price-slider__label price-slider__label--min">{{ currency }}<span data-label="min">0</span></span>
+    <span class="price-slider__label price-slider__label--max">{{ currency }}<span data-label="max">{{ max_major }}</span></span>
+  </div>
+</price-range>

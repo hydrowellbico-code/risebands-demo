@@ -1,0 +1,291 @@
+{
+ "handle": "rise-bracelet-clasp",
+ "sections": [
+  {
+   "type": "related",
+   "id": "related-products",
+   "props": {
+    "id": "shopify-section-template--32421932237132__related-products",
+    "className": "shopify-section section"
+   },
+   "style": "<style data-shopify>.section-template--32421932237132__related-products-padding {\n    padding-top: 27px;\n    padding-bottom: 18px;\n  }\n\n  @media screen and (min-width: 750px) {\n    .section-template--32421932237132__related-products-padding {\n      padding-top: 36px;\n      padding-bottom: 24px;\n    }\n  }</style>",
+   "paddingClass": "section-template--32421932237132__related-products-padding"
+  },
+  {
+   "type": "html",
+   "id": "icon_bar_FXxMhY",
+   "tag": "section",
+   "props": {
+    "id": "shopify-section-template--32421932237132__icon_bar_FXxMhY",
+    "className": "shopify-section section"
+   },
+   "html": "<style data-shopify>.section-template--32421932237132__icon_bar_FXxMhY-padding {\n    padding-top: 27px;\n    padding-bottom: 36px;\n  }\n  @media screen and (min-width: 750px) {\n    .section-template--32421932237132__icon_bar_FXxMhY-padding {\n      padding-top: 36px;\n      padding-bottom: 48px;\n    }\n  }\n  .color-scheme-template--32421932237132__icon_bar_FXxMhY.color-custom {\n    --color-background: 255, 255, 255;\n    --gradient-background: #ffffff;\n    --color-foreground: 46, 42, 57;\n  }\n  .cards-color-scheme-template--32421932237132__icon_bar_FXxMhY.color-custom {\n    --color-background: 243, 243, 243;\n    --gradient-background: #f3f3f3;\n    --color-foreground: 46, 42, 57;\n  }</style><div\n  class=\"icon-bar multicolumn animate-section animate--shown color-scheme-template--32421932237132__icon_bar_FXxMhY color-background-1 gradient content-for-grouping always-display\"\n  data-mobile-columns=\"1\"\n>\n<div\n    class=\"page-width mobile-full-page section-template--32421932237132__icon_bar_FXxMhY-padding isolate\"\n    style=\"--columns-desktop: 4;--columns-mobile: 1;--gap-desktop:40px;--gap-mobile:px;\"\n  >\n    <div class=\"animate-item animate-item--child index-0\">\n        <div class=\"title-wrapper-with-link title-wrapper--self-padded-mobile title-wrapper--no-top-margin\">\n<h2\n  class=\"\n    title\n    heading heading-template--32421932237132__icon_bar_FXxMhY center\n    h2  \n      title-with-highlight-1--color\n      title-with-highlight-2--italic\n  \"\n  style=\"\n      --hightlight-1--color:#6d388b;\n    --hightlight-1--underline-thickness:2px;\n    --hightlight-2--underline-thickness:2px;\n  \"\n  role=\"region\"\n  aria-label=\"Get in touch with our team\"\n>\n  Get in touch with our team\n</h2>\n        </div>\n    </div>\n      <splide-component\n        data-type=\"slide\"\n        data-autoplay=\"false\"\n        data-autoplay-speed=\"5\"\n        data-arrows-color=\"inverse\"\n        data-dots-color=\"inverse\"\n        data-slides-desktop=\"4\"\n        data-per-move-desktop=\"1\"\n        data-gap-desktop=\"40\"\n        data-side-padding-desktop=\"0\"\n        data-padding-calc-desktop=\"true\"\n        data-slides-mobile=\"1\"\n        data-gap-mobile=\"15\"\n          data-side-padding-mobile=\"15\"\n          data-destroy-desktop=\"true\"\n      >\n    <div\n      class=\"splide splide--desktop-dots-hidden splide--mobile-dots-hidden splide--desktop-arrows-hidden splide--desktop-arrows-outside splide--mobile-arrows-hidden splide--transparent-arrows splide--destroy-desktop\"\n    >\n      <div class=\"splide__track\">\n        <ul class=\"splide__list\"><li class=\"splide__slide\">\n              <div\n                class=\"splide__slide__container\"\n                style=\"--index:1;\"\n              >\n                <div class=\"icon-bar-card icon-bar-card--vertical multicolumn-card center content-container cards-color-scheme-template--32421932237132__icon_bar_FXxMhY color-background-1 gradient multicolumn--same-bgs animate-item animate-item--child\">\n                  <div class=\"icon-bar-card__icon icon-bar-card__icon--medium text-color-accent-1 flex-shrink-0\"><img\n                        src=\"/risebands-demo/cdn/shop/files/email.png\"\n                          role=\"presentation\"\n                        height=\"auto\"\n                        width=\"auto\"\n                        loading=\"lazy\"\n                      ></div>\n                    <div class=\"multicolumn-card__info\"><div class=\"rte\"><p>Send an email to support@risebands.com</p></div></div>\n                </div>\n              </div>\n            </li></ul>\n      </div>\n      <div class=\"splide__dots-and-arrows\">\n        <ul class=\"splide__pagination\"></ul>\n        <div class=\"splide__arrows\"></div>\n      </div>\n    </div>\n      </splide-component>\n  </div>\n</div>\n"
+  },
+  {
+   "type": "reviews",
+   "id": "175907699587d049b0",
+   "props": {
+    "id": "shopify-section-template--32421932237132__175907699587d049b0",
+    "className": "shopify-section section"
+   }
+  },
+  {
+   "type": "html",
+   "id": "b321ab88-2b59-4dba-bade-54885c874ca5",
+   "tag": "div",
+   "props": {
+    "id": "shopify-section-template--32421932237132__b321ab88-2b59-4dba-bade-54885c874ca5",
+    "className": "shopify-section"
+   },
+   "html": "<style data-shopify>\n  .section-divider-template--32421932237132__b321ab88-2b59-4dba-bade-54885c874ca5 {\n    transform: scaleX(1) scaleY(1);\n  }\n  .section-template--32421932237132__b321ab88-2b59-4dba-bade-54885c874ca5-top-padding {\n    height: 0px;\n  }\n  .section-template--32421932237132__b321ab88-2b59-4dba-bade-54885c874ca5-bottom-padding {\n    height: 0px;\n  }\n  @media screen and (min-width: 750px) {\n    .section-template--32421932237132__b321ab88-2b59-4dba-bade-54885c874ca5-top-padding {\n      height: 0px;\n    }\n    .section-template--32421932237132__b321ab88-2b59-4dba-bade-54885c874ca5-bottom-padding {\n      height: 0px;\n    }\n  }\n  .shape-color-template--32421932237132__b321ab88-2b59-4dba-bade-54885c874ca5.color-custom {\n    --color-background: 19, 41, 75;\n  }\n  .bg-color-template--32421932237132__b321ab88-2b59-4dba-bade-54885c874ca5.color-custom {\n    --color-background: 19, 41, 75;\n  }\n</style>\n<div class=\"section-template--32421932237132__b321ab88-2b59-4dba-bade-54885c874ca5-top-padding color-background-1 bg-color-template--32421932237132__b321ab88-2b59-4dba-bade-54885c874ca5 always-display\">\n  &nbsp\n</div>\n<div class=\"section-divider section-divider-template--32421932237132__b321ab88-2b59-4dba-bade-54885c874ca5 color-background-1 bg-color-template--32421932237132__b321ab88-2b59-4dba-bade-54885c874ca5 always-display\">\n  <div class=\"section-divider__svg color-custom shape-color-template--32421932237132__b321ab88-2b59-4dba-bade-54885c874ca5\">\n        <svg\n          class=\"waves-animated-1\"\n          xmlns=\"http://www.w3.org/2000/svg\"\n          xmlns:xlink=\"http://www.w3.org/1999/xlink\"\n          viewBox=\"0 24 150 28\"\n          preserveAspectRatio=\"none\"\n        >\n          <defs>\n            <path id=\"gentle-wave\"\n            d=\"M-160 44c30 0\n              58-18 88-18s\n              58 18 88 18\n              58-18 88-18\n              58 18 88 18\n              v44h-352z\" />\n          </defs>\n          <g class=\"parallax1\">\n            <use xlink:href=\"#gentle-wave\" x=\"50\" y=\"3\" fill=\"currentColor\"/>\n          </g>\n          <g class=\"parallax2\">\n            <use xlink:href=\"#gentle-wave\" x=\"50\" y=\"0\" fill=\"currentColor\"/>\n          </g>\n          <g class=\"parallax3\">\n            <use xlink:href=\"#gentle-wave\" x=\"50\" y=\"9\" fill=\"currentColor\"/>\n          </g>\n          <g class=\"parallax4\">\n            <use xlink:href=\"#gentle-wave\" x=\"50\" y=\"6\" fill=\"currentColor\"/>\n          </g>\n        </svg>\n  </div>\n</div>\n<div class=\"section-template--32421932237132__b321ab88-2b59-4dba-bade-54885c874ca5-bottom-padding color-custom shape-color-template--32421932237132__b321ab88-2b59-4dba-bade-54885c874ca5 always-display\">\n  &nbsp\n</div>\n"
+  }
+ ],
+ "sectionId": "template--32421932237132__main",
+ "main": {
+  "outer": {
+   "id": "shopify-section-template--32421932237132__main",
+   "className": "shopify-section section main-product-section"
+  },
+  "section": {
+   "id": "MainProduct-template--32421932237132__main",
+   "className": "color-background-1 gradient section-template--32421932237132__main-padding",
+   "data-section": "template--32421932237132__main"
+  },
+  "styles": "<style data-shopify>.section-template--32421932237132__main-padding {\n      padding-top: 0px;\n      padding-bottom: 16px;\n    }\n\n    @media screen and (min-width: 750px) {\n      .section-template--32421932237132__main-padding {\n        padding-top: 36px;\n        padding-bottom: 36px;\n      }\n    }\n    \n\n    #MediaGallery-template--32421932237132__main,\n    #MediaGallery-template--32421932237132__main-duplicate {\n      --desktop-thumbnails: 5;\n      --desktop-vertical-thumbnails-width: 16%;\n      --mobile-thumbnails: 5;\n      --mobile-vertical-thumbnails-width: 22%;\n    }\n    @media screen and (max-width: 749px) {\n      #MediaGallery-template--32421932237132__main,\n      #MediaGallery-template--32421932237132__main-duplicate {\n        --media-radius: 8px;\n        --grid-mobile-horizontal-spacing: 0px;\n        --mobile-scroll-padding: calc(0% + 0px);\n        --slide-container-percentage-width: 100%;\n        --slide-inner-percentage-width: 100%;\n      }\n    }</style>",
+  "trailingStyles": "<style> #shopify-section-template--32421932237132__main .kaching-bundles__block-title, #shopify-section-template--32421932237132__main .kaching-bundles__bar-title, #shopify-section-template--32421932237132__main .kaching-bundles__bar-price, #shopify-section-template--32421932237132__main .main-atc__label__text {font-family: \"Muli\", serif;} </style>",
+  "productClass": "product product--medium product--left product--thumbnail_slider grid grid--1-col grid--2-col-tablet",
+  "mediaWrapperClass": "grid__item product__media-wrapper product__column-sticky",
+  "infoWrapperClass": "product__info-wrapper grid__item product__column-sticky product__info-wrapper--top-padding",
+  "infoProps": {
+   "id": "ProductInfo-template--32421932237132__main",
+   "data-section": "template--32421932237132__main",
+   "data-url": "/products/rise-bracelet-clasp",
+   "className": "product__info-container main-product__info-container block-margins"
+  },
+  "gallery": {
+   "className": "media-gallery--desktop-thumbnails-bottom media-gallery--mobile-thumbnails-bottom",
+   "slides": [
+    {
+     "id": "71873123221836",
+     "alt": "Rise Bracelet (Clasp)",
+     "src": "/risebands-demo/cdn/shop/files/BLACK_STRAP.png",
+     "width": 1946,
+     "height": 1946,
+     "ratio": 1.0,
+     "thumb": "/risebands-demo/cdn/shop/files/BLACK_STRAP.png"
+    },
+    {
+     "id": "73980083896652",
+     "alt": "Rise Bracelet (Clasp)",
+     "src": "/risebands-demo/cdn/shop/files/WHITE_STRAP_5bcbe6dd-7ddb-480c-968b-211d4349d790.png",
+     "width": 1946,
+     "height": 1946,
+     "ratio": 1.0,
+     "thumb": "/risebands-demo/cdn/shop/files/WHITE_STRAP_5bcbe6dd-7ddb-480c-968b-211d4349d790.png"
+    }
+   ]
+  },
+  "blocks": [
+   {
+    "slot": "badge",
+    "rating": 5.0,
+    "count": 2
+   },
+   {
+    "tag": "div",
+    "props": {
+     "className": "product__title product__title-AZDJWeitaSlExWU9RW__title",
+     "style": {
+      "marginTop": "0.9rem",
+      "marginBottom": "0.9rem"
+     }
+    },
+    "html": "\n  <h1 class=\" left mobile-left\">\n    Rise Bracelet (Clasp)\n  </h1>\n  <a href=\"/risebands-demo/products/rise-bracelet-clasp\" class=\"product__title\">\n    <h2 class=\"h1\">\n      Rise Bracelet (Clasp)\n    </h2>\n  </a>\n  <style>\n    .product__title-AZDJWeitaSlExWU9RW__title h1 {\n      font-size: 3.6rem;\n    }\n    @media screen and (max-width: 749px) {\n      .product__title-AZDJWeitaSlExWU9RW__title h1 {\n        font-size: 2.5846153846153848rem;\n      }\n    }\n  </style>\n"
+   },
+   {
+    "slot": "price",
+    "props": {
+     "className": "no-js-hidden product-page-price",
+     "id": "price-template--32421932237132__main",
+     "role": "status",
+     "style": {
+      "marginTop": "0.9rem",
+      "marginBottom": "1.5rem"
+     }
+    },
+    "style": "<style>\n    #main-price-ANzNnaVpUN3N5OGREW__price .price__regular .price-item--regular {\n      font-size: 2.5rem;\n    }\n    #main-price-ANzNnaVpUN3N5OGREW__price .price__sale .price-item--sale {\n      font-size: 2.0rem;\n    }\n    #main-price-ANzNnaVpUN3N5OGREW__price .price__compare-price .price-item--regular {\n      font-size: 1.6rem;\n    }\n  </style>",
+    "priceClass": "price price-template--32421932237132__main price--large price-layout price--price-first price--show-badge",
+    "priceId": "main-price-ANzNnaVpUN3N5OGREW__price"
+   },
+   {
+    "slot": "installments",
+    "props": {}
+   },
+   {
+    "tag": "div",
+    "props": {
+     "className": "product__text-container product__text-container-AV0hOSlIvRUlNYTQrV__text_WjgjbU always-display product__text-container--left product__text-container--vertical product__text-container--100% product__text-container--styling-container product__text-container--mobile-left text-with-icon-block product__text-container--multiple",
+     "style": {
+      "marginTop": "1.5rem",
+      "marginBottom": "1.5rem",
+      "--item-count": "3",
+      "--mobile-text-size": "1.4rem",
+      "--desktop-text-size": "1.6rem",
+      "--icon-scale": "1.2",
+      "--column-gap": "1.5em",
+      "--row-gap": "0.6em",
+      "--mobile-width": "",
+      "--desktop-width": "",
+      "background": "none",
+      "--shadow-color": "transparent",
+      "--shadow-offset-x": "0px",
+      "--shadow-offset-y": "0px",
+      "--shadow-blur": "0px",
+      "--shadow-spread": "0px",
+      "boxShadow": "none",
+      "--border-radius": "0",
+      "--border-width": "0px",
+      "--border-style": "solid",
+      "--border-color": "rgba(183, 183, 183, 1.0)",
+      "border": "var(--border-width) var(--border-style) var(--border-color)",
+      "--padding-y--mobile": "0",
+      "--padding-x--mobile": "0",
+      "--padding-y--desktop": "0",
+      "--padding-x--desktop": "0"
+     }
+    },
+    "html": "\n      <p\n        class=\"\n          product__text product__text-left\n          product__text-mobile-left\n          product__text--solid\n          product__text-icon--solid\n        \"\n        style=\"\n                --text-color:#121212;\n                --icon-color:#121212;\n        \"\n      >\n          <span class=\"material-icon material-symbols-outlined\">\n  check_circle\n</span>\n        <span\n          class=\"text\"\n        >Simple click closure</span>\n      </p>\n      <p\n        class=\"\n          product__text product__text-left\n          product__text-mobile-left\n          product__text--solid\n          product__text-icon--solid\n        \"\n        style=\"\n                --text-color:#121212;\n                --icon-color:#121212;\n        \"\n      >\n          <span class=\"material-icon material-symbols-outlined\">\n  check_circle\n</span>\n        <span\n          class=\"text\"\n        >Lightweight design</span>\n      </p>\n      <p\n        class=\"\n          product__text product__text-left\n          product__text-mobile-left\n          product__text--solid\n          product__text-icon--solid\n        \"\n        style=\"\n                --text-color:#121212;\n                --icon-color:#121212;\n        \"\n      >\n          <span class=\"material-icon material-symbols-outlined\">\n  check_circle\n</span>\n        <span\n          class=\"text\"\n        >Comfortable all night</span>\n      </p>\n"
+   },
+   {
+    "slot": "variants",
+    "props": {
+     "id": "variant-selects-template--32421932237132__main",
+     "className": "no-js-hidden",
+     "data-section": "template--32421932237132__main",
+     "data-url": "/products/rise-bracelet-clasp",
+     "data-skip-non-existent": "true",
+     "data-skip-unavailable": "false",
+     "style": {
+      "marginTop": "1.5rem",
+      "marginBottom": "1.5rem"
+     }
+    }
+   },
+   {
+    "tag": "style",
+    "props": {},
+    "html": "\n  #ProductSubmitButton-template--32421932237132__main,\n  #SectionAtcBtn-template--32421932237132__main {\n    --icon-scale: 1.2em;\n    --icon-spacing: 10px;\n  }\n  \n    #ProductSubmitButton-template--32421932237132__main {\n      --color-button: 180, 111, 49;\n      --color-button-text: 255, 255, 255;\n    }\n  \n  \n  \n  \n  \n  \n  \n"
+   },
+   {
+    "slot": "buy",
+    "props": {
+     "style": {
+      "marginTop": "1.5rem",
+      "marginBottom": "0.9rem"
+     }
+    }
+   },
+   {
+    "tag": "div",
+    "props": {
+     "className": "product__text-container product__text-container-Ab3FQSkxXVE10N1JpT__text_kCrWfL always-display product__text-container--center product__text-container--vertical product__text-container--100% product__text-container--styling-container product__text-container--mobile-center text-with-icon-block",
+     "style": {
+      "marginTop": "0.3rem",
+      "marginBottom": "0.3rem",
+      "--item-count": "1",
+      "--mobile-text-size": "1.4rem",
+      "--desktop-text-size": "1.6rem",
+      "--icon-scale": "1.2",
+      "--column-gap": "1.5em",
+      "--row-gap": "0.6em",
+      "--mobile-width": "",
+      "--desktop-width": "",
+      "background": "none",
+      "--shadow-color": "transparent",
+      "--shadow-offset-x": "0px",
+      "--shadow-offset-y": "0px",
+      "--shadow-blur": "0px",
+      "--shadow-spread": "0px",
+      "boxShadow": "none",
+      "--border-radius": "0",
+      "--border-width": "0px",
+      "--border-style": "solid",
+      "--border-color": "rgba(183, 183, 183, 1.0)",
+      "border": "var(--border-width) var(--border-style) var(--border-color)",
+      "--padding-y--mobile": "0",
+      "--padding-x--mobile": "0",
+      "--padding-y--desktop": "0",
+      "--padding-x--desktop": "0"
+     }
+    },
+    "html": "\n      <p\n        class=\"\n          product__text product__text-center\n          product__text-mobile-center\n          product__text--solid\n          product__text-icon--solid\n        \"\n        style=\"\n                --text-color:#13294b;\n                --icon-color:#13294b;\n        \"\n      >\n          <span class=\"material-icon material-symbols-outlined\">\n  verified_user\n</span>\n        <span\n          class=\"text\"\n        >100 Nights Risk-Free Trial</span>\n      </p>\n"
+   },
+   {
+    "tag": "a",
+    "props": {
+     "href": "/risebands-demo/products/rise-bracelet-clasp",
+     "className": "link product__view-details animate-arrow"
+    },
+    "html": "\n            View full details\n            <svg\n  viewBox=\"0 0 14 10\"\n  fill=\"none\"\n  aria-hidden=\"true\"\n  focusable=\"false\"\n  class=\"icon icon-arrow\"\n  xmlns=\"http://www.w3.org/2000/svg\"\n>\n  <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M8.537.808a.5.5 0 01.817-.162l4 4a.5.5 0 010 .708l-4 4a.5.5 0 11-.708-.708L11.793 5.5H1a.5.5 0 010-1h10.793L8.646 1.354a.5.5 0 01-.109-.546z\" fill=\"currentColor\">\n</svg>\n          "
+   }
+  ]
+ },
+ "reviews": {
+  "average": 5.0,
+  "count": 2,
+  "histogram": [
+   {
+    "rating": 5,
+    "frequency": 2,
+    "percentage": 100
+   },
+   {
+    "rating": 4,
+    "frequency": 0,
+    "percentage": 0
+   },
+   {
+    "rating": 3,
+    "frequency": 0,
+    "percentage": 0
+   },
+   {
+    "rating": 2,
+    "frequency": 0,
+    "percentage": 0
+   },
+   {
+    "rating": 1,
+    "frequency": 0,
+    "percentage": 0
+   }
+  ],
+  "reviews": [
+   {
+    "id": "cdc9b9cc-840a-55ac-a359-c76be5337fa2",
+    "verified": true,
+    "rating": 5,
+    "date": "2026-07-06T20:39:59Z",
+    "author": "Anita",
+    "anonymous": false,
+    "title": "",
+    "body": "<p>Thank you</p>",
+    "pics": [],
+    "source": "review_written_in_shop_app"
+   },
+   {
+    "id": "01b97f4a-abbc-4003-bc46-ae5fc8398b16",
+    "verified": true,
+    "rating": 5,
+    "date": "2026-05-12T16:27:34Z",
+    "author": "Client vérifié",
+    "anonymous": false,
+    "title": "",
+    "body": "<p>Excellant</p>",
+    "pics": [],
+    "source": "review_collected_via_store_invitation"
+   }
+  ]
+ },
+ "kaching": null
+}

@@ -1,0 +1,232 @@
+{%- assign sid = section.id -%}
+<script src="{{ 'section-slider.js' | asset_url }}" defer="defer"></script>
+{%- style -%}
+  .section-{{ sid }}-padding {
+    padding-top: {{ section.settings.padding_top_mobile }}px;
+    padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-{{ sid }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+  .color-scheme-{{ sid }}.color-custom {
+    --color-background: {{ section.settings.background.red }}, {{ section.settings.background.green }}, {{ section.settings.background.blue }};
+    --gradient-background: {{ section.settings.background }};
+    --color-foreground: {{ section.settings.text_color.red }}, {{ section.settings.text_color.green }}, {{ section.settings.text_color.blue }};
+  }
+  .cards-color-scheme-{{ sid }}.color-custom {
+    --color-background: {{ section.settings.card_background.red }}, {{ section.settings.card_background.green }}, {{ section.settings.card_background.blue }};
+    --gradient-background: {{ section.settings.card_background }};
+    --color-foreground: {{ section.settings.text_color.red }}, {{ section.settings.text_color.green }}, {{ section.settings.text_color.blue }};
+  }
+  .icon-bar-{{ sid }} .icon-bar-card__symbol {
+    font-size: 4rem;
+    line-height: 1;
+  }
+{%- endstyle -%}
+<div
+  class="icon-bar icon-bar-{{ sid }} multicolumn animate-section animate--shown color-scheme-{{ sid }} color-custom gradient content-for-grouping always-display"
+  data-mobile-columns="1"
+>
+  <div
+    class="page-width mobile-full-page section-{{ sid }}-padding isolate"
+    style="--columns-desktop: {{ section.settings.columns_desktop }}; --columns-mobile: 1; --gap-desktop: 40px; --gap-mobile: 15px;"
+  >
+    {%- if section.settings.heading != blank -%}
+      <div class="animate-item animate-item--child index-0">
+        <div class="title-wrapper-with-link title-wrapper--self-padded-mobile title-wrapper--no-top-margin">
+          <h2
+            class="title heading heading-{{ sid }} center {{ section.settings.heading_size }} title-with-highlight-1--color title-with-highlight-2--italic"
+            style="--hightlight-1--color: #6d388b; --hightlight-1--underline-thickness: 2px; --hightlight-2--underline-thickness: 2px;"
+          >
+            {{ section.settings.heading }}
+          </h2>
+        </div>
+      </div>
+    {%- endif -%}
+    <splide-component
+      data-rise-slider
+      data-type="slide"
+      data-autoplay="false"
+      data-arrows-color="inverse"
+      data-dots-color="inverse"
+      data-slides-desktop="{{ section.settings.columns_desktop }}"
+      data-gap-desktop="40"
+      data-side-padding-desktop="0"
+      data-slides-mobile="1"
+      data-gap-mobile="15"
+      data-side-padding-mobile="15"
+      data-destroy-desktop="true"
+    >
+      <div class="splide splide--desktop-dots-hidden splide--mobile-dots-hidden splide--desktop-arrows-hidden splide--desktop-arrows-outside splide--mobile-arrows-hidden splide--transparent-arrows splide--destroy-desktop">
+        <div class="splide__track">
+          <ul class="splide__list">
+            {%- for block in section.blocks -%}
+              <li class="splide__slide" {{ block.shopify_attributes }}>
+                <div class="splide__slide__container" style="--index: {{ forloop.index }};">
+                  <div class="icon-bar-card icon-bar-card--vertical multicolumn-card center content-container cards-color-scheme-{{ sid }} color-custom gradient multicolumn--same-bgs animate-item animate-item--child">
+                    <div class="icon-bar-card__icon icon-bar-card__icon--medium text-color-accent-1 flex-shrink-0">
+                      {%- if block.settings.image != blank -%}
+                        {{ block.settings.image | image_url: width: 160 | image_tag: loading: 'lazy', role: 'presentation', alt: '' }}
+                      {%- else -%}
+                        <span class="material-icon material-symbols-outlined icon-bar-card__symbol" aria-hidden="true">{{ block.settings.icon }}</span>
+                      {%- endif -%}
+                    </div>
+                    <div class="multicolumn-card__info">
+                      {%- if block.settings.title != blank -%}
+                        <h3 class="h4">{{ block.settings.title }}</h3>
+                      {%- endif -%}
+                      <div class="rte">{{ block.settings.text }}</div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+            {%- endfor -%}
+          </ul>
+        </div>
+        <div class="splide__dots-and-arrows">
+          <ul class="splide__pagination"></ul>
+          <div class="splide__arrows"></div>
+        </div>
+      </div>
+    </splide-component>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Icon bar",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Get in touch with our team"
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "label": "Heading size",
+      "options": [
+        { "value": "h1", "label": "Large" },
+        { "value": "h2", "label": "Medium" }
+      ],
+      "default": "h2"
+    },
+    {
+      "type": "range",
+      "id": "columns_desktop",
+      "label": "Columns (desktop)",
+      "min": 1,
+      "max": 6,
+      "step": 1,
+      "default": 4
+    },
+    {
+      "type": "color",
+      "id": "background",
+      "label": "Background",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "card_background",
+      "label": "Card background",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text",
+      "default": "#2e2a39"
+    },
+    {
+      "type": "header",
+      "content": "Section padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top padding (desktop)",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom padding (desktop)",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "default": 48
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "label": "Top padding (mobile)",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "default": 26
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "label": "Bottom padding (mobile)",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "default": 36
+    }
+  ],
+  "blocks": [
+    {
+      "type": "item",
+      "name": "Icon",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Icon image",
+          "info": "Original: email.png"
+        },
+        {
+          "type": "text",
+          "id": "icon",
+          "label": "Fallback icon (Material Symbols name)",
+          "default": "mail"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        },
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "Text",
+          "default": "<p>Send an email to support@risebands.com</p>"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Icon bar",
+      "blocks": [
+        { "type": "item" }
+      ]
+    }
+  ]
+}
+{% endschema %}

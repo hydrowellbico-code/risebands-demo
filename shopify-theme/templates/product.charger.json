@@ -1,0 +1,316 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "badge": {
+          "type": "judgeme_badge",
+          "settings": {
+            "rating": "4.55",
+            "count": 44,
+            "suffix": "reviews",
+            "anchor": "judgeme_product_reviews",
+            "margin_top": 0,
+            "margin_bottom": 0
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "alignment": "left",
+            "size_desktop": 36,
+            "size_mobile": 26,
+            "margin_top": 9,
+            "margin_bottom": 9
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "margin_top": 9,
+            "margin_bottom": 15
+          }
+        },
+        "installments": {
+          "type": "installments",
+          "settings": {
+            "margin_top": 0,
+            "margin_bottom": 9
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "hidden_options": "",
+            "hide_picker": false,
+            "show_selected_value": true,
+            "margin_top": 15,
+            "margin_bottom": 15
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "button_label": "Add to cart",
+            "button_color": "#b46f31",
+            "button_text_color": "#ffffff",
+            "show_dynamic_checkout": false,
+            "margin_top": 15,
+            "margin_bottom": 9
+          }
+        },
+        "icon_text_1": {
+          "type": "icon_text",
+          "settings": {
+            "icon_1": "verified_user",
+            "text_1": "100 Nights Risk-Free Trial",
+            "alignment": "center",
+            "text_color": "#13294b",
+            "icon_color": "#13294b",
+            "background": "",
+            "corner_radius": 0,
+            "padding": 0,
+            "text_size_desktop": 16,
+            "text_size_mobile": 14,
+            "margin_top": 3,
+            "margin_bottom": 3
+          }
+        }
+      },
+      "block_order": [
+        "badge",
+        "title",
+        "price",
+        "installments",
+        "variant_picker",
+        "buy_buttons",
+        "icon_text_1"
+      ],
+      "settings": {
+        "update_url": true,
+        "sticky": true,
+        "desktop_thumbnails": 5,
+        "mobile_thumbnails": 5,
+        "mobile_media_radius": 8,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 16
+      }
+    },
+    "related_products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "quick_add": true,
+        "padding_top_mobile": 28,
+        "padding_bottom_mobile": 18,
+        "padding_top": 36,
+        "padding_bottom": 24
+      }
+    },
+    "icon_bar": {
+      "type": "icon-bar",
+      "blocks": {
+        "item_1": {
+          "type": "item",
+          "settings": {
+            "icon": "mail",
+            "title": "",
+            "text": "<p>Send an email to support@risebands.com</p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_1"
+      ],
+      "settings": {
+        "heading": "Get in touch with our team",
+        "heading_size": "h2",
+        "columns_desktop": 4,
+        "background": "#ffffff",
+        "card_background": "#ffffff",
+        "text_color": "#2e2a39",
+        "padding_top_mobile": 28,
+        "padding_bottom_mobile": 36,
+        "padding_top": 36,
+        "padding_bottom": 48
+      }
+    },
+    "reviews": {
+      "type": "product-reviews",
+      "blocks": {
+        "review_1": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "03/14/2026",
+            "author": "Client vérifié",
+            "verified": "verified",
+            "title": "",
+            "body": "<p>Proper plug, the shipping was quick. Service is good.</p>",
+            "note": ""
+          }
+        },
+        "review_2": {
+          "type": "review",
+          "settings": {
+            "rating": 1,
+            "date": "10/10/2026",
+            "author": "Harry",
+            "verified": "shop",
+            "title": "",
+            "body": "<p>Didn’t even get to use them.</p>",
+            "note": "Review written in Shop App"
+          }
+        },
+        "review_3": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "10/03/2026",
+            "author": "Bryan",
+            "verified": "shop",
+            "title": "",
+            "body": "<p>That’s better for charger of rise watch good</p>",
+            "note": "Review written in Shop App"
+          }
+        },
+        "review_4": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "09/18/2026",
+            "author": "Anonymous",
+            "verified": "verified",
+            "title": "",
+            "body": "<p>It’s helpful</p>",
+            "note": ""
+          }
+        },
+        "review_5": {
+          "type": "review",
+          "settings": {
+            "rating": 3,
+            "date": "08/18/2026",
+            "author": "Anonymous",
+            "verified": "verified",
+            "title": "",
+            "body": "<p>Order wrong plug should be Australia plug diff oversea plug work well</p>",
+            "note": ""
+          }
+        },
+        "review_6": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "08/12/2026",
+            "author": "Eduardo Daniel Ortiz Morales",
+            "verified": "verified",
+            "title": "",
+            "body": "<p>Mejor</p>",
+            "note": ""
+          }
+        },
+        "review_7": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "07/26/2026",
+            "author": "Gowan",
+            "verified": "shop",
+            "title": "",
+            "body": "<p>Thank u</p>",
+            "note": "Review written in Shop App"
+          }
+        },
+        "review_8": {
+          "type": "review",
+          "settings": {
+            "rating": 3,
+            "date": "07/21/2026",
+            "author": "Client vérifié",
+            "verified": "shop",
+            "title": "",
+            "body": "<p>I didnt realize you cab charge it with any USB block. Dont buy this unless you just want it because you dont need it to charge the band.</p>",
+            "note": "Review written in Shop App"
+          }
+        },
+        "review_9": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "06/08/2026",
+            "author": "Ryan",
+            "verified": "shop",
+            "title": "",
+            "body": "<p>Easy charger for Rise Watch</p>",
+            "note": "Review written in Shop App"
+          }
+        },
+        "review_10": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "06/04/2026",
+            "author": "Lily",
+            "verified": "shop",
+            "title": "",
+            "body": "<p>It cool</p>",
+            "note": "Review written in Shop App"
+          }
+        }
+      },
+      "block_order": [
+        "review_1",
+        "review_2",
+        "review_3",
+        "review_4",
+        "review_5",
+        "review_6",
+        "review_7",
+        "review_8",
+        "review_9",
+        "review_10"
+      ],
+      "settings": {
+        "title": "Customer Reviews",
+        "average": "4.55",
+        "count": 44,
+        "count_5": 37,
+        "count_4": 1,
+        "count_3": 2,
+        "count_2": 1,
+        "count_1": 3,
+        "show_sort": true,
+        "show_load_more": true,
+        "per_page": 10,
+        "anchor": "judgeme_product_reviews",
+        "padding_top": 0,
+        "padding_bottom": 36,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 26
+      }
+    },
+    "divider": {
+      "type": "section-divider",
+      "settings": {
+        "shape_color": "#13294b",
+        "background_color": "#ffffff",
+        "top_padding": 0,
+        "bottom_padding": 0,
+        "flip": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "related_products",
+    "icon_bar",
+    "reviews",
+    "divider"
+  ]
+}

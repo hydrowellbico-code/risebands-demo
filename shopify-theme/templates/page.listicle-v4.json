@@ -1,0 +1,14 @@
+{
+  "layout": "builder-bare",
+  "sections": {
+    "main": {
+      "type": "adv-listicle-v4",
+      "settings": {
+        "product_handle": "deaf-band"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

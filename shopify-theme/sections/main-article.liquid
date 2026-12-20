@@ -1,0 +1,120 @@
+{%- assign sid = section.id -%}
+{{ 'section-main-blog.css' | asset_url | stylesheet_tag }}
+<article class="article-template" itemscope itemtype="http://schema.org/BlogPosting">
+  {%- assign article_alt = article.image.alt | default: article.title -%}
+  {%- if section.settings.show_image and article.image -%}
+    <div class="article-template__hero-container">
+      <div class="article-template__hero-{{ section.settings.image_height }} media" style="padding-bottom: {% if section.settings.image_height == 'adapt' %}{{ 1 | divided_by: article.image.aspect_ratio | times: 100 }}{% elsif section.settings.image_height == 'small' %}35{% else %}50{% endif %}%;">
+        {{ article.image | image_url: width: 1920 | image_tag: loading: 'eager', fetchpriority: 'high', sizes: '100vw', widths: '375, 750, 1100, 1500, 1920', alt: article_alt, itemprop: 'image' }}
+      </div>
+    </div>
+  {%- endif -%}
+  <div class="page-width page-width--narrow">
+    <header class="article-template__header">
+      <h1 class="article-template__title h1" itemprop="headline">{{ article.title | escape }}</h1>
+      <p class="caption-with-letter-spacing">
+        {%- if section.settings.show_date -%}
+          <span class="circle-divider" itemprop="dateCreated pubdate datePublished">{{ article.published_at | time_tag: format: 'date' }}</span>
+        {%- endif -%}
+        {%- if section.settings.show_author -%}
+          <span itemprop="author" itemscope itemtype="http://schema.org/Person"><span itemprop="name">{{ article.author }}</span></span>
+        {%- endif -%}
+      </p>
+    </header>
+    <div class="article-template__content rte" itemprop="articleBody">
+      {{ article.content }}
+    </div>
+    {%- if section.settings.show_share -%}
+      <p class="article-template__share">
+        <a class="link" href="https://www.facebook.com/sharer/sharer.php?u={{ shop.url | append: article.url | url_encode }}" target="_blank" rel="noopener">Share on Facebook</a>
+      </p>
+    {%- endif -%}
+    {%- if blog.comments_enabled? -%}
+      <div class="article-template__comments">
+        {%- if article.comments_count > 0 -%}
+          <h2 class="h3">{{ article.comments_count }} comments</h2>
+          {%- paginate article.comments by 5 -%}
+            {%- for comment in article.comments -%}
+              <article class="article-template__comment">
+                <div class="rte">{{ comment.content }}</div>
+                <p class="caption-with-letter-spacing">{{ comment.author }} · {{ comment.created_at | time_tag: format: 'date' }}</p>
+              </article>
+            {%- endfor -%}
+          {%- endpaginate -%}
+        {%- endif -%}
+        {%- form 'new_comment', article -%}
+          <h2 class="h3">Leave a comment</h2>
+          {%- if form.posted_successfully? -%}
+            <p class="form__message">Your comment was posted{% if blog.moderated? %} and is awaiting approval{% endif %}.</p>
+          {%- elsif form.errors -%}
+            <p class="form__message" role="alert">{{ form.errors | default_errors }}</p>
+          {%- endif -%}
+          <div class="field">
+            <input type="text" name="comment[author]" id="CommentAuthor-{{ sid }}" class="field__input" autocomplete="name" value="{{ form.author }}" placeholder="Name" required>
+            <label class="field__label" for="CommentAuthor-{{ sid }}">Name</label>
+          </div>
+          <div class="field">
+            <input type="email" name="comment[email]" id="CommentEmail-{{ sid }}" class="field__input" autocomplete="email" value="{{ form.email }}" placeholder="Email" required>
+            <label class="field__label" for="CommentEmail-{{ sid }}">Email</label>
+          </div>
+          <div class="field">
+            <textarea rows="5" name="comment[body]" id="CommentBody-{{ sid }}" class="text-area field__input" placeholder="Comment" required>{{ form.body }}</textarea>
+            <label class="form__label field__label" for="CommentBody-{{ sid }}">Comment</label>
+          </div>
+          <button type="submit" class="button">Post comment</button>
+        {%- endform -%}
+      </div>
+    {%- endif -%}
+    <div class="article-template__back">
+      <a href="{{ blog.url }}" class="article-template__link link animate-arrow">
+        <svg viewBox="0 0 14 10" fill="none" aria-hidden="true" focusable="false" class="icon icon-arrow" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M8.537.808a.5.5 0 01.817-.162l4 4a.5.5 0 010 .708l-4 4a.5.5 0 11-.708-.708L11.793 5.5H1a.5.5 0 010-1h10.793L8.646 1.354a.5.5 0 01-.109-.546z" fill="currentColor"/></svg>
+        Back to {{ blog.title | escape }}
+      </a>
+    </div>
+  </div>
+</article>
+
+{% schema %}
+{
+  "name": "Blog post",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "show_image",
+      "label": "Show featured image",
+      "default": true
+    },
+    {
+      "type": "select",
+      "id": "image_height",
+      "label": "Image height",
+      "options": [
+        { "value": "adapt", "label": "Adapt to image" },
+        { "value": "small", "label": "Small" },
+        { "value": "medium", "label": "Medium" }
+      ],
+      "default": "adapt"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_date",
+      "label": "Show date",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_author",
+      "label": "Show author",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "show_share",
+      "label": "Show share link",
+      "default": true
+    }
+  ]
+}
+{% endschema %}

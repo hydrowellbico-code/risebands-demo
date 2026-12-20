@@ -1,0 +1,141 @@
+{%- assign sid = section.id -%}
+{%- style -%}
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+  .section-{{ sid }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round }}px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-{{ sid }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+  #{{ section.settings.anchor | default: 'offer' | handle }}.presell-offer__anchor {
+    scroll-margin-top: 9rem;
+  }
+  #shopify-section-{{ sid }} .presell-offer__header {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+  #shopify-section-{{ sid }} .presell-offer__header h2 {
+    margin: 0 0 1rem;
+  }
+  #shopify-section-{{ sid }} .presell-offer__subtext {
+    margin: 0 auto;
+    max-width: 62rem;
+  }
+  #shopify-section-{{ sid }} .presell-offer__apps {
+    max-width: 650px;
+    margin: 0 auto;
+  }
+{%- endstyle -%}
+<div id="{{ section.settings.anchor | default: 'offer' | handle }}" class="presell-offer__anchor {{ section.settings.color_scheme }} gradient section-{{ sid }}-padding">
+  <div class="page-width">
+    {%- if section.settings.heading != blank or section.settings.subtext != blank -%}
+      <div class="presell-offer__header">
+        {%- if section.settings.heading != blank -%}
+          <h2 class="h1">{{ section.settings.heading }}</h2>
+        {%- endif -%}
+        {%- if section.settings.subtext != blank -%}
+          <div class="presell-offer__subtext rte">{{ section.settings.subtext }}</div>
+        {%- endif -%}
+      </div>
+    {%- endif -%}
+    <div class="presell-offer__apps">
+      {%- for block in section.blocks -%}
+        {%- case block.type -%}
+          {%- when '@app' -%}
+            {% render block %}
+          {%- when 'liquid' -%}
+            <div {{ block.shopify_attributes }}>{{ block.settings.custom_liquid }}</div>
+        {%- endcase -%}
+      {%- endfor -%}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Presell offer anchor",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "paragraph",
+      "content": "Target of the \"#offer\" buttons. Place it right above the product section of the page."
+    },
+    {
+      "type": "text",
+      "id": "anchor",
+      "label": "Anchor id",
+      "default": "offer"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading"
+    },
+    {
+      "type": "richtext",
+      "id": "subtext",
+      "label": "Text"
+    },
+    {
+      "type": "select",
+      "id": "color_scheme",
+      "label": "Color scheme",
+      "options": [
+        { "value": "color-background-1", "label": "Background 1" },
+        { "value": "color-background-2", "label": "Background 2" }
+      ],
+      "default": "color-background-1"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top padding",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom padding",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 0
+    }
+  ],
+  "blocks": [
+    {
+      "type": "@app"
+    },
+    {
+      "type": "liquid",
+      "name": "Custom liquid",
+      "settings": [
+        {
+          "type": "liquid",
+          "id": "custom_liquid",
+          "label": "Custom liquid"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Presell offer anchor"
+    }
+  ]
+}
+{% endschema %}

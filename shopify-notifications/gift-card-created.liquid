@@ -1,0 +1,201 @@
+{%- comment -%}
+  Gift card created — RISE (risebands.com) art direction.
+  Paste into: Settings > Notifications > Customer notifications > Gift card created > Edit code.
+  Sent for the RISE Digital Gift Card ($65 / $115 / $165).
+{%- endcomment -%}
+
+{%- assign head_font = "Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" -%}
+{%- assign body_font = "Mulish, Muli, 'Helvetica Neue', Helvetica, Arial, sans-serif" -%}
+{%- assign navy = '#13294b' -%}
+{%- assign copper = '#b46f31' -%}
+{%- assign muted = '#5b6b84' -%}
+{%- assign rule = '#e4e7ec' -%}
+{%- assign page_bg = '#f9f9f9' -%}
+{%- assign cream = '#fdf6f0' -%}
+{%- assign support_email = 'support@risebands.com' -%}
+{%- comment -%} support@risebands.com is the address published on the RISE shipping and refund pages. Swap for {{ shop.email }} if needed. {%- endcomment -%}
+{%- assign copy = "font-family:Mulish, Muli, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size:14px; line-height:23px; color:#13294b;" -%}
+{%- assign small = "font-family:Mulish, Muli, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size:13px; line-height:20px; color:#5b6b84;" -%}
+{%- assign eyebrow = "font-family:Mulish, Muli, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size:11px; line-height:16px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase;" -%}
+{%- assign recipient_name = gift_card.recipient.nickname | default: gift_card.recipient.name | default: gift_card.customer.first_name | default: customer.first_name -%}
+{%- capture preheader -%}Here&rsquo;s your {{ gift_card.initial_value | money }} RISE gift card.{%- endcapture -%}
+{%- assign kicker = 'RISE Digital Gift Card' -%}
+{%- capture title -%}{% if recipient_name != blank %}{{ recipient_name }}, here&rsquo;s{% else %}Here&rsquo;s{% endif %} your {{ gift_card.initial_value | money }} gift card{%- endcapture -%}
+{%- capture intro -%}Use it on anything at RISE &mdash; the Rise Band, the Rise Doorbell, chargers or bracelets. Enter the code below at checkout.{%- endcapture -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="x-apple-disable-message-reformatting">
+  <meta name="format-detection" content="telephone=no, address=no, email=no">
+  <meta name="color-scheme" content="light only">
+  <meta name="supported-color-schemes" content="light only">
+  <title>Your RISE gift card</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Mulish:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root { color-scheme: light only; supported-color-schemes: light only; }
+    body { margin:0; padding:0; -webkit-text-size-adjust:100%; -ms-text-size-adjust:100%; }
+    table { border-collapse:collapse; mso-table-lspace:0; mso-table-rspace:0; }
+    img { border:0; outline:none; text-decoration:none; -ms-interpolation-mode:bicubic; }
+    a { text-decoration:none; }
+    @media (prefers-color-scheme: dark) {
+      .bg-page { background:#f9f9f9 !important; }
+      .bg-white { background:#ffffff !important; }
+      .bg-cream { background:#fdf6f0 !important; }
+      .bg-navy { background:#13294b !important; }
+      .bg-copper { background:#b46f31 !important; }
+      .t-navy { color:#13294b !important; }
+      .t-white { color:#ffffff !important; }
+      .t-copper { color:#b46f31 !important; }
+    }
+    [data-ogsc] .t-navy { color:#13294b !important; }
+    [data-ogsc] .t-white { color:#ffffff !important; }
+    [data-ogsc] .t-copper { color:#b46f31 !important; }
+    [data-ogsb] .bg-page { background:#f9f9f9 !important; }
+    [data-ogsb] .bg-white { background:#ffffff !important; }
+    [data-ogsb] .bg-cream { background:#fdf6f0 !important; }
+    [data-ogsb] .bg-navy { background:#13294b !important; }
+    [data-ogsb] .bg-copper { background:#b46f31 !important; }
+    @media (max-width: 599px) {
+      .container { width:100% !important; }
+      .px { padding-left:20px !important; padding-right:20px !important; }
+      .stack { display:block !important; width:100% !important; box-sizing:border-box !important; padding:0 0 22px 0 !important; border-left:0 !important; border-right:0 !important; }
+      .h1 { font-size:24px !important; line-height:31px !important; }
+      .img-cell { width:84px !important; }
+      .img-cell img { width:72px !important; }
+      .nav a { padding:0 5px !important; }
+      .btn a { padding:14px 26px !important; }
+      .hide-sm { display:none !important; }
+    }
+  </style>
+</head>
+<body class="bg-page" style="margin:0; padding:0; background:#f9f9f9;">
+  <div style="display:none; max-height:0; max-width:0; overflow:hidden; opacity:0; mso-hide:all;">{{ preheader }}&#8202;&zwnj;&nbsp;&#8202;&zwnj;&nbsp;&#8202;&zwnj;&nbsp;&#8202;&zwnj;&nbsp;&#8202;&zwnj;&nbsp;</div>
+
+  <table role="presentation" class="bg-page" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f9f9f9;">
+    <tr>
+      <td align="center" style="padding:0;">
+        <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px; max-width:600px;">
+
+          <!-- Ticker bar -->
+          <tr>
+            <td class="bg-copper t-white" align="center" bgcolor="#b46f31" style="background-color:#b46f31; background-image:linear-gradient(54deg, #c68341, #6f3309); padding:9px 16px; font-family:{{ body_font }}; font-size:11px; line-height:16px; font-weight:700; color:#ffffff;">Proudly Supporting Deaf Charities<span class="hide-sm">&nbsp;&nbsp;&middot;&nbsp;&nbsp;100-Night Risk-Free Trial&nbsp;&nbsp;&middot;&nbsp;&nbsp;50,267+ Deaf &amp; HoH Customers</span></td>
+          </tr>
+
+          <!-- Logo + navigation -->
+          <tr>
+            <td class="bg-white" bgcolor="#ffffff" style="background:#ffffff; padding:22px 32px 18px; border-bottom:1px solid {{ rule }};">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td align="center" style="padding:0 0 14px;">
+                    <a href="{{ shop.url }}" style="text-decoration:none;">
+                      {%- if shop.email_logo_url != blank -%}
+                        <img src="{{ shop.email_logo_url }}" alt="RISE" width="{{ shop.email_logo_width | default: 120 }}" style="display:block; margin:0 auto; height:auto;">
+                      {%- else -%}
+                        <span class="t-copper" style="font-family:{{ head_font }}; font-size:32px; line-height:36px; font-weight:400; letter-spacing:10px; color:#d98c2b;">RISE</span>
+                      {%- endif -%}
+                    </a>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="nav" align="center" style="font-family:{{ body_font }}; font-size:12px; line-height:18px; color:{{ navy }};">
+                    <a href="{{ shop.url }}" class="t-navy" style="color:{{ navy }}; padding:0 9px;">Home</a><a href="{{ shop.url }}/pages/contact" class="t-navy" style="color:{{ navy }}; padding:0 9px;">Contact Us</a><a href="{{ shop.url }}/tools/tracking" class="t-navy" style="color:{{ navy }}; padding:0 9px;">Track my order</a><a href="{{ shop.url }}/pages/instructions" class="t-navy" style="color:{{ navy }}; padding:0 9px;">Instructions</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Message -->
+          <tr>
+            <td class="px bg-white" align="center" bgcolor="#ffffff" style="background:#ffffff; padding:40px 56px 40px;">
+              <p class="t-copper" style="margin:0 0 12px; {{ eyebrow }} color:{{ copper }};">{{ kicker }}</p>
+              <h1 class="h1 t-navy" style="margin:0 0 16px; font-family:{{ head_font }}; font-size:28px; line-height:36px; font-weight:400; letter-spacing:0.5px; color:{{ navy }};">{{ title }}</h1>
+              <p style="margin:0 0 4px; {{ copy }}">{{ intro }}</p>
+              
+            </td>
+          </tr>
+
+          {%- if gift_card.message != blank -%}
+          <tr>
+            <td class="px bg-white" bgcolor="#ffffff" style="background:#ffffff; padding:0px 40px 28px;">
+
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td style="border-left:3px solid {{ copper }}; padding:4px 0 4px 18px;">
+                    <p style="margin:0 0 6px; font-family:{{ head_font }}; font-size:16px; line-height:24px; font-style:italic; color:{{ navy }};">&ldquo;{{ gift_card.message }}&rdquo;</p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          {%- endif -%}
+
+          <tr>
+            <td class="px bg-white" bgcolor="#ffffff" style="background:#ffffff; padding:0px 40px 32px;">
+
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td class="bg-navy" bgcolor="#13294b" align="center" style="background:#13294b; border-radius:10px; padding:34px 28px 30px;">
+                    <p style="margin:0 0 22px; font-family:{{ head_font }}; font-size:26px; line-height:30px; letter-spacing:9px; color:#e3a66a;">RISE</p>
+                    <p style="margin:0 0 6px; {{ eyebrow }} color:#c3cad6;">Gift card value</p>
+                    <p class="t-white" style="margin:0 0 22px; font-family:{{ head_font }}; font-size:40px; line-height:46px; font-weight:600; color:#ffffff;">{{ gift_card.balance | default: gift_card.initial_value | money }}</p>
+                    <p style="margin:0 0 8px; {{ eyebrow }} color:#c3cad6;">Your code</p>
+                    <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center">
+                      <tr>
+                        <td class="bg-white" bgcolor="#ffffff" style="background:#ffffff; border-radius:6px; padding:12px 22px; font-family:'Courier New', Courier, monospace; font-size:20px; line-height:26px; font-weight:700; letter-spacing:3px; color:{{ navy }};">{{ gift_card.code }}</td>
+                      </tr>
+                    </table>
+                    {%- if gift_card.expires_on -%}
+                    <p style="margin:16px 0 0; font-family:{{ body_font }}; font-size:12px; line-height:18px; color:#c3cad6;">Expires {{ gift_card.expires_on | date: '%B %-d, %Y' }}</p>
+                    {%- endif -%}
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <tr>
+            <td class="px bg-white" bgcolor="#ffffff" style="background:#ffffff; padding:0px 40px 32px;">
+<table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="margin:0 auto;">
+                <tr>
+                  <td class="btn bg-copper" align="center" bgcolor="#b46f31" style="background:#b46f31; border-radius:6px;">
+                    <a href="{{ shop.url }}" class="t-white" style="display:inline-block; padding:15px 40px; border-radius:6px; font-family:{{ body_font }}; font-size:14px; line-height:18px; font-weight:700; letter-spacing:1px; text-transform:uppercase; color:#ffffff; text-decoration:none;">Shop RISE</a>
+                  </td>
+                </tr>
+              </table>
+              {%- if gift_card.url != blank -%}
+              <p style="margin:18px 0 0; {{ small }}" align="center"><a href="{{ gift_card.url }}" class="t-navy" style="color:{{ navy }}; text-decoration:underline;">View gift card</a>{%- if gift_card.pass_url != blank -%} &nbsp;&middot;&nbsp; <a href="{{ gift_card.pass_url }}" class="t-navy" style="color:{{ navy }}; text-decoration:underline;">Add to Apple Wallet</a>{%- endif -%}</p>
+              {%- endif -%}
+            </td>
+          </tr>
+
+          <tr>
+            <td class="px bg-white" bgcolor="#ffffff" style="background:#ffffff; padding:0px 40px 36px;">
+              <p class="t-navy" style="margin:0 0 12px; font-family:{{ head_font }}; font-size:18px; line-height:24px; font-weight:400; color:{{ navy }};">How to use it</p>
+              <p style="margin:0 0 8px; {{ copy }} font-size:13px; line-height:21px;">Add items to your cart, then enter the code in the gift card field at checkout. Any remaining balance stays on the card for your next order.</p>
+              <p style="margin:0; {{ small }} font-size:12px;">Digital items, including gift cards, are not eligible for refunds. Questions? <a href="mailto:{{ support_email }}" class="t-navy" style="color:{{ navy }}; text-decoration:underline;">{{ support_email }}</a></p>
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td class="px bg-navy" bgcolor="#13294b" style="background:#13294b; padding:38px 40px 34px;" align="center">
+              <p class="t-white" style="margin:0 0 8px; font-family:{{ head_font }}; font-size:20px; line-height:27px; font-weight:400; color:#ffffff;">Wake up on your own. Every morning.</p>
+              <p style="margin:0 0 24px; font-family:{{ body_font }}; font-size:13px; line-height:20px; color:#c3cad6;">Join 50,267+ Deaf &amp; HoH customers.</p>
+              <p class="nav" style="margin:0 0 22px; font-family:{{ body_font }}; font-size:12px; line-height:22px;">
+                <a href="{{ shop.url }}/pages/instructions" class="t-white" style="color:#ffffff; padding:0 8px;">Instructions</a><a href="{{ shop.url }}/tools/tracking" class="t-white" style="color:#ffffff; padding:0 8px;">Track my order</a><a href="{{ shop.url }}/pages/contact" class="t-white" style="color:#ffffff; padding:0 8px;">Contact Us</a><br>
+                <a href="{{ shop.url }}/pages/refund-policy" class="t-white" style="color:#ffffff; padding:0 8px;">Refund Policy</a><a href="{{ shop.url }}/pages/shipping-information" class="t-white" style="color:#ffffff; padding:0 8px;">Shipping Information</a><a href="{{ shop.url }}/pages/privacy-policy" class="t-white" style="color:#ffffff; padding:0 8px;">Privacy Policy</a>
+              </p>
+              <p style="margin:0 0 6px; font-family:{{ body_font }}; font-size:12px; line-height:18px; color:#c3cad6;"><a href="mailto:{{ support_email }}" class="t-white" style="color:#ffffff; text-decoration:underline;">{{ support_email }}</a></p>
+              <p style="margin:0; font-family:{{ body_font }}; font-size:11px; line-height:18px; color:#8c99ad;">&copy; {{ 'now' | date: '%Y' }}, RISE &nbsp;&middot;&nbsp; Proudly Supporting Deaf Charities</p>
+            </td>
+          </tr>
+
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

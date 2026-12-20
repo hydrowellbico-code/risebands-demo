@@ -1,0 +1,317 @@
+{%- comment -%}
+  "Mystery Discount" quiz popup (Alia on the live store), native version:
+  step 1 = question + answer blocks → step 2 = email (Shopify customer form, contact[tags] = base tags + answer tag)
+  → step 3 = thank you. Shown once per browser session (sessionStorage), after a delay.
+{%- endcomment -%}
+{%- liquid
+  assign answers = section.blocks | where: 'type', 'answer'
+  assign disabled = false
+  if settings.promo_popup_enable == false or section.settings.enable == false
+    assign disabled = true
+  endif
+  if section.settings.hide_for_customers and customer
+    assign disabled = true
+  endif
+-%}
+{%- unless disabled and request.design_mode == false -%}
+  {{ 'promo-popup.css' | asset_url | stylesheet_tag }}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300..700&display=swap">
+  <style>
+    #PromoPopup-{{ section.id }} {
+      --pp-accent: {{ section.settings.accent.red }}, {{ section.settings.accent.green }}, {{ section.settings.accent.blue }};
+      --pp-accent-2: {{ section.settings.accent_2.red }}, {{ section.settings.accent_2.green }}, {{ section.settings.accent_2.blue }};
+      --pp-primary: {{ section.settings.text_color.red }}, {{ section.settings.text_color.green }}, {{ section.settings.text_color.blue }};
+      --pp-background: {{ section.settings.background.red }}, {{ section.settings.background.green }}, {{ section.settings.background.blue }};
+    }
+  </style>
+
+  {%- capture heading -%}
+    <div class="promo-popup__heading">
+      {%- if section.settings.pre_title != blank -%}
+        <p class="promo-popup__pre" role="heading" aria-level="2">{{ section.settings.pre_title | escape }}</p>
+      {%- endif -%}
+      {%- if section.settings.title != blank -%}
+        <p class="promo-popup__title" role="heading" aria-level="1">{{ section.settings.title | escape }}</p>
+      {%- endif -%}
+    </div>
+  {%- endcapture -%}
+
+  {%- form 'customer', id: 'PromoPopupForm', class: 'promo-popup__form-shell' -%}
+    {%- assign posted = form.posted_successfully? -%}
+    <promo-popup
+      id="PromoPopup-{{ section.id }}"
+      class="promo-popup"
+      hidden
+      data-delay="{{ section.settings.delay }}"
+      {% if disabled %}data-disabled{% endif %}
+      {% if posted %}data-posted="true"{% endif %}
+    >
+      <div class="promo-popup__root" role="dialog" aria-modal="true" aria-label="{{ section.settings.title | default: section.settings.pre_title | escape }}" tabindex="-1">
+        <div class="promo-popup__content">
+          {%- if section.settings.logo != blank -%}
+            {{ section.settings.logo | image_url: width: 320 | image_tag: class: 'promo-popup__logo', alt: shop.name, loading: 'lazy', width: 160 }}
+          {%- else -%}
+            <img class="promo-popup__logo" src="{{ 'popup-logo.webp' | asset_url }}" alt="{{ shop.name | escape }}" width="160" height="56" loading="lazy">
+          {%- endif -%}
+
+          {%- if answers.size > 0 -%}
+            <div class="promo-popup__step" data-step="quiz">
+              {{ heading }}
+              {%- if section.settings.question != blank -%}
+                <p class="promo-popup__question">{{ section.settings.question | escape }}</p>
+              {%- endif -%}
+              <div class="promo-popup__answers">
+                {%- for block in answers -%}
+                  <button
+                    type="button"
+                    class="promo-popup__button"
+                    data-answer="{{ block.settings.tag | default: block.settings.label | escape }}"
+                    {{ block.shopify_attributes }}
+                  >
+                    {{ block.settings.label | escape }}
+                  </button>
+                {%- endfor -%}
+                {%- if section.settings.skip_label != blank -%}
+                  <button type="button" class="promo-popup__plain" data-answer="{{ section.settings.skip_tag | escape }}">
+                    {{ section.settings.skip_label | escape }}
+                  </button>
+                {%- endif -%}
+              </div>
+            </div>
+          {%- endif -%}
+
+          <div class="promo-popup__step" data-step="email"{% if answers.size > 0 %} hidden{% endif %}>
+            {{ heading }}
+            {%- if section.settings.email_text != blank -%}
+              <p class="promo-popup__text">{{ section.settings.email_text | escape }}</p>
+            {%- endif -%}
+            <div class="promo-popup__form">
+              <input type="hidden" name="contact[tags]" value="{{ section.settings.tags | escape }}" data-base-tags="{{ section.settings.tags | escape }}">
+              <input
+                class="promo-popup__input"
+                id="PromoPopupEmail-{{ section.id }}"
+                type="email"
+                name="contact[email]"
+                placeholder="{{ section.settings.email_placeholder | escape }}"
+                autocomplete="email"
+                aria-label="{{ 'sections.popup.email_label' | t }}"
+                aria-required="true"
+              >
+              <p class="promo-popup__error" role="alert">{{ 'sections.popup.invalid_email' | t }}</p>
+              <button type="submit" class="promo-popup__button">{{ section.settings.submit_label | escape }}</button>
+            </div>
+          </div>
+
+          <div class="promo-popup__step" data-step="done" hidden>
+            <div class="promo-popup__heading">
+              <p class="promo-popup__done-title" role="heading" aria-level="2">{{ section.settings.success_title | escape }}</p>
+            </div>
+            {%- if section.settings.success_text != blank -%}
+              <p class="promo-popup__text">
+                {{- section.settings.success_text | escape | replace: '[email]', '<span data-email-echo></span>' -}}
+              </p>
+            {%- endif -%}
+            <div class="promo-popup__actions">
+              <button type="button" class="promo-popup__button" data-popup-close>{{ section.settings.success_button | escape }}</button>
+            </div>
+          </div>
+        </div>
+
+        <button type="button" class="promo-popup__close" aria-label="{{ 'sections.popup.close' | t }}" data-popup-close>
+          <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 24 24" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path fill="none" d="M0 0h24v24H0z"></path><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+        </button>
+        {%- if section.settings.image != blank -%}
+          {{ section.settings.image | image_url: width: 1400 | image_tag: class: 'promo-popup__image', alt: '', loading: 'lazy', widths: '600, 900, 1200, 1400', sizes: '(min-width: 1024px) 58vw, 75vw' }}
+        {%- else -%}
+          <img class="promo-popup__image" src="{{ 'popup-image.webp' | asset_url }}" alt="" width="781" height="830" loading="lazy">
+        {%- endif -%}
+      </div>
+    </promo-popup>
+  {%- endform -%}
+{%- endunless -%}
+
+{% schema %}
+{
+  "name": "Mystery Discount popup",
+  "class": "promo-popup-section",
+  "max_blocks": 8,
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "enable",
+      "label": "Enable",
+      "default": true,
+      "info": "Also needs Theme settings > Popup to be on. In the editor, select this section to preview it."
+    },
+    {
+      "type": "range",
+      "id": "delay",
+      "label": "Delay before showing",
+      "min": 0,
+      "max": 60,
+      "step": 1,
+      "unit": "s",
+      "default": 5
+    },
+    {
+      "type": "checkbox",
+      "id": "hide_for_customers",
+      "label": "Hide for logged-in customers",
+      "default": false
+    },
+    {
+      "type": "header",
+      "content": "Content"
+    },
+    {
+      "type": "image_picker",
+      "id": "logo",
+      "label": "Logo",
+      "info": "Defaults to the bundled RISE logo."
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image",
+      "info": "Defaults to the bundled product photo (bottom right on desktop)."
+    },
+    {
+      "type": "text",
+      "id": "pre_title",
+      "label": "Heading line 1",
+      "default": "You've Got A"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Heading line 2 (highlighted)",
+      "default": "Mystery Discount"
+    },
+    {
+      "type": "text",
+      "id": "question",
+      "label": "Question",
+      "default": "Which sounds like you?"
+    },
+    {
+      "type": "text",
+      "id": "skip_label",
+      "label": "Skip link",
+      "default": "✕ No thanks, I’d rather not say"
+    },
+    {
+      "type": "text",
+      "id": "skip_tag",
+      "label": "Skip tag",
+      "default": "quiz-skipped"
+    },
+    {
+      "type": "header",
+      "content": "Email step"
+    },
+    {
+      "type": "text",
+      "id": "email_text",
+      "label": "Text",
+      "default": "Enter your email and we'll send your mystery offer straight to your inbox."
+    },
+    {
+      "type": "text",
+      "id": "email_placeholder",
+      "label": "Placeholder",
+      "default": "Your email address"
+    },
+    {
+      "type": "text",
+      "id": "submit_label",
+      "label": "Button label",
+      "default": "claim now"
+    },
+    {
+      "type": "text",
+      "id": "tags",
+      "label": "Customer tags",
+      "default": "newsletter, mystery-discount",
+      "info": "The chosen answer's tag is appended. Build a Shopify Email automation on these tags to send the code."
+    },
+    {
+      "type": "header",
+      "content": "Thank-you step"
+    },
+    {
+      "type": "text",
+      "id": "success_title",
+      "label": "Heading",
+      "default": "Check your inbox!"
+    },
+    {
+      "type": "text",
+      "id": "success_text",
+      "label": "Text",
+      "default": "Your mystery offer is on its way to [email].",
+      "info": "[email] = the address entered."
+    },
+    {
+      "type": "text",
+      "id": "success_button",
+      "label": "Button label",
+      "default": "Continue shopping"
+    },
+    {
+      "type": "header",
+      "content": "Colors"
+    },
+    {
+      "type": "color",
+      "id": "background",
+      "label": "Background",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text and buttons",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "accent",
+      "label": "Accent",
+      "default": "#ff8c42"
+    },
+    {
+      "type": "color",
+      "id": "accent_2",
+      "label": "Accent gradient end",
+      "default": "#f3c94b"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "answer",
+      "name": "Answer",
+      "settings": [
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Label",
+          "default": "😴 I’m a heavy sleeper"
+        },
+        {
+          "type": "text",
+          "id": "tag",
+          "label": "Customer tag",
+          "default": "quiz-heavy-sleeper"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Mystery Discount popup"
+    }
+  ]
+}
+{% endschema %}

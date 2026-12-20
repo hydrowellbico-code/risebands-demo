@@ -1,0 +1,17 @@
+{%- comment -%}
+  Judge.me-look stars (jdgm-star glyphs, needs section-judgeme.css).
+  Usage: {% render 'product-jdgm-stars', rating: 4.72, class: 'jdgm-prev-badge__stars' %}
+{%- endcomment -%}
+{%- assign rating_value = rating | default: 0 | plus: 0 -%}
+<span class="{{ class }}" data-score="{{ rating_value }}" aria-label="{{ rating_value }} stars">
+  {%- for i in (1..5) -%}
+    {%- assign v = rating_value | minus: forloop.index0 -%}
+    {%- if v >= 0.75 -%}
+      <span class="jdgm-star jdgm--on"></span>
+    {%- elsif v >= 0.25 -%}
+      <span class="jdgm-star jdgm--half"></span>
+    {%- else -%}
+      <span class="jdgm-star jdgm--off"></span>
+    {%- endif -%}
+  {%- endfor -%}
+</span>

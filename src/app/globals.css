@@ -1,0 +1,9 @@
+/* Clone-specific globals. Theme look comes from theme-settings.css + theme-base.css (original Shrine PRO). */
+html {
+  scroll-behavior: smooth;
+}
+
+/* The original appends this after every template. */
+.price-item.price-item--regular {
+  color: #13294b !important;
+}

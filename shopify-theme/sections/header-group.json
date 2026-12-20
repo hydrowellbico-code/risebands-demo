@@ -1,0 +1,55 @@
+{
+  "type": "header",
+  "name": "Header group",
+  "sections": {
+    "ticker_bar": {
+      "type": "ticker-bar",
+      "blocks": {
+        "message_charities": {
+          "type": "message",
+          "settings": {
+            "text": "Proudly Supporting Deaf Charities"
+          }
+        },
+        "message_trial": {
+          "type": "message",
+          "settings": {
+            "text": "100-Night Risk-Free Trial"
+          }
+        },
+        "message_customers": {
+          "type": "message",
+          "settings": {
+            "text": "50,267+ Deaf & HoH Customers"
+          }
+        }
+      },
+      "block_order": ["message_charities", "message_trial", "message_customers"],
+      "settings": {
+        "background": "#b46f31",
+        "background_gradient": "linear-gradient(54deg, rgba(198, 131, 65, 1), rgba(111, 51, 9, 1) 100%)",
+        "text_color": "#ffffff",
+        "font_size": 14,
+        "padding": 4,
+        "gap": 50,
+        "duration": 20,
+        "pause_on_hover": false
+      }
+    },
+    "header": {
+      "type": "header",
+      "settings": {
+        "menu": "main-menu",
+        "drawer_title": "Menu",
+        "sticky_header_type": "on-scroll-up",
+        "color_scheme": "background-1",
+        "show_line_separator": true,
+        "show_search": true,
+        "show_account": true,
+        "padding_top": 16,
+        "padding_bottom": 16
+      }
+    }
+  },
+  "order": ["ticker_bar", "header"]
+}

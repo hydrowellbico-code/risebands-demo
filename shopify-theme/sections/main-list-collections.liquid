@@ -1,0 +1,169 @@
+{%- liquid
+  assign sid = section.id
+  case section.settings.sort
+    when 'alphabetical'
+      assign list = collections | sort: 'title'
+    when 'alphabetical_reversed'
+      assign list = collections | sort: 'title' | reverse
+    when 'products_high'
+      assign list = collections | sort: 'all_products_count' | reverse
+    when 'products_low'
+      assign list = collections | sort: 'all_products_count'
+    else
+      assign list = collections
+  endcase
+  assign exclude = section.settings.exclude_handles | remove: ' ' | split: ','
+-%}
+<style>
+  .list-collections-{{ sid }} { padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px; padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px; }
+  @media screen and (min-width: 750px) {
+    .list-collections-{{ sid }} { padding-top: {{ section.settings.padding_top }}px; padding-bottom: {{ section.settings.padding_bottom }}px; }
+  }
+  .list-collections-{{ sid }} .collection-card__count { margin-top: 0.4rem; font-size: 1.3rem; opacity: 0.75; }
+</style>
+<div class="page-width list-collections-{{ sid }}">
+  <h1 class="title title--primary center">{{ section.settings.title | escape }}</h1>
+  <ul class="collection-list grid grid--{{ section.settings.columns_mobile }}-col-tablet-down grid--{{ section.settings.columns_desktop }}-col-desktop" role="list">
+    {%- for collection in list -%}
+      {%- if exclude contains collection.handle -%}{%- continue -%}{%- endif -%}
+      {%- assign card_image = collection.featured_image | default: collection.products.first.featured_image -%}
+      <li class="collection-list__item grid__item">
+        <div class="card-wrapper underline-links-hover">
+          <div class="card card--card {% if card_image %}card--media{% else %}card--text{% endif %} color-background-1 gradient" style="--ratio-percent: 100%;">
+            <div class="card__inner ratio" style="--ratio-percent: 100%;">
+              {%- if card_image -%}
+                <div class="card__media">
+                  <div class="media media--transparent media--hover-effect">
+                    {{
+                      card_image
+                      | image_url: width: 1000
+                      | image_tag:
+                        widths: '165, 360, 533, 720, 1000',
+                        sizes: '(min-width: 1400px) 450px, (min-width: 750px) calc((100vw - 10rem) / 3), calc(100vw - 3rem)',
+                        alt: collection.title,
+                        class: 'motion-reduce',
+                        loading: 'lazy'
+                    }}
+                  </div>
+                </div>
+              {%- endif -%}
+            </div>
+            <div class="card__content">
+              <div class="card__information">
+                <h3 class="card__heading">
+                  <a href="{{ collection.url }}" class="full-unstyled-link">
+                    {{- collection.title | escape -}}
+                    <span class="icon-wrap">{% render 'icon', icon: 'arrow' %}</span>
+                  </a>
+                </h3>
+                {%- if section.settings.show_count -%}
+                  <p class="collection-card__count">{{ 'products.facets.product_count_simple' | t: count: collection.all_products_count }}</p>
+                {%- endif -%}
+              </div>
+            </div>
+          </div>
+        </div>
+      </li>
+    {%- endfor -%}
+  </ul>
+</div>
+
+{% schema %}
+{
+  "name": "Collections list page",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Heading",
+      "default": "Collections"
+    },
+    {
+      "type": "select",
+      "id": "sort",
+      "label": "Sort collections by",
+      "options": [
+        {
+          "value": "alphabetical",
+          "label": "Alphabetically, A-Z"
+        },
+        {
+          "value": "alphabetical_reversed",
+          "label": "Alphabetically, Z-A"
+        },
+        {
+          "value": "products_high",
+          "label": "Product count, high to low"
+        },
+        {
+          "value": "products_low",
+          "label": "Product count, low to high"
+        },
+        {
+          "value": "date",
+          "label": "Date, old to new"
+        }
+      ],
+      "default": "alphabetical"
+    },
+    {
+      "type": "text",
+      "id": "exclude_handles",
+      "label": "Hide collections (handles, comma separated)",
+      "default": "exclude-from-aftersell, track-my-order-collection, homepage-desktop, home-page-new-pdp"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_count",
+      "label": "Show product count",
+      "default": true
+    },
+    {
+      "type": "range",
+      "id": "columns_desktop",
+      "label": "Columns on desktop",
+      "min": 1,
+      "max": 5,
+      "step": 1,
+      "default": 3
+    },
+    {
+      "type": "select",
+      "id": "columns_mobile",
+      "label": "Columns on mobile",
+      "options": [
+        {
+          "value": "1",
+          "label": "1"
+        },
+        {
+          "value": "2",
+          "label": "2"
+        }
+      ],
+      "default": "2"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top padding (mobile = 75%)",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom padding (mobile = 75%)",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 36
+    }
+  ]
+}
+{% endschema %}

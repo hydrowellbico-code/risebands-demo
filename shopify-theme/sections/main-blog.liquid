@@ -1,0 +1,153 @@
+{%- assign sid = section.id -%}
+{{ 'section-main-blog.css' | asset_url | stylesheet_tag }}
+{%- style -%}
+  .section-{{ sid }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round }}px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-{{ sid }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+{%- endstyle -%}
+{%- paginate blog.articles by section.settings.per_page -%}
+  <div class="main-blog page-width section-{{ sid }}-padding content-for-grouping always-display">
+    <h1 class="title--primary">{{ blog.title | escape }}</h1>
+    <div class="blog-articles{% if section.settings.layout == 'collage' %} blog-articles--collage{% endif %}">
+      {%- for article in blog.articles -%}
+        {%- assign article_alt = article.image.alt | default: article.title -%}
+        <div class="blog-articles__article article">
+          <div class="article-card-wrapper card-wrapper underline-links-hover">
+            <div class="card article-card card--{% if article.image %}standard{% else %}text{% endif %}{% if article.image %} card--media{% endif %}" style="--ratio-percent: 60%;">
+              <div class="card__inner ratio" style="--ratio-percent: 60%;">
+                {%- if section.settings.show_image and article.image -%}
+                  <div class="article-card__image-wrapper card__media">
+                    <div class="article-card__image media media--hover-effect">
+                      {{ article.image | image_url: width: 1100 | image_tag: loading: 'lazy', class: 'motion-reduce', sizes: '(min-width: 1200px) 550px, (min-width: 750px) calc((100vw - 130px) / 2), calc(100vw - 30px)', widths: '275, 550, 750, 1100', alt: article_alt }}
+                    </div>
+                  </div>
+                {%- endif -%}
+              </div>
+              <div class="card__content">
+                <div class="card__information">
+                  <h3 class="card__heading h2">
+                    <a href="{{ article.url }}" class="full-unstyled-link">{{ article.title | escape }}</a>
+                  </h3>
+                  <div class="article-card__info caption-with-letter-spacing h5">
+                    {%- if section.settings.show_date -%}
+                      <span class="circle-divider">{{ article.published_at | time_tag: format: 'date' }}</span>
+                    {%- endif -%}
+                    {%- if section.settings.show_author -%}
+                      <span>{{ article.author }}</span>
+                    {%- endif -%}
+                  </div>
+                  {%- if article.excerpt.size > 0 or article.content.size > 0 -%}
+                    <p class="article-card__excerpt rte-width">
+                      {%- if article.excerpt.size > 0 -%}
+                        {{ article.excerpt | strip_html | truncatewords: 30 }}
+                      {%- else -%}
+                        {{ article.content | strip_html | truncatewords: 30 }}
+                      {%- endif -%}
+                    </p>
+                  {%- endif -%}
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      {%- endfor -%}
+    </div>
+    {%- if paginate.pages > 1 -%}
+      <nav class="pagination-wrapper" role="navigation" aria-label="Pagination">
+        <ul class="pagination__list list-unstyled" role="list">
+          {%- if paginate.previous -%}
+            <li><a href="{{ paginate.previous.url }}" class="pagination__item link" aria-label="Previous page">&larr;</a></li>
+          {%- endif -%}
+          {%- for part in paginate.parts -%}
+            <li>
+              {%- if part.is_link -%}
+                <a href="{{ part.url }}" class="pagination__item link">{{ part.title }}</a>
+              {%- elsif part.title == paginate.current_page -%}
+                <span class="pagination__item pagination__item--current" aria-current="page">{{ part.title }}</span>
+              {%- else -%}
+                <span class="pagination__item">{{ part.title }}</span>
+              {%- endif -%}
+            </li>
+          {%- endfor -%}
+          {%- if paginate.next -%}
+            <li><a href="{{ paginate.next.url }}" class="pagination__item link" aria-label="Next page">&rarr;</a></li>
+          {%- endif -%}
+        </ul>
+      </nav>
+    {%- endif -%}
+  </div>
+{%- endpaginate -%}
+
+{% schema %}
+{
+  "name": "Blog posts",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "select",
+      "id": "layout",
+      "label": "Layout",
+      "options": [
+        { "value": "grid", "label": "Grid" },
+        { "value": "collage", "label": "Collage" }
+      ],
+      "default": "grid"
+    },
+    {
+      "type": "range",
+      "id": "per_page",
+      "label": "Articles per page",
+      "min": 4,
+      "max": 24,
+      "step": 2,
+      "default": 6
+    },
+    {
+      "type": "checkbox",
+      "id": "show_image",
+      "label": "Show featured image",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_date",
+      "label": "Show date",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_author",
+      "label": "Show author",
+      "default": false
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top padding",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom padding",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 64
+    }
+  ]
+}
+{% endschema %}

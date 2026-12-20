@@ -1,0 +1,259 @@
+{
+  "sections": {
+    "title": {
+      "type": "page-rich-text",
+      "settings": {
+        "desktop_alignment": "center",
+        "mobile_alignment": "center",
+        "color_scheme": "color-background-1",
+        "padding_top": 24,
+        "padding_bottom": 24
+      },
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Instructions",
+            "heading_size": "h1",
+            "highlight_color": "#6d388b",
+            "margin_top": 15,
+            "margin_bottom": 15
+          }
+        }
+      },
+      "block_order": [
+        "heading"
+      ]
+    },
+    "videos": {
+      "type": "collapsible-videos",
+      "settings": {
+        "width": 90,
+        "background": "#ffffff",
+        "title_color": "#13294b",
+        "padding_top": 0,
+        "padding_bottom": 0
+      },
+      "blocks": {
+        "row_1": {
+          "type": "row",
+          "settings": {
+            "title": "TIME AND DATE SETUP"
+          }
+        },
+        "row_2": {
+          "type": "row",
+          "settings": {
+            "title": "ALARM SETUP"
+          }
+        },
+        "row_3": {
+          "type": "row",
+          "settings": {
+            "title": "TIMER SETUP"
+          }
+        },
+        "row_4": {
+          "type": "row",
+          "settings": {
+            "title": "VIBRATION LEVELS SETUP"
+          }
+        }
+      },
+      "block_order": [
+        "row_1",
+        "row_2",
+        "row_3",
+        "row_4"
+      ]
+    },
+    "basic_heading": {
+      "type": "page-rich-text",
+      "settings": {
+        "desktop_alignment": "center",
+        "mobile_alignment": "center",
+        "color_scheme": "color-background-1",
+        "padding_top": 40,
+        "padding_bottom": 12
+      },
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Basic Information",
+            "heading_size": "h1",
+            "highlight_color": "#6d388b",
+            "margin_top": 15,
+            "margin_bottom": 15
+          }
+        }
+      },
+      "block_order": [
+        "heading"
+      ]
+    },
+    "contact_form": {
+      "type": "contact-form-main",
+      "settings": {
+        "heading": "Get in touch",
+        "heading_size": "h1",
+        "show_phone": true,
+        "button_label": "Send",
+        "success_message": "Thanks for contacting us. We'll get back to you as soon as possible.",
+        "custom_colors": false,
+        "background": "#ffffff",
+        "text_color": "#2e2a39",
+        "button_color": "#dd1d1d",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "basic_heading_2": {
+      "type": "page-rich-text",
+      "settings": {
+        "desktop_alignment": "center",
+        "mobile_alignment": "center",
+        "color_scheme": "color-background-1",
+        "padding_top": 40,
+        "padding_bottom": 12
+      },
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Basic Information",
+            "heading_size": "h1",
+            "highlight_color": "#6d388b",
+            "margin_top": 15,
+            "margin_bottom": 15
+          }
+        }
+      },
+      "block_order": [
+        "heading"
+      ]
+    },
+    "details": {
+      "type": "page-rich-text",
+      "settings": {
+        "desktop_alignment": "left",
+        "mobile_alignment": "left",
+        "color_scheme": "color-background-1",
+        "padding_top": 40,
+        "padding_bottom": 52
+      },
+      "blocks": {
+        "caption_1": {
+          "type": "caption",
+          "settings": {
+            "caption": "Button Location",
+            "size": "large",
+            "margin_top": 0,
+            "margin_bottom": 9
+          }
+        },
+        "text_2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The button is located beside the display - marked by 5 small cuts on the silicone band.</p><p><em>You don’t have to take the control unit out of the silicone band to use it.</em></p>",
+            "text_size": 14,
+            "margin_top": 9,
+            "margin_bottom": 15
+          }
+        },
+        "caption_3": {
+          "type": "caption",
+          "settings": {
+            "caption": "Main Functions",
+            "size": "large",
+            "margin_top": 30,
+            "margin_bottom": 9
+          }
+        },
+        "text_4": {
+          "type": "text",
+          "settings": {
+            "text": "<p>- Watch (time display)<br>- Up to 5 vibration alarms<br>- Timer & Stopwatch<br>- Adjustable vibration intensity<br>- Battery life: ~15 days<br>- Charging time: ~45 min</p>",
+            "text_size": 14,
+            "margin_top": 9,
+            "margin_bottom": 15
+          }
+        },
+        "caption_5": {
+          "type": "caption",
+          "settings": {
+            "caption": "Charging",
+            "size": "large",
+            "margin_top": 30,
+            "margin_bottom": 9
+          }
+        },
+        "text_6": {
+          "type": "text",
+          "settings": {
+            "text": "<p>A) Pull module out of the strap<br>B) Plug directly into USB port<br>C) Charging time ≈ 45 min</p><p><em>Keep connector clean and dry. Avoid exposing device to water during charging.</em></p>",
+            "text_size": 14,
+            "margin_top": 9,
+            "margin_bottom": 15
+          }
+        },
+        "caption_7": {
+          "type": "caption",
+          "settings": {
+            "caption": "Product Parameters",
+            "size": "large",
+            "margin_top": 30,
+            "margin_bottom": 9
+          }
+        },
+        "text_8": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Material: </strong>Food-grade, environmentally friendly silicone<br><strong>Display: </strong>LED numeric display<br><strong>Charging: </strong>USB-A direct charge (no cable required)<br><strong>Rated Voltage: </strong>DC 3.7V<br><strong>Battery Capacity: </strong>55 mAh<br><strong>Weight: </strong>Approx. 19 g<br><strong>Dimensions: </strong>250 × 17 × 8 mm (L×W×H)<br><strong>Operating Pressure Range: </strong>860 hPa – 1060 hPa</p>",
+            "text_size": 14,
+            "margin_top": 9,
+            "margin_bottom": 15
+          }
+        },
+        "caption_9": {
+          "type": "caption",
+          "settings": {
+            "caption": "Warranty & Support",
+            "size": "large",
+            "margin_top": 30,
+            "margin_bottom": 9
+          }
+        },
+        "text_10": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Rise provides a <strong>2-year warranty</strong> for the Rise Alarm Band. For help with a warranty claim, please contact our team at <strong>support@risebands.com</strong>.</p><p>Try the Rise Alarm Band completely risk-free for <strong>100 days</strong>. If you’re not satisfied for any reason within that time, you can return it for a full refund. To initiate a return, simply reach out to our support team with your order number. Please note that return shipping costs are the responsibility of the customer.</p><p>If you have questions, need troubleshooting help, or wish to start a warranty or return request, please contact us at:<br>📧 support@risebands.com<br>🌐 risebands.com/pages/contact</p>",
+            "text_size": 14,
+            "margin_top": 9,
+            "margin_bottom": 15
+          }
+        }
+      },
+      "block_order": [
+        "caption_1",
+        "text_2",
+        "caption_3",
+        "text_4",
+        "caption_5",
+        "text_6",
+        "caption_7",
+        "text_8",
+        "caption_9",
+        "text_10"
+      ]
+    }
+  },
+  "order": [
+    "title",
+    "videos",
+    "basic_heading",
+    "contact_form",
+    "basic_heading_2",
+    "details"
+  ]
+}

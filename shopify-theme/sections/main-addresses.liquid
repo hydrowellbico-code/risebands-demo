@@ -1,0 +1,115 @@
+{{ 'customer.css' | asset_url | stylesheet_tag }}
+{%- paginate customer.addresses by 10 -%}
+  <div class="customer addresses page-width">
+    <a href="{{ routes.account_url }}" class="link underlined-link">{{ 'customer.account.return' | t }}</a>
+    <h1>{{ 'customer.addresses.title' | t }}</h1>
+
+    <button type="button" class="button" aria-expanded="false" aria-controls="AddressNewForm" data-address-toggle="AddressNewForm">
+      {{ 'customer.addresses.add_new' | t }}
+    </button>
+    <div id="AddressNewForm" class="address-form" hidden>
+      <h2 class="h3">{{ 'customer.addresses.add_new' | t }}</h2>
+      {%- form 'customer_address', customer.new_address -%}
+        {% render 'customer-address-fields', form: form, id: 'new' %}
+        <label class="checkbox">
+          <input type="checkbox" id="AddressDefaultNew" name="address[default]" value="1">
+          {{ 'customer.addresses.set_default' | t }}
+        </label>
+        <button class="button" type="submit">{{ 'customer.addresses.add' | t }}</button>
+        <button type="button" class="button button--secondary" data-address-toggle="AddressNewForm">{{ 'customer.addresses.cancel' | t }}</button>
+      {%- endform -%}
+    </div>
+
+    <ul class="addresses__list" role="list">
+      {%- for address in customer.addresses -%}
+        <li data-address>
+          {%- if address == customer.default_address -%}
+            <h2 class="h5">{{ 'customer.addresses.default' | t }}</h2>
+          {%- endif -%}
+          {{ address | format_address }}
+          <div class="addresses__actions">
+            <button type="button" class="button button--secondary" aria-expanded="false" aria-controls="EditAddress_{{ address.id }}" data-address-toggle="EditAddress_{{ address.id }}">
+              {{ 'customer.addresses.edit' | t }}
+            </button>
+            {%- form 'customer_address', address, class: 'address-delete-form' -%}
+              <input type="hidden" name="_method" value="delete">
+              <button type="submit" class="button button--secondary" data-confirm="{{ 'customer.addresses.delete_confirm' | t | escape }}">
+                {{ 'customer.addresses.delete' | t }}
+              </button>
+            {%- endform -%}
+          </div>
+          <div id="EditAddress_{{ address.id }}" class="address-form" hidden>
+            <h2 class="h4">{{ 'customer.addresses.edit_address' | t }}</h2>
+            {%- form 'customer_address', address -%}
+              {% render 'customer-address-fields', form: form, id: address.id %}
+              <label class="checkbox">
+                <input type="checkbox" name="address[default]" value="1" {% if address == customer.default_address %}checked{% endif %}>
+                {{ 'customer.addresses.set_default' | t }}
+              </label>
+              <button class="button" type="submit">{{ 'customer.addresses.update' | t }}</button>
+              <button type="button" class="button button--secondary" data-address-toggle="EditAddress_{{ address.id }}">{{ 'customer.addresses.cancel' | t }}</button>
+            {%- endform -%}
+          </div>
+        </li>
+      {%- endfor -%}
+    </ul>
+
+    {%- if paginate.pages > 1 -%}
+      {% render 'pagination', paginate: paginate %}
+    {%- endif -%}
+  </div>
+{%- endpaginate -%}
+
+<script>
+  (function () {
+    document.querySelectorAll('[data-address-toggle]').forEach(function (button) {
+      button.addEventListener('click', function () {
+        var target = document.getElementById(button.getAttribute('data-address-toggle'));
+        if (!target) return;
+        target.hidden = !target.hidden;
+        document.querySelectorAll('[aria-controls="' + target.id + '"]').forEach(function (b) {
+          b.setAttribute('aria-expanded', String(!target.hidden));
+        });
+      });
+    });
+    document.querySelectorAll('[data-confirm]').forEach(function (button) {
+      button.addEventListener('click', function (event) {
+        if (!window.confirm(button.getAttribute('data-confirm'))) event.preventDefault();
+      });
+    });
+    document.querySelectorAll('select[data-default]').forEach(function (select) {
+      var value = select.getAttribute('data-default');
+      if (value) select.value = value;
+    });
+    // Province list follows the selected country (Shopify country_option_tags data-provinces JSON).
+    document.querySelectorAll('select[data-country-select]').forEach(function (country) {
+      var province = document.getElementById(country.getAttribute('data-province-target'));
+      var wrapper = province && province.closest('[data-province-wrapper]');
+      function update() {
+        if (!province) return;
+        var option = country.options[country.selectedIndex];
+        var provinces = option ? JSON.parse(option.getAttribute('data-provinces') || '[]') : [];
+        province.innerHTML = '';
+        provinces.forEach(function (p) {
+          var o = document.createElement('option');
+          o.value = p[0];
+          o.textContent = p[1];
+          province.appendChild(o);
+        });
+        if (wrapper) wrapper.hidden = provinces.length === 0;
+        var current = province.getAttribute('data-default');
+        if (current) province.value = current;
+      }
+      country.addEventListener('change', update);
+      update();
+    });
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Addresses",
+  "class": "section",
+  "settings": []
+}
+{% endschema %}

@@ -1,0 +1,271 @@
+{%- assign sid = section.id -%}
+{%- style -%}
+  .section-{{ sid }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round }}px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-{{ sid }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+  #PresellStages-{{ sid }} .presell-stages__header {
+    text-align: center;
+    margin-bottom: 16px;
+  }
+  #PresellStages-{{ sid }} .presell-stages__header h2 {
+    margin: 0;
+  }
+  #PresellStages-{{ sid }} .presell-stages__intro {
+    margin: 0 auto;
+    max-width: 62rem;
+  }
+  #PresellStages-{{ sid }} .presell-stages__intro,
+  #PresellStages-{{ sid }} .presell-stages__intro p {
+    font-size: {{ section.settings.intro_size }}px;
+    line-height: 1.2;
+  }
+  #PresellStages-{{ sid }} .presell-stages__label {
+    display: block;
+    font-size: 12px;
+    letter-spacing: 0.05rem;
+    margin-bottom: 0.4rem;
+    color: rgba(var(--color-foreground), 0.55);
+  }
+  #PresellStages-{{ sid }} .presell-stages__title {
+    margin: 0 0 0.6rem;
+  }
+  #PresellStages-{{ sid }} .presell-stages__item .rte,
+  #PresellStages-{{ sid }} .presell-stages__item .rte p {
+    line-height: 1.4;
+  }
+  #PresellStages-{{ sid }} .presell-stages__list {
+    counter-reset: presell-stage;
+  }
+  #PresellStages-{{ sid }} .presell-stages__list--timeline {
+    max-width: 60rem;
+    margin: 0 auto;
+  }
+  #PresellStages-{{ sid }} .presell-stages__list--timeline .presell-stages__item {
+    position: relative;
+    padding-left: 36px;
+    padding-bottom: 28px;
+    text-align: left;
+  }
+  #PresellStages-{{ sid }} .presell-stages__list--timeline .presell-stages__item:last-child {
+    padding-bottom: 0;
+  }
+  #PresellStages-{{ sid }} .presell-stages__list--timeline .presell-stages__item::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.4rem;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: rgb(var(--color-button));
+    z-index: 1;
+  }
+  #PresellStages-{{ sid }} .presell-stages__list--timeline .presell-stages__item::after {
+    content: "";
+    position: absolute;
+    left: 7px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: rgb(var(--color-button));
+    z-index: 0;
+  }
+  #PresellStages-{{ sid }} .presell-stages__list--timeline .presell-stages__item:first-child::after {
+    top: 0.4rem;
+  }
+  #PresellStages-{{ sid }} .presell-stages__list--timeline .presell-stages__item:last-child::after {
+    bottom: auto;
+    height: calc(0.4rem + 16px);
+  }
+  #PresellStages-{{ sid }} .presell-stages__list--columns {
+    display: grid;
+    gap: 2.4rem;
+  }
+  #PresellStages-{{ sid }} .presell-stages__list--columns .presell-stages__item {
+    position: relative;
+    padding-left: 4.4rem;
+  }
+  #PresellStages-{{ sid }} .presell-stages__list--columns .presell-stages__item::before {
+    counter-increment: presell-stage;
+    content: counter(presell-stage);
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 3.2rem;
+    height: 3.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgb(var(--color-button));
+    color: rgb(var(--color-button-text));
+    font-weight: 700;
+    font-size: 1.5rem;
+  }
+  #PresellStages-{{ sid }} .presell-stages__media {
+    margin-top: 2.4rem;
+    text-align: center;
+  }
+  #PresellStages-{{ sid }} .presell-stages__media img {
+    max-width: 100%;
+    height: auto;
+  }
+  @media screen and (min-width: 750px) {
+    #PresellStages-{{ sid }} .presell-stages__list--columns {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 3rem;
+    }
+    #PresellStages-{{ sid }} .presell-stages__list--columns .presell-stages__item {
+      padding-left: 0;
+      padding-top: 4.4rem;
+    }
+  }
+{%- endstyle -%}
+<div id="PresellStages-{{ sid }}" class="{{ section.settings.color_scheme }} gradient section-{{ sid }}-padding">
+  <div class="page-width">
+    <div class="presell-stages__header">
+      {%- if section.settings.heading != blank -%}
+        <h2 class="h1">{{ section.settings.heading }}</h2>
+      {%- endif -%}
+      {%- if section.settings.intro != blank -%}
+        <div class="presell-stages__intro rte">{{ section.settings.intro }}</div>
+      {%- endif -%}
+    </div>
+    <ol class="presell-stages__list presell-stages__list--{{ section.settings.layout }} list-unstyled">
+      {%- for block in section.blocks -%}
+        <li class="presell-stages__item" {{ block.shopify_attributes }}>
+          {%- if block.settings.label != blank -%}
+            <span class="presell-stages__label">{{ block.settings.label }}</span>
+          {%- endif -%}
+          <h3 class="presell-stages__title h4">{{ block.settings.title }}</h3>
+          <div class="rte">{{ block.settings.text }}</div>
+        </li>
+      {%- endfor -%}
+    </ol>
+    {%- if section.settings.image != blank -%}
+      <div class="presell-stages__media">
+        {{ section.settings.image | image_url: width: 1200 | image_tag: loading: 'lazy', sizes: '(min-width: 750px) 720px, 100vw', widths: '375, 750, 1200' }}
+      </div>
+    {%- endif -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Presell steps",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "How It Works:"
+    },
+    {
+      "type": "richtext",
+      "id": "intro",
+      "label": "Intro",
+      "default": "<p>3 simple steps</p>"
+    },
+    {
+      "type": "range",
+      "id": "intro_size",
+      "label": "Intro size",
+      "min": 12,
+      "max": 30,
+      "step": 1,
+      "unit": "px",
+      "default": 20
+    },
+    {
+      "type": "select",
+      "id": "layout",
+      "label": "Layout",
+      "options": [
+        { "value": "columns", "label": "Numbered columns" },
+        { "value": "timeline", "label": "Timeline" }
+      ],
+      "default": "columns"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image under the steps"
+    },
+    {
+      "type": "select",
+      "id": "color_scheme",
+      "label": "Color scheme",
+      "options": [
+        { "value": "color-background-1", "label": "Background 1" },
+        { "value": "color-background-2", "label": "Background 2" },
+        { "value": "color-inverse", "label": "Inverse" }
+      ],
+      "default": "color-background-2"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top padding",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom padding",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 48
+    }
+  ],
+  "blocks": [
+    {
+      "type": "stage",
+      "name": "Step",
+      "settings": [
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Small label"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "He sets it"
+        },
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "Text",
+          "default": "<p>One button, no app, no phone.</p>"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Presell steps",
+      "blocks": [
+        { "type": "stage" },
+        { "type": "stage" },
+        { "type": "stage" }
+      ]
+    }
+  ]
+}
+{% endschema %}

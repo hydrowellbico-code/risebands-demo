@@ -1,0 +1,177 @@
+{%- assign sid = section.id -%}
+{{ 'section-track-order.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'section-pages.js' | asset_url }}" defer="defer"></script>
+{%- liquid
+  assign submit_mode = 'message'
+  if section.settings.mode == 'app'
+    assign submit_mode = 'app'
+  endif
+  assign action = section.settings.app_path | default: '/apps/track123'
+-%}
+<div class="track123_page" style="--track-button: {{ section.settings.button_color }};">
+  <div class="track123_form_wrapper" data-rise-track>
+    {%- if section.settings.heading != blank -%}
+      <h1 class="track123_heading">{{ section.settings.heading }}</h1>
+    {%- endif -%}
+    <div class="track123_tab" role="tablist">
+      <button type="button" class="track123_tab_bar track123_tab_bar_color" role="tab" aria-selected="true" data-track-tab="order">{{ section.settings.order_tab }}</button>
+      <button type="button" class="track123_tab_bar" role="tab" aria-selected="false" data-track-tab="tracking">{{ section.settings.tracking_tab }}</button>
+    </div>
+    <form class="track123_input_wrapper" action="{{ action }}" method="get" novalidate data-track-pane="order" data-submit="{{ submit_mode }}">
+      <div class="track123_input_container">
+        <input class="track123_form_input" type="text" name="orderNumber" placeholder="{{ section.settings.order_label | escape }}" aria-label="{{ section.settings.order_label | escape }}" data-track-field>
+        <div class="track123_form_error" hidden>{{ section.settings.order_label }} is required</div>
+      </div>
+      <div class="track123_input_container">
+        <input class="track123_form_input" type="text" name="email" placeholder="{{ section.settings.contact_label | escape }}" aria-label="{{ section.settings.contact_label | escape }}" autocomplete="email" data-track-field>
+        <div class="track123_form_error" hidden>{{ section.settings.contact_label }} is required</div>
+      </div>
+      <button type="submit" class="track123_form_button">{{ section.settings.button_label }}</button>
+    </form>
+    <form class="track123_input_wrapper" action="{{ action }}" method="get" novalidate data-track-pane="tracking" data-submit="{{ submit_mode }}" hidden>
+      <div class="track123_input_container">
+        <input class="track123_form_input" type="text" name="trackNo" placeholder="{{ section.settings.tracking_label | escape }}" aria-label="{{ section.settings.tracking_label | escape }}" data-track-field>
+        <div class="track123_form_error" hidden>{{ section.settings.tracking_label }} is required</div>
+      </div>
+      <button type="submit" class="track123_form_button">{{ section.settings.button_label }}</button>
+    </form>
+    <p class="track123_result" data-track-result hidden>{{ section.settings.message }}</p>
+  </div>
+</div>
+{%- if section.settings.collection != blank and section.settings.collection.products_count > 0 -%}
+  <div class="track123_recommend page-width">
+    {%- if section.settings.recommend_heading != blank -%}
+      <h2>{{ section.settings.recommend_heading }}</h2>
+    {%- endif -%}
+    <div class="track123_recommend_grid">
+      {%- for item in section.settings.collection.products limit: section.settings.products_to_show -%}
+        {%- assign v = item.selected_or_first_available_variant -%}
+        <a href="{{ item.url }}" class="track123_recommend_card">
+          {%- if item.featured_image != blank -%}
+            {{ item.featured_image | image_url: width: 600 | image_tag: loading: 'lazy', sizes: '(min-width: 750px) 25vw, 50vw', widths: '300, 450, 600', alt: item.title }}
+          {%- else -%}
+            {{ 'product-1' | placeholder_svg_tag: 'placeholder-svg' }}
+          {%- endif -%}
+          <p>{{ item.title | escape }}</p>
+          <p>
+            {%- if v.compare_at_price > v.price -%}<s>{{ v.compare_at_price | money }}</s>{%- endif -%}
+            {{ v.price | money }}
+          </p>
+        </a>
+      {%- endfor -%}
+    </div>
+  </div>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Order tracking",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "paragraph",
+      "content": "Track123 look. Real tracking needs the Track123 app: choose \"Send to the Track123 app page\" once it is installed (its proxy page is /apps/track123 by default)."
+    },
+    {
+      "type": "select",
+      "id": "mode",
+      "label": "On submit",
+      "options": [
+        { "value": "message", "label": "Show the message below" },
+        { "value": "app", "label": "Send to the Track123 app page" }
+      ],
+      "default": "message"
+    },
+    {
+      "type": "text",
+      "id": "app_path",
+      "label": "Track123 app page path",
+      "default": "/apps/track123"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading"
+    },
+    {
+      "type": "text",
+      "id": "order_tab",
+      "label": "Order tab label",
+      "default": "Order Number"
+    },
+    {
+      "type": "text",
+      "id": "tracking_tab",
+      "label": "Tracking tab label",
+      "default": "Tracking Number"
+    },
+    {
+      "type": "text",
+      "id": "order_label",
+      "label": "Order number field",
+      "default": "Order Number"
+    },
+    {
+      "type": "text",
+      "id": "contact_label",
+      "label": "Email field",
+      "default": "Email or Phone Number"
+    },
+    {
+      "type": "text",
+      "id": "tracking_label",
+      "label": "Tracking number field",
+      "default": "Tracking Number"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button label",
+      "default": "Track Your Order"
+    },
+    {
+      "type": "color",
+      "id": "button_color",
+      "label": "Button color",
+      "default": "#b46f31"
+    },
+    {
+      "type": "text",
+      "id": "message",
+      "label": "Message (no app)",
+      "default": "Could not find order. Please check your information and try again."
+    },
+    {
+      "type": "header",
+      "content": "Recommendations"
+    },
+    {
+      "type": "collection",
+      "id": "collection",
+      "label": "Collection",
+      "info": "Original: track-my-order-collection"
+    },
+    {
+      "type": "text",
+      "id": "recommend_heading",
+      "label": "Heading",
+      "default": "You may also like..."
+    },
+    {
+      "type": "range",
+      "id": "products_to_show",
+      "label": "Products",
+      "min": 2,
+      "max": 8,
+      "step": 1,
+      "default": 4
+    }
+  ],
+  "presets": [
+    {
+      "name": "Order tracking"
+    }
+  ]
+}
+{% endschema %}

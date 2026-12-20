@@ -1,0 +1,153 @@
+{%- assign sid = section.id -%}
+{%- style -%}
+  .section-{{ sid }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round }}px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-{{ sid }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+  #presell-faq-{{ sid }} .presell-faq__header {
+    text-align: center;
+    margin-bottom: 24px;
+  }
+  #presell-faq-{{ sid }} .presell-faq__header h2 {
+    margin: 0;
+  }
+  #presell-faq-{{ sid }} .presell-faq__rows {
+    max-width: 720px;
+    margin: 0 auto;
+  }
+  #presell-faq-{{ sid }} .accordion__title {
+    font-weight: 700;
+  }
+  #presell-faq-{{ sid }} .accordion__content__inner,
+  #presell-faq-{{ sid }} .accordion__content__inner p,
+  #presell-faq-{{ sid }} .accordion__content__inner li {
+    line-height: 1.3;
+  }
+{%- endstyle -%}
+<div class="{{ section.settings.color_scheme }} gradient section-{{ sid }}-padding" id="faq-section">
+  <div class="page-width" id="presell-faq-{{ sid }}">
+    {%- if section.settings.heading != blank -%}
+      <div class="presell-faq__header">
+        <h2 class="h1">{{ section.settings.heading }}</h2>
+      </div>
+    {%- endif -%}
+    <div class="presell-faq__rows">
+      {%- for block in section.blocks -%}
+        <div
+          id="Accordion-{{ block.id }}"
+          class="product__accordion accordion accordion-v2 accordion-v2--colors-theme accordion--medium quick-add-hidden always-display"
+          data-border-type="bottom"
+          style="margin-top: 0; margin-bottom: 0; --border-style: solid; --border-thickness: 1px; --solid-collapse-icon-radius: 7.5%; --animation-duration: 0.4s;"
+          {{ block.shopify_attributes }}
+        >
+          <details class="accordion__details">
+            <summary class="accordion__summary" id="AccordionHeading-{{ block.id }}" aria-controls="AccordionContent-{{ block.id }}">
+              <div class="summary__title">
+                {%- if block.settings.icon != blank -%}
+                  <span class="material-icon material-symbols-outlined">{{ block.settings.icon }}</span>
+                {%- endif -%}
+                <h2 class="h4 accordion__title">{{ block.settings.question }}</h2>
+              </div>
+              <div class="accordion__collapse-icon accordion__collapse-icon--standard flex-shrink-0 flex-center">
+                <svg aria-hidden="true" focusable="false" class="icon icon-caret" viewBox="0 0 10 6"><path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor"/></svg>
+              </div>
+            </summary>
+          </details>
+          <div class="accordion__content-wrapper" id="AccordionContent-{{ block.id }}" role="region" aria-labelledby="AccordionHeading-{{ block.id }}">
+            <div class="accordion__content">
+              <div class="accordion__content__inner rte block-margins">{{ block.settings.answer }}</div>
+            </div>
+          </div>
+        </div>
+      {%- endfor -%}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Presell FAQ",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Frequently Asked Questions"
+    },
+    {
+      "type": "select",
+      "id": "color_scheme",
+      "label": "Color scheme",
+      "options": [
+        { "value": "color-background-1", "label": "Background 1" },
+        { "value": "color-background-2", "label": "Background 2" }
+      ],
+      "default": "color-background-1"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top padding",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom padding",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 24
+    }
+  ],
+  "blocks": [
+    {
+      "type": "question",
+      "name": "Question",
+      "settings": [
+        {
+          "type": "text",
+          "id": "icon",
+          "label": "Icon (Material Symbols name)",
+          "default": "help_center"
+        },
+        {
+          "type": "text",
+          "id": "question",
+          "label": "Question",
+          "default": "Is there a warranty?"
+        },
+        {
+          "type": "richtext",
+          "id": "answer",
+          "label": "Answer",
+          "default": "<p>Yes, every Rise Band carries a 2-year warranty.</p>"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Presell FAQ",
+      "blocks": [
+        { "type": "question" },
+        { "type": "question" },
+        { "type": "question" }
+      ]
+    }
+  ]
+}
+{% endschema %}

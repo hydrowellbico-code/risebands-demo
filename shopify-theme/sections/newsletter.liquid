@@ -1,0 +1,194 @@
+{%- assign sid = section.id -%}
+<style>
+  .newsletter-{{ sid }}-padding { padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px; padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px; }
+  @media screen and (min-width: 750px) {
+    .newsletter-{{ sid }}-padding { padding-top: {{ section.settings.padding_top }}px; padding-bottom: {{ section.settings.padding_bottom }}px; }
+  }
+</style>
+<div class="newsletter center content-for-grouping animate-section animate--shown always-display">
+  <div class="newsletter__wrapper newsletter-{{ sid }}-padding color-{{ section.settings.color_scheme }} gradient content-container isolate content-container--full-width">
+    {%- for block in section.blocks -%}
+      {%- case block.type -%}
+        {%- when 'heading' -%}
+          <h2 class="{{ block.settings.heading_size }} title-with-highlight animate-item animate-item--child" style="--hightlight-color: {{ settings.colors_highlight }}; --index: {{ forloop.index }};" {{ block.shopify_attributes }}>
+            {{ block.settings.heading }}
+          </h2>
+        {%- when 'paragraph' -%}
+          <div class="newsletter__subheading rte animate-item animate-item--child" style="--index: {{ forloop.index }};" {{ block.shopify_attributes }}>{{ block.settings.text }}</div>
+        {%- when 'email_form' -%}
+          <div class="animate-item animate-item--child" style="--index: {{ forloop.index }};" {{ block.shopify_attributes }}>
+            {%- form 'customer', id: 'ContactForm-newsletter', class: 'newsletter-form' -%}
+              <input type="hidden" name="contact[tags]" value="{{ block.settings.tags | default: 'newsletter' | escape }}">
+              <div class="newsletter-form__field-wrapper">
+                <div class="field">
+                  <input
+                    id="NewsletterForm--{{ sid }}"
+                    type="email"
+                    name="contact[email]"
+                    class="field__input"
+                    value="{{ form.email }}"
+                    aria-required="true"
+                    autocorrect="off"
+                    autocapitalize="off"
+                    autocomplete="email"
+                    {% if form.errors %}autofocus aria-invalid="true"{% endif %}
+                    placeholder="{{ 'newsletter.label' | t }}"
+                    required
+                  >
+                  <label class="field__label" for="NewsletterForm--{{ sid }}">{{ 'newsletter.label' | t }}</label>
+                </div>
+                <button type="submit" class="button newsletter__solid-btn button--full-width" name="commit" aria-label="{{ 'newsletter.button_label' | t }}">
+                  {{ block.settings.button_label | escape }}
+                </button>
+              </div>
+              {%- if form.errors -%}
+                <small class="newsletter-form__message form__message">
+                  {% render 'icon', icon: 'error' %}
+                  {{- form.errors.translated_fields.email | capitalize }} {{ form.errors.messages.email -}}
+                </small>
+              {%- endif -%}
+              {%- if form.posted_successfully? -%}
+                <h3 class="newsletter-form__message newsletter-form__message--success form__message" tabindex="-1" autofocus>
+                  {% render 'icon', icon: 'success' %}
+                  {{- 'newsletter.success' | t }}
+                </h3>
+              {%- endif -%}
+            {%- endform -%}
+          </div>
+      {%- endcase -%}
+    {%- endfor -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Email signup",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "select",
+      "id": "color_scheme",
+      "label": "Color scheme",
+      "options": [
+        {
+          "value": "background-1",
+          "label": "Background 1"
+        },
+        {
+          "value": "background-2",
+          "label": "Background 2"
+        },
+        {
+          "value": "inverse",
+          "label": "Inverse"
+        },
+        {
+          "value": "accent-1",
+          "label": "Accent 1"
+        }
+      ],
+      "default": "background-2"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top padding (mobile = 75%)",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 68
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom padding (mobile = 75%)",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 52
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "name": "Heading",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "inline_richtext",
+          "id": "heading",
+          "label": "Heading",
+          "default": "Subscribe to our emails"
+        },
+        {
+          "type": "select",
+          "id": "heading_size",
+          "label": "Size",
+          "options": [
+            {
+              "value": "h2",
+              "label": "Small"
+            },
+            {
+              "value": "h1",
+              "label": "Medium"
+            }
+          ],
+          "default": "h1"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "name": "Subheading",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "Text",
+          "default": "<p>Join our email list for exclusive offers and the latest news. </p>"
+        }
+      ]
+    },
+    {
+      "type": "email_form",
+      "name": "Email form",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "text",
+          "id": "button_label",
+          "label": "Button label",
+          "default": "Sign up"
+        },
+        {
+          "type": "text",
+          "id": "tags",
+          "label": "Customer tags",
+          "default": "newsletter"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Email signup",
+      "blocks": [
+        {
+          "type": "heading"
+        },
+        {
+          "type": "paragraph"
+        },
+        {
+          "type": "email_form"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

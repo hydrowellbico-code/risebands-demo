@@ -1,0 +1,209 @@
+{%- assign sid = section.id -%}
+<script src="{{ 'section-pages.js' | asset_url }}" defer="defer"></script>
+{%- style -%}
+  #CollapsibleVideos-{{ sid }} {
+    display: block;
+    width: {{ section.settings.width }}%;
+    max-width: 100%;
+    margin: 0 auto;
+    padding-top: {{ section.settings.padding_top }}px;
+    padding-bottom: {{ section.settings.padding_bottom }}px;
+  }
+  #CollapsibleVideos-{{ sid }} .collapsible-videos__container {
+    border-radius: 10px;
+    background-color: {{ section.settings.background }};
+  }
+  #CollapsibleVideos-{{ sid }} .collapsible-videos__row {
+    border-bottom: 1px solid #e0e0e0;
+  }
+  #CollapsibleVideos-{{ sid }} .collapsible-videos__row:last-child {
+    border-bottom: none;
+  }
+  #CollapsibleVideos-{{ sid }} .collapsible-videos__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 16px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    width: 100%;
+    text-align: left;
+    transition: background-color 0.3s ease;
+  }
+  #CollapsibleVideos-{{ sid }} .collapsible-videos__header:hover {
+    background-color: #f9f9f9;
+  }
+  #CollapsibleVideos-{{ sid }} .collapsible-videos__title {
+    font-family: Inter, sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+    color: {{ section.settings.title_color }};
+    margin: 0;
+    flex-grow: 1;
+  }
+  #CollapsibleVideos-{{ sid }} .collapsible-videos__icon {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+    color: {{ section.settings.title_color }};
+  }
+  #CollapsibleVideos-{{ sid }} .collapsible-videos__icon.active {
+    transform: rotate(180deg);
+  }
+  #CollapsibleVideos-{{ sid }} .collapsible-videos__content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+  }
+  #CollapsibleVideos-{{ sid }} .collapsible-videos__content.active {
+    max-height: 1000px;
+  }
+  #CollapsibleVideos-{{ sid }} .collapsible-videos__inner {
+    padding: 0 16px 20px;
+  }
+  #CollapsibleVideos-{{ sid }} .collapsible-videos__player {
+    width: 100%;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  #CollapsibleVideos-{{ sid }} .collapsible-videos__player video {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  #CollapsibleVideos-{{ sid }} .collapsible-videos__empty {
+    padding: 40px 20px;
+    text-align: center;
+    background-color: #f4f4f4;
+    border-radius: 8px;
+    color: #666;
+    font-size: 14px;
+  }
+{%- endstyle -%}
+<div id="CollapsibleVideos-{{ sid }}" class="collapsible-videos" data-rise-video-rows>
+  <div class="collapsible-videos__container">
+    {%- for block in section.blocks -%}
+      <div class="collapsible-videos__row" {{ block.shopify_attributes }}>
+        <button class="collapsible-videos__header" type="button" aria-expanded="false" data-video-row-toggle>
+          <h3 class="collapsible-videos__title">{{ block.settings.title }}</h3>
+          <svg class="collapsible-videos__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div class="collapsible-videos__content" data-video-row-content>
+          <div class="collapsible-videos__inner">
+            {%- if block.settings.video != blank -%}
+              <div class="collapsible-videos__player">
+                {{ block.settings.video | video_tag: controls: true, playsinline: true, preload: 'metadata', image_size: '1100x' }}
+              </div>
+            {%- elsif block.settings.video_url != blank -%}
+              <div class="collapsible-videos__player" style="aspect-ratio: 16 / 9;">
+                {%- if block.settings.video_url.type == 'youtube' -%}
+                  <iframe src="https://www.youtube.com/embed/{{ block.settings.video_url.id }}?rel=0" title="{{ block.settings.title | escape }}" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen style="width: 100%; height: 100%; border: 0;"></iframe>
+                {%- else -%}
+                  <iframe src="https://player.vimeo.com/video/{{ block.settings.video_url.id }}" title="{{ block.settings.title | escape }}" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen style="width: 100%; height: 100%; border: 0;"></iframe>
+                {%- endif -%}
+              </div>
+            {%- else -%}
+              <div class="collapsible-videos__empty">Select a video for this row in the theme editor.</div>
+            {%- endif -%}
+            {%- if block.settings.text != blank -%}
+              <div class="rte collapsible-videos__text">{{ block.settings.text }}</div>
+            {%- endif -%}
+          </div>
+        </div>
+      </div>
+    {%- endfor -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Collapsible videos",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "range",
+      "id": "width",
+      "label": "Width",
+      "min": 50,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "default": 90
+    },
+    {
+      "type": "color",
+      "id": "background",
+      "label": "Background",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "title_color",
+      "label": "Title color",
+      "default": "#13294b"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top padding",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom padding",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 0
+    }
+  ],
+  "blocks": [
+    {
+      "type": "row",
+      "name": "Video row",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "TIME AND DATE SETUP"
+        },
+        {
+          "type": "video",
+          "id": "video",
+          "label": "Video"
+        },
+        {
+          "type": "video_url",
+          "id": "video_url",
+          "label": "Or YouTube / Vimeo URL",
+          "accept": ["youtube", "vimeo"]
+        },
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "Text under the video"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Collapsible videos",
+      "blocks": [
+        { "type": "row" },
+        { "type": "row" }
+      ]
+    }
+  ]
+}
+{% endschema %}

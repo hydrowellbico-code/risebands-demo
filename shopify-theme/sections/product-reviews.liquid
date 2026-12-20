@@ -1,0 +1,396 @@
+{%- liquid
+  assign sid = section.id
+  assign rev_product = section.settings.product | default: product
+  assign average = section.settings.average | plus: 0
+  assign total = section.settings.count
+  if rev_product != blank
+    if rev_product.metafields.reviews.rating.value != blank
+      assign average = rev_product.metafields.reviews.rating.value.rating | plus: 0
+    endif
+    if rev_product.metafields.reviews.rating_count.value != blank
+      assign total = rev_product.metafields.reviews.rating_count.value
+    endif
+  endif
+  assign max_freq = 1
+  for i in (1..5)
+    assign key = 'count_' | append: i
+    if section.settings[key] > max_freq
+      assign max_freq = section.settings[key]
+    endif
+  endfor
+-%}
+{{ 'section-judgeme.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'section-reviews.js' | asset_url }}" defer="defer"></script>
+{%- style -%}
+  .section-{{ sid }}-padding {
+    padding-top: {{ section.settings.padding_top_mobile }}px;
+    padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-{{ sid }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+{%- endstyle -%}
+<div class="section-{{ sid }}-padding">
+  <div class="page-width">
+    <div class="shopify-block shopify-app-block">
+      <div style="clear: both;"></div>
+      <div
+        id="{{ section.settings.anchor | default: 'judgeme_product_reviews' }}"
+        class="jdgm-widget jdgm-review-widget jdgm--done-setup-widget jdgm--leex-script-loaded"
+        data-rise-reviews
+        data-per-page="{{ section.settings.per_page }}"
+        {% if rev_product != blank %}data-product-title="{{ rev_product.title | escape }}" data-id="{{ rev_product.id }}"{% endif %}
+        style="max-width: 1200px; margin: 0 auto;"
+      >
+        {%- if section.settings.custom_liquid != blank -%}
+          {{ section.settings.custom_liquid }}
+        {%- else -%}
+        <div class="jdgm-rev-widg" data-average-rating="{{ average }}" data-number-of-reviews="{{ total }}">
+          <div class="jdgm-rev-widg__header">
+            <h2 class="jdgm-rev-widg__title">{{ section.settings.title }}</h2>
+            <div class="jdgm-rev-widg__header-row">
+              <div class="jdgm-rev-widg__summary">
+                <div class="jdgm-rev-widg__summary-stars">
+                  {%- render 'product-jdgm-stars', rating: average, class: 'jdgm-rev-widg__summary-stars-img' -%}
+                  <span class="jdgm-rev-widg__summary-average">{{ average | round: 2 }} out of 5</span>
+                </div>
+                <div class="jdgm-rev-widg__summary-text">
+                  Based on {{ total }} reviews
+                  <svg class="jdgm-verified-icon" viewBox="0 0 16 16" aria-hidden="true"><rect x="1" y="2" width="13" height="13" rx="2" fill="#53c3a4"/><path d="M4.2 8.3 6.8 11 14.5 2.5" fill="none" stroke="#fff" stroke-width="1.8"/><path d="M6.8 11 14.5 2.5" fill="none" stroke="#53c3a4" stroke-width="0.8"/></svg>
+                </div>
+              </div>
+              <div class="jdgm-histogram">
+                {%- for n in (1..5) -%}
+                  {%- assign rating_row = 6 | minus: n -%}
+                  {%- assign key = 'count_' | append: rating_row -%}
+                  {%- assign freq = section.settings[key] -%}
+                  {%- liquid
+                    assign width = 0
+                    assign opacity = 0.35
+                    if freq > 0
+                      assign width = freq | times: 100.0 | divided_by: max_freq
+                      if width < 2
+                        assign width = 2
+                      endif
+                      assign opacity = freq | times: 0.65 | divided_by: max_freq | plus: 0.35
+                    endif
+                  -%}
+                  <div class="jdgm-histogram__row" data-rating="{{ rating_row }}">
+                    {%- render 'product-jdgm-stars', rating: rating_row, class: 'jdgm-histogram__star' -%}
+                    <div class="jdgm-histogram__bar">
+                      <div class="jdgm-histogram__bar-content" style="width: {{ width }}%; opacity: {{ opacity }};"></div>
+                    </div>
+                    <div class="jdgm-histogram__frequency">{{ freq }}</div>
+                  </div>
+                {%- endfor -%}
+              </div>
+            </div>
+          </div>
+          {%- if section.settings.show_sort -%}
+            <div class="jdgm-rev-widg__sort-wrapper">
+              <label class="jdgm-sort-dropdown-wrapper">
+                <select class="jdgm-sort-dropdown" aria-label="Sort dropdown" data-reviews-sort>
+                  <option value="most-recent">Most Recent</option>
+                  <option value="highest-rating">Highest Rating</option>
+                  <option value="lowest-rating">Lowest Rating</option>
+                  <option value="pictures-first" selected>Pictures First</option>
+                </select>
+              </label>
+            </div>
+          {%- endif -%}
+          <div class="jdgm-rev-widg__body">
+            <div class="jdgm-rev-widg__reviews" data-reviews-list>
+              {%- for block in section.blocks -%}
+                {%- liquid
+                  assign has_pics = false
+                  if block.settings.image_1 != blank or block.settings.image_2 != blank
+                    assign has_pics = true
+                  endif
+                -%}
+                <div
+                  class="jdgm-rev jdgm-divider-top jdgm--leex-done-setup"
+                  data-verified-buyer="{% if block.settings.verified != 'none' %}true{% else %}false{% endif %}"
+                  data-review-id="{{ block.id }}"
+                  data-rating="{{ block.settings.rating }}"
+                  data-date="{{ block.settings.date | escape }}"
+                  data-pics="{{ has_pics }}"
+                  data-index="{{ forloop.index0 }}"
+                  {{ block.shopify_attributes }}
+                >
+                  <div class="jdgm-rev__header">
+                    <div class="jdgm-rev__header-top">
+                      {%- render 'product-jdgm-stars', rating: block.settings.rating, class: 'jdgm-rev__rating' -%}
+                      <span class="jdgm-rev__timestamp">{{ block.settings.date }}</span>
+                    </div>
+                    <div class="jdgm-rev__author-row">
+                      <span class="jdgm-rev__author">{{ block.settings.author }}</span>
+                      {%- case block.settings.verified -%}
+                        {%- when 'verified' -%}
+                          <span class="jdgm-rev__buyer-badge">Verified</span>
+                        {%- when 'shop' -%}
+                          <span class="jdgm-rev__shop-verified">Verified by Shop</span>
+                      {%- endcase -%}
+                    </div>
+                  </div>
+                  <div class="jdgm-rev__content">
+                    {%- if block.settings.title != blank -%}
+                      <b class="jdgm-rev__title">{{ block.settings.title }}</b>
+                    {%- endif -%}
+                    {%- if has_pics -%}
+                      <div class="jdgm-rev__pics">
+                        {%- for i in (1..2) -%}
+                          {%- assign img_key = 'image_' | append: i -%}
+                          {%- if block.settings[img_key] != blank -%}
+                            <a class="jdgm-rev__pic-link" href="{{ block.settings[img_key] | image_url: width: 1600 }}" target="_blank" rel="nofollow noreferrer">
+                              {{ block.settings[img_key] | image_url: width: 600 | image_tag: loading: 'lazy', class: 'jdgm-rev__pic-img', alt: block.settings.author }}
+                            </a>
+                          {%- endif -%}
+                        {%- endfor -%}
+                      </div>
+                    {%- endif -%}
+                    <div class="jdgm-rev__body" data-review-body>{{ block.settings.body }}</div>
+                    {%- if block.settings.note != blank -%}
+                      <div class="jdgm-rev__transparency">{{ block.settings.note }}</div>
+                    {%- endif -%}
+                  </div>
+                </div>
+              {%- endfor -%}
+            </div>
+            {%- if section.settings.show_load_more and total > section.blocks.size -%}
+              <div class="jdgm-paginate">
+                <button type="button" class="jdgm-btn jdgm-btn--solid jdgm-paginate__load-more" data-reviews-more>Load More</button>
+              </div>
+            {%- endif -%}
+          </div>
+        </div>
+        {%- endif -%}
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Reviews (Judge.me look)",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "paragraph",
+      "content": "Static reviews in the Judge.me widget look. Install Judge.me and paste its widget in \"Custom widget\" to show the live reviews instead."
+    },
+    {
+      "type": "product",
+      "id": "product",
+      "label": "Product (pages only)"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "Customer Reviews"
+    },
+    {
+      "type": "text",
+      "id": "average",
+      "label": "Average rating",
+      "info": "Overridden by the metafield reviews.rating when set.",
+      "default": "4.72"
+    },
+    {
+      "type": "number",
+      "id": "count",
+      "label": "Number of reviews",
+      "info": "Overridden by the metafield reviews.rating_count when set.",
+      "default": 1628
+    },
+    {
+      "type": "number",
+      "id": "count_5",
+      "label": "5-star reviews",
+      "default": 1368
+    },
+    {
+      "type": "number",
+      "id": "count_4",
+      "label": "4-star reviews",
+      "default": 148
+    },
+    {
+      "type": "number",
+      "id": "count_3",
+      "label": "3-star reviews",
+      "default": 53
+    },
+    {
+      "type": "number",
+      "id": "count_2",
+      "label": "2-star reviews",
+      "default": 32
+    },
+    {
+      "type": "number",
+      "id": "count_1",
+      "label": "1-star reviews",
+      "default": 27
+    },
+    {
+      "type": "checkbox",
+      "id": "show_sort",
+      "label": "Show sort menu",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_load_more",
+      "label": "Show \"Load More\"",
+      "default": true
+    },
+    {
+      "type": "range",
+      "id": "per_page",
+      "label": "Reviews shown before \"Load More\"",
+      "min": 3,
+      "max": 30,
+      "step": 1,
+      "default": 10
+    },
+    {
+      "type": "text",
+      "id": "anchor",
+      "label": "Anchor id",
+      "info": "The star badge scrolls here.",
+      "default": "judgeme_product_reviews"
+    },
+    {
+      "type": "liquid",
+      "id": "custom_liquid",
+      "label": "Custom widget (replaces the static reviews)"
+    },
+    {
+      "type": "header",
+      "content": "Section padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top padding (desktop)",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom padding (desktop)",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "label": "Top padding (mobile)",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "default": 26
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "label": "Bottom padding (mobile)",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "default": 26
+    }
+  ],
+  "blocks": [
+    {
+      "type": "review",
+      "name": "Review",
+      "settings": [
+        {
+          "type": "range",
+          "id": "rating",
+          "label": "Rating",
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "default": 5
+        },
+        {
+          "type": "text",
+          "id": "date",
+          "label": "Date (MM/DD/YYYY)",
+          "default": "10/24/2026"
+        },
+        {
+          "type": "text",
+          "id": "author",
+          "label": "Author",
+          "default": "Anonymous"
+        },
+        {
+          "type": "select",
+          "id": "verified",
+          "label": "Badge",
+          "options": [
+            { "value": "none", "label": "None" },
+            { "value": "verified", "label": "Verified" },
+            { "value": "shop", "label": "Verified by Shop" }
+          ],
+          "default": "verified"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        },
+        {
+          "type": "richtext",
+          "id": "body",
+          "label": "Review",
+          "default": "<p>Works great, wakes me up every morning.</p>"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_1",
+          "label": "Photo 1"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_2",
+          "label": "Photo 2"
+        },
+        {
+          "type": "text",
+          "id": "note",
+          "label": "Note under the review",
+          "info": "e.g. Review written in Shop App"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Reviews (Judge.me look)",
+      "blocks": [
+        { "type": "review" },
+        { "type": "review" },
+        { "type": "review" }
+      ]
+    }
+  ]
+}
+{% endschema %}

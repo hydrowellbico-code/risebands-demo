@@ -1,0 +1,13 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-register",
+      "settings": {
+        "subtitle": "Sign in or create an account"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

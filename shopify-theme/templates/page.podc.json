@@ -1,0 +1,962 @@
+{
+  "sections": {
+    "hero": {
+      "type": "presell-hero",
+      "settings": {
+        "eyebrow": "⭐⭐⭐⭐⭐ Trusted by 50,267 Deaf people",
+        "heading": "The Deaf-Backed Alarm Band Designed For Your Child To Wake Up On Their Own",
+        "heading_size": "h1",
+        "subheading": "<p>Built on <em>proven</em> touch-based waking and specifically designed for a lifetime of independent mornings. Helping you get out of the alarm clock business for good.</p>",
+        "button_label": "➜ Give Them Independence",
+        "note": "LIMITED TIME OFFER • FALL SALE",
+        "check_text_size": 16,
+        "full_width_image": true,
+        "overlap_next": true,
+        "color_scheme": "color-background-1",
+        "padding_top": 24,
+        "padding_bottom": 24
+      },
+      "blocks": {
+        "check_1": {
+          "type": "check",
+          "settings": {
+            "icon": "person_check",
+            "text": "Wakes them up on their own"
+          }
+        },
+        "check_2": {
+          "type": "check",
+          "settings": {
+            "icon": "no_sound",
+            "text": "Completely Silent"
+          }
+        },
+        "check_3": {
+          "type": "check",
+          "settings": {
+            "icon": "workspace_premium",
+            "text": "#1 Bed Shaker Alternative"
+          }
+        }
+      },
+      "block_order": [
+        "check_1",
+        "check_2",
+        "check_3"
+      ]
+    },
+    "divider_1": {
+      "type": "presell-divider",
+      "settings": {
+        "shape_color": "#fdf6f0",
+        "background_color": "#ffffff",
+        "flip": false,
+        "max_height": 80,
+        "top_padding": 0,
+        "bottom_padding": 0
+      }
+    },
+    "proof_strip": {
+      "type": "presell-proof-strip",
+      "settings": {
+        "stars": "★★★★★",
+        "quote": "\"My Deaf child LOVES that he can wake up on his own! The smile on my Deaf, 10 year olds face… I’ve never seen a kid so excited to wake up at 6:15am but this alarm clock did the job. It was made with Deaf/deaf people in mind and this mama thanks you for that tool to allow me to teach independence.\"",
+        "author": "",
+        "color_scheme": "color-background-2",
+        "padding_top": 32,
+        "padding_bottom": 36
+      },
+      "blocks": {
+        "stat_1": {
+          "type": "stat",
+          "settings": {
+            "number": "50,267+",
+            "label": "Happy Customers"
+          }
+        },
+        "stat_2": {
+          "type": "stat",
+          "settings": {
+            "number": "4.74 ⭐",
+            "label": "Based on 1595 reviews"
+          }
+        }
+      },
+      "block_order": [
+        "stat_1",
+        "stat_2"
+      ]
+    },
+    "proof_photos": {
+      "type": "presell-proof-photos",
+      "settings": {
+        "heading": "",
+        "carousel": true,
+        "color_scheme": "color-background-2",
+        "padding_top": 24,
+        "padding_bottom": 32
+      },
+      "blocks": {
+        "testimonial_1": {
+          "type": "testimonial",
+          "settings": {
+            "stars": "★★★★★",
+            "quote": "After feeling all three, my son decided to go with the lowest setting and it has worked, without fail, to wake him up every morning for school. He is happy with the newly gained independence and I see him using this for years to come.",
+            "author": ""
+          }
+        },
+        "testimonial_2": {
+          "type": "testimonial",
+          "settings": {
+            "stars": "★★★★★",
+            "quote": "I got one for my 17 year old daughter who is deaf and she loves it! We tried a cheaper one a few years ago and it only woke her up sometimes and didn't stay charged more than a couple of days. So glad I found these!",
+            "author": ""
+          }
+        },
+        "testimonial_3": {
+          "type": "testimonial",
+          "settings": {
+            "stars": "★★★★★",
+            "quote": "I have children who sleep through every alarm. This is the only alarm that has ever woken them.",
+            "author": ""
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_1",
+        "testimonial_2",
+        "testimonial_3"
+      ]
+    },
+    "divider_2": {
+      "type": "presell-divider",
+      "settings": {
+        "shape_color": "#fdf6f0",
+        "background_color": "#ffffff",
+        "flip": true,
+        "max_height": 80,
+        "top_padding": 0,
+        "bottom_padding": 0
+      }
+    },
+    "science_tabs": {
+      "type": "presell-science-tabs",
+      "settings": {
+        "eyebrow": "The Science",
+        "eyebrow_size": 18,
+        "heading": "Waking up a deaf child, the job every alarm failed",
+        "intro": "<p>Every deaf family deals with it. The Rise Band uses direct touch-based waking to help children get up on their own, bringing back calm mornings and building confident, independent young adults.</p>",
+        "media_width": 140,
+        "color_scheme": "color-background-1",
+        "padding_top": 16,
+        "padding_bottom": 16
+      },
+      "blocks": {
+        "tab_1": {
+          "type": "tab",
+          "settings": {
+            "label": "Cause",
+            "media_position": "above",
+            "content": "<p>Every alarm tries to wake your child without ever touching them - the wake-up signal can't reach them.</p><p><strong>How This Creates Problems</strong></p><p>🚫 <strong>The wake-up never lands</strong> - everything around him, nothing on him</p><p>⏰ <strong>You become the alarm</strong> - every morning starts with you</p><p>🔗 <strong>Independence waits</strong> - school, the dorm, job, all stuck on you</p>"
+          }
+        },
+        "tab_2": {
+          "type": "tab",
+          "settings": {
+            "label": "Solution",
+            "media_position": "above",
+            "content": "<p>Our direct, wrist-based vibration wakes even the deepest sleepers while not disturbing anyone else.</p><p><strong>How This Helps</strong></p><p>✅ <strong>Finally lands on him</strong> - the signal goes to his body, not the room</p><p>☺️ <strong>Wakes, never jolts</strong> - starts soft, gradually increases until he's up</p><p>⛓️‍💥<strong> Independence starts</strong> - school, the dorm, job, all back on the table<br><br></p>"
+          }
+        },
+        "tab_3": {
+          "type": "tab",
+          "settings": {
+            "label": "Results",
+            "media_position": "above",
+            "content": "<p>When the wake-up signal reaches him every morning, getting up becomes his - building the independence no other alarm ever could.</p><p><strong>What Parents See</strong></p><p>1️⃣<strong> He's up before you get there</strong> - day one, the signal finally lands</p><p>😌<strong> No more morning shift</strong> - nobody has to wake him</p><p>👑 <strong>The routine becomes his</strong> - he sets it, wears it, owns the morning</p><p>That's the difference between being woken up and waking up - and it's his for life.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "tab_1",
+        "tab_2",
+        "tab_3"
+      ]
+    },
+    "benefits_grid": {
+      "type": "presell-benefits",
+      "settings": {
+        "show_line": true,
+        "line_color": "#b46f31",
+        "heading": "From Your Hand To Waking Up On His Own",
+        "intro": "<p>The Rise Band is specifically designed for deaf and hard of hearing sleepers, waking them with strong, silent vibration they control themselves, morning after morning.</p>",
+        "columns_desktop": 4,
+        "button_label": "➜ Give Them Independence",
+        "color_scheme": "color-background-1",
+        "padding_top": 16,
+        "padding_bottom": 32
+      },
+      "blocks": {
+        "benefit_1": {
+          "type": "benefit",
+          "settings": {
+            "icon": "volume_off",
+            "title": "",
+            "text": "<p>Completely Silent</p>"
+          }
+        },
+        "benefit_2": {
+          "type": "benefit",
+          "settings": {
+            "icon": "verified",
+            "title": "",
+            "text": "<p>Built To Last</p>"
+          }
+        },
+        "benefit_3": {
+          "type": "benefit",
+          "settings": {
+            "icon": "trending_up",
+            "title": "",
+            "text": "<p>Wakes The Deepest Sleepers</p>"
+          }
+        },
+        "benefit_4": {
+          "type": "benefit",
+          "settings": {
+            "icon": "flag",
+            "title": "",
+            "text": "<p>Actually Built For The Deaf</p>"
+          }
+        }
+      },
+      "block_order": [
+        "benefit_1",
+        "benefit_2",
+        "benefit_3",
+        "benefit_4"
+      ]
+    },
+    "divider_3": {
+      "type": "presell-divider",
+      "settings": {
+        "shape_color": "#fdf6f0",
+        "background_color": "#ffffff",
+        "flip": false,
+        "max_height": 80,
+        "top_padding": 0,
+        "bottom_padding": 0
+      }
+    },
+    "stages": {
+      "type": "presell-stages",
+      "settings": {
+        "heading": "How It Works:",
+        "intro": "<p>3 simple steps</p>",
+        "intro_size": 20,
+        "layout": "columns",
+        "color_scheme": "color-background-2",
+        "padding_top": 32,
+        "padding_bottom": 48
+      },
+      "blocks": {
+        "stage_1": {
+          "type": "stage",
+          "settings": {
+            "label": "",
+            "title": "He sets it",
+            "text": "<p>One button, no app, no phone. His wake-up time, his choice.</p>"
+          }
+        },
+        "stage_2": {
+          "type": "stage",
+          "settings": {
+            "label": "",
+            "title": "He wears it",
+            "text": "<p>Comfortable enough to forget it's there, secure enough to stay on through the most restless night. And the 20-day battery won't die on him overnight.</p>"
+          }
+        },
+        "stage_3": {
+          "type": "stage",
+          "settings": {
+            "label": "",
+            "title": "He wakes up",
+            "text": "<p>On his own, every morning, anywhere.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "stage_1",
+        "stage_2",
+        "stage_3"
+      ]
+    },
+    "divider_4": {
+      "type": "presell-divider",
+      "settings": {
+        "shape_color": "#fdf6f0",
+        "background_color": "#ffffff",
+        "flip": true,
+        "max_height": 80,
+        "top_padding": 0,
+        "bottom_padding": 24
+      }
+    },
+    "offer": {
+      "type": "presell-offer",
+      "settings": {
+        "anchor": "offer",
+        "heading": "",
+        "color_scheme": "color-background-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "product_title": {
+      "type": "page-rich-text",
+      "settings": {
+        "desktop_alignment": "center",
+        "mobile_alignment": "left",
+        "color_scheme": "color-background-1",
+        "padding_top": 12,
+        "padding_bottom": 0
+      },
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Rise Band - Silent Vibrating Alarm for Deaf & HoH",
+            "heading_size": "h1",
+            "highlight_color": "#6d388b",
+            "margin_top": 0,
+            "margin_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "heading"
+      ]
+    },
+    "product": {
+      "type": "main-product",
+      "settings": {
+        "product": "deaf-band",
+        "update_url": false,
+        "sticky": true,
+        "desktop_thumbnails": 5,
+        "mobile_thumbnails": 5,
+        "mobile_media_radius": 8,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 16
+      },
+      "blocks": {
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Specifically designed for deaf and hard of hearing sleepers</strong> - the direct-touch alarm that gets them up on their own, from the very first morning.</p>",
+            "margin_top": 21,
+            "margin_bottom": 15
+          }
+        },
+        "icon_text": {
+          "type": "icon_text",
+          "settings": {
+            "alignment": "left",
+            "text_color": "#121212",
+            "icon_color": "#206312",
+            "background": "#f6fcf1",
+            "corner_radius": 8,
+            "padding": 15,
+            "text_size_desktop": 16,
+            "text_size_mobile": 14,
+            "margin_top": 15,
+            "margin_bottom": 15,
+            "icon_1": "check_circle",
+            "text_1": "Waking up on their own from morning ONE",
+            "icon_2": "check_circle",
+            "text_2": "Charges from any USB port",
+            "icon_3": "check_circle",
+            "text_3": "Backed by a 100 day guarantee",
+            "icon_4": "check_circle",
+            "text_4": "FREE second strap in every box (quick-fasten and metal clasp)"
+          }
+        },
+        "sizing_tab": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Sizing guide",
+            "icon": "straighten",
+            "content": "<p>Sizing guide? You don't need one.</p><p>The Rise Band adjusts to fit every wrist - from a six-year-old's to a grown man's (5.5\" to 9.1\") - so the band you buy him today is the same one he'll be using 15 years from now. </p><p>Nothing to outgrow, nothing to re-buy.</p>",
+            "open": false,
+            "margin_top": 0,
+            "margin_bottom": 0
+          }
+        },
+        "quantity_breaks": {
+          "type": "quantity_breaks",
+          "settings": {
+            "heading": "",
+            "option_name": "",
+            "per_item_variants": true,
+            "per_item_single": true,
+            "hide_variant_picker": true,
+            "no_decimals": true,
+            "corner_radius": 8,
+            "spacing": 7,
+            "image_size": 80,
+            "margin_top": 0,
+            "margin_bottom": 0
+          }
+        },
+        "qb_1": {
+          "type": "quantity_break",
+          "settings": {
+            "title": "Single",
+            "subtitle": "",
+            "label": "SAVE {saved_total}",
+            "badge": "",
+            "quantity": 1,
+            "option_value": "",
+            "discount_type": "none",
+            "discount_value": 0,
+            "preselected": false
+          }
+        },
+        "qb_2": {
+          "type": "quantity_break",
+          "settings": {
+            "title": "Double",
+            "subtitle": "",
+            "label": "SAVE {saved_total}",
+            "badge": "",
+            "quantity": 2,
+            "option_value": "",
+            "discount_type": "amount",
+            "discount_value": 15.5,
+            "preselected": true
+          }
+        },
+        "qb_3": {
+          "type": "quantity_break",
+          "settings": {
+            "title": "3-Pack",
+            "subtitle": "",
+            "label": "SAVE {saved_total}",
+            "badge": "",
+            "quantity": 3,
+            "option_value": "",
+            "discount_type": "amount",
+            "discount_value": 22,
+            "preselected": false
+          }
+        },
+        "qb_4": {
+          "type": "quantity_break",
+          "settings": {
+            "title": "4-Pack",
+            "subtitle": "",
+            "label": "SAVE {saved_total}",
+            "badge": "",
+            "quantity": 4,
+            "option_value": "",
+            "discount_type": "amount",
+            "discount_value": 25.25,
+            "preselected": false
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "hidden_options": "",
+            "hide_picker": true,
+            "show_selected_value": true,
+            "margin_top": 0,
+            "margin_bottom": 0
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "button_label": "Add to cart",
+            "button_color": "#b46f31",
+            "button_text_color": "#ffffff",
+            "show_dynamic_checkout": false,
+            "margin_top": 15,
+            "margin_bottom": 9
+          }
+        },
+        "atc_proof": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<style>\n  #RiseAtcProof-podc {\n    display: flex;\n    flex-direction: column;\n    align-items: center;\n    gap: 10px;\n    margin-top: 0.6rem;\n    margin-bottom: 0.0rem;\n    font-size: 14px;line-height: 1.3;}\n  #RiseAtcProof-podc .rise-atc-proof__guarantee {\n    display: flex;\n    align-items: center;\n    gap: 8px;\n  }\n  #RiseAtcProof-podc .rise-atc-proof__guarantee .material-icon {\n    font-size: 1.4em !important;\n    line-height: 1;\n  }\n  #RiseAtcProof-podc .rise-atc-proof__shipping {\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    flex-wrap: nowrap;\n    gap: 20px;\n  }\n  #RiseAtcProof-podc .rise-atc-proof__delivery,\n  #RiseAtcProof-podc .rise-atc-proof__usa {\n    display: flex;\n    align-items: center;\n  }\n  #RiseAtcProof-podc .rise-atc-proof__flag {\n    margin-right: 10px;\n    width: 1.15em;\n    height: 1.15em;\n    display: inline-block;\n    flex-shrink: 0;\n  }\n  #RiseAtcProof-podc .rise-atc-proof__pulse {\n    position: relative;\n    width: 12px;\n    height: 12px;\n    margin-right: 10px;\n    display: inline-block;\n    flex-shrink: 0;\n  }\n  #RiseAtcProof-podc .rise-atc-proof__pulse::before {\n    content: \"\";\n    position: absolute;\n    top: 0;\n    left: 0;\n    width: 12px;\n    height: 12px;\n    border-radius: 50%;\n    background: #54c63a;\n    animation: rise-atc-pulse-podc 2s linear infinite;\n    opacity: 0.5;\n    z-index: 1;\n  }\n  #RiseAtcProof-podc .rise-atc-proof__pulse::after {\n    content: \"\";\n    position: absolute;\n    top: 1px;\n    left: 1px;\n    width: 10px;\n    height: 10px;\n    border-radius: 50%;\n    background: #54c63a;\n    z-index: 2;\n  }\n  @keyframes rise-atc-pulse-podc {\n    0% {\n      opacity: 0.5;\n    }\n    to {\n      transform: scale(1.8);\n      opacity: 0;\n    }\n  }\n  @media (max-width: 600px) {\n    #RiseAtcProof-podc .rise-atc-proof__shipping {\n      gap: 8px;\n    }\n  }\n  @media (min-width: 750px) {\n    #RiseAtcProof-podc {\n      font-size: 16px;\n    }\n  }\n</style>\n<div id=\"RiseAtcProof-podc\" class=\"always-display\" ><div class=\"rise-atc-proof__guarantee\"><span class=\"material-icon material-symbols-outlined\">\n  verified\n</span>\n<span>100-Night Risk-Free Trial</span>\n    </div><div class=\"rise-atc-proof__shipping\"><div class=\"rise-atc-proof__delivery\">\n          <span class=\"rise-atc-proof__pulse\" aria-hidden=\"true\"></span>\n          <span>Delivered in 2-5 Days</span>\n        </div><div class=\"rise-atc-proof__usa\"><svg class=\"rise-atc-proof__flag\" xmlns=\"http://www.w3.org/2000/svg\" xml:space=\"preserve\" viewBox=\"0 0 512 512\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"256\" cy=\"256\" r=\"256\" style=\"fill:#f0f0f0\"/><path d=\"M244.87 256H512c0-23.106-3.08-45.49-8.819-66.783H244.87V256zM244.87 122.435h229.556a257.35 257.35 0 0 0-59.07-66.783H244.87v66.783zM256 512c60.249 0 115.626-20.824 159.356-55.652H96.644C140.374 491.176 195.751 512 256 512zM37.574 389.565h436.852a254.474 254.474 0 0 0 28.755-66.783H8.819a254.474 254.474 0 0 0 28.755 66.783z\" style=\"fill:#d80027\"/><path d=\"M118.584 39.978h23.329l-21.7 15.765 8.289 25.509-21.699-15.765-21.699 15.765 7.16-22.037a257.407 257.407 0 0 0-49.652 55.337h7.475l-13.813 10.035a255.58 255.58 0 0 0-6.194 10.938l6.596 20.301-12.306-8.941a253.567 253.567 0 0 0-8.372 19.873l7.267 22.368h26.822l-21.7 15.765 8.289 25.509-21.699-15.765-12.998 9.444A258.468 258.468 0 0 0 0 256h256V0c-50.572 0-97.715 14.67-137.416 39.978zm9.918 190.422-21.699-15.765L85.104 230.4l8.289-25.509-21.7-15.765h26.822l8.288-25.509 8.288 25.509h26.822l-21.7 15.765 8.289 25.509zm-8.289-100.083 8.289 25.509-21.699-15.765-21.699 15.765 8.289-25.509-21.7-15.765h26.822l8.288-25.509 8.288 25.509h26.822l-21.7 15.765zM220.328 230.4l-21.699-15.765L176.93 230.4l8.289-25.509-21.7-15.765h26.822l8.288-25.509 8.288 25.509h26.822l-21.7 15.765 8.289 25.509zm-8.289-100.083 8.289 25.509-21.699-15.765-21.699 15.765 8.289-25.509-21.7-15.765h26.822l8.288-25.509 8.288 25.509h26.822l-21.7 15.765zm0-74.574 8.289 25.509-21.699-15.765-21.699 15.765 8.289-25.509-21.7-15.765h26.822l8.288-25.509 8.288 25.509h26.822l-21.7 15.765z\" style=\"fill:#0052b4\"/></svg><span>Shipped From USA</span>\n        </div></div></div>"
+          }
+        },
+        "review_items": {
+          "type": "review_items",
+          "settings": {
+            "star_color": "#13294b",
+            "background": "#f2f2f2",
+            "corner_radius": 12,
+            "autoplay": true,
+            "autoplay_speed": 5,
+            "margin_top": 24,
+            "margin_bottom": 24,
+            "text_1": "<p>\"…it has worked, without fail, to wake him up every morning for school. He is happy with the newly gained independence and I see him using this for years to come.\"</p>",
+            "author_1": "",
+            "text_2": "<p>\"It really does work. My son wakes up so much better when he wears it.\"</p>",
+            "author_2": "",
+            "text_3": "<p>\"My Deaf child LOVES that he can wake up on his own! The smile on my Deaf, 10 year olds face … It was made with Deaf/deaf people in mind and this mama thanks you.\"</p>",
+            "author_3": ""
+          }
+        },
+        "faq_tab_1": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Will it actually wake my child?",
+            "icon": "help_center",
+            "content": "<p>Yes and here's what was actually failing.</p><p><strong>Everything you've tried delivered the wake-up somewhere else:</strong></p><ul><li>Sound into a room he can't hear.</li><li>Light at the blanket covering his face.</li><li>Shaking into a mattress that swallowed it before it reached him.</li></ul><p>The Rise Band is different in one decisive way: <strong>the vibration happens ON him</strong>.</p><p>Touch goes straight to the nervous system - a channel that's open all night, no matter how deep the sleep. The wrist is packed with nerve endings, which is why in sleep testing, wrist vibration woke every single participant.</p><p><strong>Three strength levels, and a pattern that keeps building until he's up.</strong></p><p>And that's why the 100-Night Trial exists: test it on YOUR kid, in his bed, across 100 real mornings. <strong>If it doesn't wake him, you don't pay.</strong></p>",
+            "open": false,
+            "margin_top": 0,
+            "margin_bottom": 0
+          }
+        },
+        "faq_tab_2": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How is it different from other alarms?",
+            "icon": "help_center",
+            "content": "<p>How is it different from other alarms</p><p><strong>Problem 1: Bed shakers wake everyone in the room</strong><br>Powerful, but they shake the whole mattress, and half the house with it. The Rise Band delivers that same strength, felt only on his wrist.</p><p><strong>Problem 2: Smartwatches were never designed for this</strong><br>Their motors are built for daytime notifications, not deep-sleep wake-ups. The Rise Band uses a purpose-built wake-up motor - 3× stronger than an Apple Watch's.</p><p><strong>Problem 3: Being his alarm can't last forever</strong><br>It works, you've proven that for years. But your wake-up can't follow him to school trips, a dorm room, or his own apartment. The Rise Band gives him one that's entirely his.</p><p><strong>The Solution: Rise Band</strong><br>Bed-shaker power. Wrist-only vibration. Built for the Deaf and Hard of Hearing community.</p>",
+            "open": false,
+            "margin_top": 0,
+            "margin_bottom": 0
+          }
+        },
+        "faq_tab_3": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Is it worth the price?",
+            "icon": "help_center",
+            "content": "<p>Here's the honest math.</p><p><strong>Most kid purchases expire</strong>: shoes, jackets, bikes, all outgrown on schedule. The Rise Band is built to be the exception - one size that fits from six to adulthood, nothing to re-buy.</p><p>And if you've already tried the loud sound, the light, the bed shaker - this costs less than that drawer of failed alarms did.</p><p>Also, <strong>you only pay if it works</strong>! If it doesn't wake your child reliably, you have 100 nights to send it back and get your money back.</p>",
+            "open": false,
+            "margin_top": 0,
+            "margin_bottom": 0
+          }
+        },
+        "faq_tab_4": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How do I charge it?",
+            "icon": "help_center",
+            "content": "<p><strong>You might not need a charger.</strong> The band has a built-in USB plug - pop it into any USB port you already own (a phone charger brick, a laptop, etc.).</p><p><strong>45 minutes gets it to 100%, and one charge lasts about 20 days</strong> so he plugs it in once every three weeks.</p><p>Want him to have a wall charger of his own instead of borrowing ports? The Band + Charger bundle includes one.</p>",
+            "open": false,
+            "margin_top": 0,
+            "margin_bottom": 0
+          }
+        },
+        "faq_tab_5": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Is it hard to set up?",
+            "icon": "help_center",
+            "content": "<p><strong>One button sets the wake-up time - no app, no phone, nothing to pair.</strong></p><p>The button can take a try or two to get the hang of, but the <strong>instructions in the box walk him through it step-by-step.</strong></p><p>If it ever stumps either of you, support is one message away (<strong>our average reply time is 3 hours</strong>).</p>",
+            "open": false,
+            "margin_top": 0,
+            "margin_bottom": 0
+          }
+        },
+        "faq_tab_6": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What size do I need?",
+            "icon": "help_center",
+            "content": "<p>There's only one size and that's the point. </p><p><strong>The strap adjusts from a six-year-old's wrist to a grown man's (5.5\" to 9.1\")</strong>, so the band you buy today is the same one that still fits him 15 years from now.</p><p><strong>Nothing to outgrow, nothing to re-buy.</strong></p>",
+            "open": false,
+            "margin_top": 0,
+            "margin_bottom": 0
+          }
+        },
+        "faq_tab_7": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Won't he just learn to ignore it?",
+            "icon": "help_center",
+            "content": "<p>Brains tune out what stays the same - the ticking clock, the fan, the same beep every school morning. The band never gives him that: <strong>the vibration starts soft and keeps climbing until he's up,</strong> so there's no constant level to sleep through.</p>",
+            "open": false,
+            "margin_top": 0,
+            "margin_bottom": 0
+          }
+        },
+        "faq_tab_8": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What's in the box?",
+            "icon": "help_center",
+            "content": "<ul><li>The Rise Band (black or white)</li><li>Both straps - the quick-fasten and the metal watch clasp</li><li>Instructions</li></ul><p>The USB plug is built into the band itself. If you want him to have a dedicated charger, you can always add one to your order.</p><p>Everything he needs for his morning, in one box.</p>",
+            "open": false,
+            "margin_top": 0,
+            "margin_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "text",
+        "icon_text",
+        "sizing_tab",
+        "quantity_breaks",
+        "qb_1",
+        "qb_2",
+        "qb_3",
+        "qb_4",
+        "variant_picker",
+        "buy_buttons",
+        "atc_proof",
+        "review_items",
+        "faq_tab_1",
+        "faq_tab_2",
+        "faq_tab_3",
+        "faq_tab_4",
+        "faq_tab_5",
+        "faq_tab_6",
+        "faq_tab_7",
+        "faq_tab_8"
+      ]
+    },
+    "image_with_text": {
+      "type": "image-with-text",
+      "settings": {
+        "image_ratio": "adapt",
+        "media_width": 50,
+        "layout": "image_first",
+        "mobile_layout": "normal",
+        "desktop_media_alignment": "top",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "color-background-1",
+        "color_scheme": "color-background-1",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_top_mobile": 26,
+        "padding_bottom_mobile": 26
+      },
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "The Difference RISE Makes",
+            "heading_size": "h1",
+            "highlight_color": "#6d388b",
+            "margin_top": 15,
+            "margin_bottom": 12
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The others check a box or two and the wake-up job stays yours. The Rise Band checks every one, so the morning becomes his.</p>",
+            "text_size": 14,
+            "margin_top": 12,
+            "margin_bottom": 15
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text"
+      ]
+    },
+    "reviews": {
+      "type": "product-reviews",
+      "blocks": {
+        "review_1": {
+          "type": "review",
+          "settings": {
+            "rating": 4,
+            "date": "10/24/2026",
+            "author": "Anonymous",
+            "verified": "verified",
+            "title": "",
+            "body": "<p>Love color white, it’s really comfortable to wear, I love that it wakes me up no problem but hate that I can not set time different days as do not need to wake up same time each day</p>",
+            "note": ""
+          }
+        },
+        "review_2": {
+          "type": "review",
+          "settings": {
+            "rating": 3,
+            "date": "08/18/2026",
+            "author": "Anonymous",
+            "verified": "verified",
+            "title": "",
+            "body": "<p>Work well best time wake me up nice</p>",
+            "note": ""
+          }
+        },
+        "review_3": {
+          "type": "review",
+          "settings": {
+            "rating": 4,
+            "date": "06/12/2026",
+            "author": "Client vérifié",
+            "verified": "verified",
+            "title": "",
+            "body": "<p>I am very happy with my Rise Band alarm purchase. It is comfortable to wear while sleeping and feels nice on my wrist.</p> <p>One area that could be improved is the band closure. Since I live alone and have some difficulty with my hands, I find it challenging to fasten the band securely around my wrist by myself. I think the design could be made easier to use for people with limited hand dexterity.</p> <p>Otherwise, the vibration feature is exactly what I was looking for. The vibration strength and pattern work very well for me.</p> <p>Thank you for creating a product that helps me wake up reliably.</p>",
+            "note": ""
+          }
+        },
+        "review_4": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "05/28/2026",
+            "author": "Anonymous",
+            "verified": "verified",
+            "title": "",
+            "body": "<p>The silent vibrating alarm help me very much every morning before going to work . Thank you for it for all deaf world. However, I would like having charging plug suitable for Europe. It would be good for us. Thanks .</p>",
+            "note": ""
+          }
+        },
+        "review_5": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "03/21/2026",
+            "author": "Client vérifié",
+            "verified": "verified",
+            "title": "",
+            "body": "<p>Wow it was awesome!!'when I set up my Rise band remind me had appointment for visit my doctor in the morning. Cuz sometime I was nap miss watch my appointment, but awesome rise keep vibrating make me wake up on time. I really appreciate it and love it so much.</p>",
+            "note": ""
+          }
+        },
+        "review_6": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "03/21/2026",
+            "author": "Anonymous",
+            "verified": "verified",
+            "title": "",
+            "body": "<p>I like Rise bands make me wake up</p>",
+            "note": ""
+          }
+        },
+        "review_7": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "03/13/2026",
+            "author": "Anonymous",
+            "verified": "verified",
+            "title": "",
+            "body": "<p>Lovely vibration watch band very comfortable thank you</p>",
+            "note": ""
+          }
+        },
+        "review_8": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "03/05/2026",
+            "author": "Client vérifié",
+            "verified": "verified",
+            "title": "",
+            "body": "<p>I am deaf. I ‘m wake up the riseband on vibration. I like an Alarm RiseBand. Thank you 👍😃</p>",
+            "note": ""
+          }
+        },
+        "review_9": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "02/27/2026",
+            "author": "Client vérifié",
+            "verified": "verified",
+            "title": "",
+            "body": "<p>I love it. Kissfist Rise Band Champ!!!</p>",
+            "note": ""
+          }
+        },
+        "review_10": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "02/27/2026",
+            "author": "Client vérifié",
+            "verified": "verified",
+            "title": "",
+            "body": "<p>I really love it!! It is the best thing I ever had! Normally I don’t wear watches. It is very comfortable and it does alert me in early morning without waking up my spouse. Highly recommended!!</p>",
+            "note": ""
+          }
+        }
+      },
+      "block_order": [
+        "review_1",
+        "review_2",
+        "review_3",
+        "review_4",
+        "review_5",
+        "review_6",
+        "review_7",
+        "review_8",
+        "review_9",
+        "review_10"
+      ],
+      "settings": {
+        "title": "Customer Reviews",
+        "average": "4.72",
+        "count": 1628,
+        "count_5": 1368,
+        "count_4": 148,
+        "count_3": 53,
+        "count_2": 32,
+        "count_1": 27,
+        "show_sort": true,
+        "show_load_more": true,
+        "per_page": 10,
+        "anchor": "judgeme_product_reviews",
+        "padding_top": 24,
+        "padding_bottom": 24,
+        "padding_top_mobile": 18,
+        "padding_bottom_mobile": 18,
+        "product": "deaf-band"
+      }
+    },
+    "faq": {
+      "type": "presell-faq",
+      "settings": {
+        "heading": "Frequently Asked Questions",
+        "color_scheme": "color-background-1",
+        "padding_top": 16,
+        "padding_bottom": 24
+      },
+      "blocks": {
+        "question_1": {
+          "type": "question",
+          "settings": {
+            "icon": "help_center",
+            "question": "Who makes the Rise Band and why?",
+            "answer": "<p>RISE is a small team that builds tools for the deaf and hard of hearing community - the Rise Band, the Rise Doorbell - and nothing else.</p><p>The band exists because the alarms offered to deaf people were embarrassingly bad: louder sounds, brighter lights, machines that shook the whole bed and still missed the person in it.</p><p>So we built the opposite - a wake-up that goes directly on the body - shaped by input from deaf adults and parents of deaf kids, and improved through 2 years of feedback from the community it serves.</p><p>Today, over 50,000 deaf and hard of hearing people and their families wake up with it and it ships from our warehouse in the USA so you receive it in 2-5 days.</p>"
+          }
+        },
+        "question_2": {
+          "type": "question",
+          "settings": {
+            "icon": "help_center",
+            "question": "How does the 100-night trial work?",
+            "answer": "<p>Order it, and your child wears it for up to 100 days - real mornings, real tests.</p><p><strong>If you're not satisfied for any reason in that window</strong>, contact support with your order number and <strong>send it back for a full refund</strong>.</p><p>You cover the return postage - that's the only cost. No forms, no fight.</p>"
+          }
+        },
+        "question_3": {
+          "type": "question",
+          "settings": {
+            "icon": "help_center",
+            "question": "Is there a warranty?",
+            "answer": "<p>Yes, every Rise Band carries a 2-year warranty. If it stops working due to manufacturing defects, we replace it.</p><p>That's separate from the 100-Night Trial. The trial covers \"it doesn't wake my child\" in the first 100 nights. The warranty covers \"it broke\" for two full years.</p><p>Between them, the risk stays on us.</p>"
+          }
+        },
+        "question_4": {
+          "type": "question",
+          "settings": {
+            "icon": "help_center",
+            "question": "What if even the strongest setting doesn't wake him?",
+            "answer": "<p>Honest answer: we can't promise every child on earth will be woken up by this, but we can back it up with a guarantee.</p><p>The top setting is built for the deepest sleepers, and it climbs until he's up rather than buzzing once and giving up.</p><p>If your child turns out to be the exception, that's exactly what the 100 nights are for. Send it back, full refund, no hard feelings.</p>"
+          }
+        },
+        "question_5": {
+          "type": "question",
+          "settings": {
+            "icon": "help_center",
+            "question": "Is it waterproof?",
+            "answer": "<p>The standard band handles everyday wear - sweat and the odd splash are fine, but keep it away from the sink and the rain.</p><p>The Waterproof version (IP65) handles the hand-washing and rain just fine.</p><p>Neither is built for swimming - it comes off at the pool.</p>"
+          }
+        },
+        "question_6": {
+          "type": "question",
+          "settings": {
+            "icon": "help_center",
+            "question": "Will my child actually wear it?",
+            "answer": "<p>The two straps exist for exactly this. The quick-fasten is soft and light for smaller kids while the metal watch clasp looks like a regular watch.</p><p>And unlike a phone or a smartwatch, there's nothing on it to stare at or scroll at 11pm. </p><p>The band that fits his style is the one that stays on - that's why he gets to pick.</p>"
+          }
+        },
+        "question_7": {
+          "type": "question",
+          "settings": {
+            "icon": "help_center",
+            "question": "How long does shipping take?",
+            "answer": "<p>2-5 days, shipped from our warehouse in the USA. Tracking hits your inbox the moment it leaves.</p>"
+          }
+        },
+        "question_8": {
+          "type": "question",
+          "settings": {
+            "icon": "help_center",
+            "question": "How long does the battery last?",
+            "answer": "<p>About 20 days on a single charge - and charging back to full takes 45 minutes, so breakfast is long enough to top it up.</p>"
+          }
+        },
+        "question_9": {
+          "type": "question",
+          "settings": {
+            "icon": "help_center",
+            "question": "What is it made out of?",
+            "answer": "<p>Food-grade silicone. It's gentle on sensitive skin, and the whole band weighs about 19 grams - lighter than a single AA battery.</p>"
+          }
+        },
+        "question_10": {
+          "type": "question",
+          "settings": {
+            "icon": "help_center",
+            "question": "Does it do anything else?",
+            "answer": "<p>A few useful things: </p><ul><li>Shows the time</li><li>Holds up to 5 separate alarms</li><li>Has a timer and stopwatch</li></ul><p>What it doesn't have: apps, messages, games, or anything else that glows at midnight.</p><p>Purpose-built for waking up - the extras are only the ones that help.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_1",
+        "question_2",
+        "question_3",
+        "question_4",
+        "question_5",
+        "question_6",
+        "question_7",
+        "question_8",
+        "question_9",
+        "question_10"
+      ]
+    },
+    "trust_note": {
+      "type": "presell-trust-note",
+      "settings": {
+        "icon": "lock",
+        "icon_filled": true,
+        "heading": "OFFICIAL BRAND WEBSITE",
+        "text": "<p>RISE products are ONLY sold through our official website.</p><p>Products found on Amazon, eBay, or other marketplaces are not authorized by RISE (even if they mention RISE) and are counterfeit.</p><p>Beware of counterfeits & other lookalike brands that don't use the same high-quality components.</p>",
+        "button_label": "Try Rise Band Today",
+        "color_scheme": "color-background-1",
+        "padding_top": 20,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "divider_1",
+    "proof_strip",
+    "proof_photos",
+    "divider_2",
+    "science_tabs",
+    "benefits_grid",
+    "divider_3",
+    "stages",
+    "divider_4",
+    "offer",
+    "product_title",
+    "product",
+    "image_with_text",
+    "reviews",
+    "faq",
+    "trust_note"
+  ]
+}

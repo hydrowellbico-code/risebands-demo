@@ -1,0 +1,131 @@
+{{ 'customer.css' | asset_url | stylesheet_tag }}
+<div class="ca-login">
+  <a class="ca-login__logo" href="{{ routes.root_url }}" aria-label="{{ shop.name | escape }}">
+    {%- if section.settings.logo != blank -%}
+      {{ section.settings.logo | image_url: width: 380 | image_tag: alt: shop.name, width: 190, height: 48 }}
+    {%- else -%}
+      <img src="{{ 'rise-login-logo.jpg' | asset_url }}" alt="{{ shop.name | escape }}" width="190" height="48">
+    {%- endif -%}
+  </a>
+
+  {%- comment -%} Recover password {%- endcomment -%}
+  <div class="ca-login__card ca-login__card--recover" id="RecoverCard" hidden>
+    <h1 class="ca-login__title" tabindex="-1">{{ 'customer.recover_password.title' | t }}</h1>
+    <p class="ca-login__subtitle">{{ 'customer.recover_password.subtext' | t }}</p>
+    {%- form 'recover_customer_password' -%}
+      {%- assign recover_success = form.posted_successfully? -%}
+      {%- if form.errors -%}
+        <div class="ca-login__message ca-login__message--error" role="alert">{{ form.errors | default_errors }}</div>
+      {%- endif -%}
+      <div class="ca-login__field">
+        <input type="email" name="email" id="RecoverEmail" autocomplete="email" autocorrect="off" autocapitalize="off" placeholder="{{ 'customer.login_page.email' | t }}" required>
+        <label for="RecoverEmail">{{ 'customer.login_page.email' | t }}</label>
+      </div>
+      <button type="submit" class="ca-login__button">{{ 'customer.login_page.submit' | t }}</button>
+      <button type="button" class="ca-login__button ca-login__button--secondary" data-recover-toggle>{{ 'customer.login_page.cancel' | t }}</button>
+    {%- endform -%}
+  </div>
+
+  {%- comment -%} Sign in {%- endcomment -%}
+  <div class="ca-login__card ca-login__card--login" id="LoginCard">
+    <h1 class="ca-login__title">{{ section.settings.title | escape }}</h1>
+    <p class="ca-login__subtitle">{{ section.settings.subtitle | escape }}</p>
+    {%- if recover_success -%}
+      <p class="ca-login__message" role="status">{{ 'customer.recover_password.success' | t }}</p>
+    {%- endif -%}
+    {%- form 'customer_login', novalidate: 'novalidate' -%}
+      {%- if form.errors -%}
+        <div class="ca-login__message ca-login__message--error" role="alert">{{ form.errors | default_errors }}</div>
+      {%- endif -%}
+      <div class="ca-login__field">
+        <input type="email" name="customer[email]" id="CustomerEmail" autocomplete="email" autocorrect="off" autocapitalize="off" placeholder="{{ 'customer.login_page.email' | t }}" {% if form.errors contains 'form' %}aria-invalid="true"{% endif %} required>
+        <label for="CustomerEmail">{{ 'customer.login_page.email' | t }}</label>
+      </div>
+      {%- if form.password_needed -%}
+        <div class="ca-login__field">
+          <input type="password" name="customer[password]" id="CustomerPassword" autocomplete="current-password" placeholder="{{ 'customer.login_page.password' | t }}" {% if form.errors contains 'form' %}aria-invalid="true"{% endif %} required>
+          <label for="CustomerPassword">{{ 'customer.login_page.password' | t }}</label>
+        </div>
+      {%- endif -%}
+      <button type="submit" class="ca-login__button">{{ 'customer.login_page.continue' | t }}</button>
+      <div class="ca-login__links">
+        {%- if form.password_needed -%}
+          <a href="#recover" data-recover-toggle>{{ 'customer.login_page.forgot_password' | t }}</a>
+        {%- endif -%}
+        <a href="{{ routes.account_register_url }}">{{ 'customer.login_page.create_account' | t }}</a>
+      </div>
+    {%- endform -%}
+
+    {%- if shop.checkout.guest_login -%}
+      <div class="ca-login__or">or</div>
+      {%- form 'guest_login' -%}
+        <button type="submit" class="ca-login__button ca-login__button--secondary">{{ 'customer.login_page.guest_title' | t }}</button>
+      {%- endform -%}
+    {%- endif -%}
+
+    <p class="ca-login__terms">
+      {%- assign terms_url = shop.terms_of_service.url | default: section.settings.terms_url -%}
+      {{ 'customer.login_page.terms_html' | t: link: terms_url }}
+    </p>
+  </div>
+
+  <div class="ca-login__footer">
+    <a href="{{ shop.privacy_policy.url | default: section.settings.privacy_url }}">{{ 'customer.login_page.privacy' | t }}</a>
+  </div>
+</div>
+<script>
+  (function () {
+    var login = document.getElementById('LoginCard');
+    var recover = document.getElementById('RecoverCard');
+    function show(isRecover) {
+      login.hidden = isRecover;
+      recover.hidden = !isRecover;
+      var title = (isRecover ? recover : login).querySelector('h1');
+      if (title) title.focus();
+    }
+    document.querySelectorAll('[data-recover-toggle]').forEach(function (el) {
+      el.addEventListener('click', function (e) {
+        e.preventDefault();
+        show(recover.hidden);
+      });
+    });
+    if (window.location.hash === '#recover' || {{ recover_success | default: false | json }} === false && recover.querySelector('.ca-login__message--error')) show(true);
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Customer login",
+  "class": "section",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "logo",
+      "label": "Logo",
+      "info": "Defaults to the bundled RISE checkout logo (190 x 48)."
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Heading",
+      "default": "Sign in"
+    },
+    {
+      "type": "text",
+      "id": "subtitle",
+      "label": "Subheading",
+      "default": "Sign in or create an account"
+    },
+    {
+      "type": "url",
+      "id": "terms_url",
+      "label": "Terms of service link (if no store policy)"
+    },
+    {
+      "type": "url",
+      "id": "privacy_url",
+      "label": "Privacy policy link (if no store policy)"
+    }
+  ]
+}
+{% endschema %}

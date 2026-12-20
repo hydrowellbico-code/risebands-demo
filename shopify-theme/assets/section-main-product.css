@@ -1,0 +1,370 @@
+/* RISE theme — product page pieces: quantity breaks (Kaching look), video slider, Truemed line, badges. */
+/* Kaching Bundles deal block — rebuilt from the rendered widget (the app injects it with JS). */
+kaching-bundles-block {
+  display: block;
+}
+.kaching-bundles__block {
+  font-family: var(--font-body-family);
+  /* the app sets 1.4; the theme body line-height (1.8) must not leak in */
+  line-height: 1.4;
+  color: var(--kaching-title);
+}
+.kaching-bundles__bars {
+  display: flex;
+  flex-direction: column;
+  gap: var(--kaching-gap);
+}
+.kaching-bundles__bar {
+  position: relative;
+  display: block;
+  cursor: pointer;
+  border-radius: var(--kaching-radius);
+  background: var(--kaching-bg);
+  /* unselected bars use the brand border colour at 30% */
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--kaching-border) 30%, transparent);
+  transition: box-shadow 0.15s ease;
+}
+.kaching-bundles__bar--selected {
+  background: var(--kaching-selected-bg);
+  box-shadow: inset 0 0 0 2px var(--kaching-border);
+}
+.kaching-bundles__bar-radio {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+  width: 1px;
+  height: 1px;
+}
+.kaching-bundles__bar:has(.kaching-bundles__bar-radio:focus-visible) {
+  outline: 2px solid rgba(var(--color-foreground), 0.5);
+  outline-offset: 2px;
+}
+.kaching-bundles__bar-container {
+  padding: 5.5px 13.25px;
+}
+.kaching-bundles__bar-main {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-height: 80px;
+}
+.kaching-bundles__bar-image {
+  flex: 0 0 var(--kaching-image);
+  width: var(--kaching-image);
+  height: var(--kaching-image);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.kaching-bundles__bar-image img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: 6px;
+}
+.kaching-bundles__bar-content {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.kaching-bundles__bar-first-line {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+}
+.kaching-bundles__bar-title {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--kaching-title);
+}
+.kaching-bundles__bar-subtitle {
+  font-size: 14px;
+  color: var(--kaching-subtitle);
+}
+.kaching-bundles__bar-label {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: var(--kaching-label-bg);
+  color: var(--kaching-label);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+.kaching-bundles__bar-pricing {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  text-align: right;
+}
+.kaching-bundles__bar-price {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--kaching-price);
+}
+.kaching-bundles__bar-full-price {
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--kaching-full-price);
+  text-decoration: line-through;
+}
+.kaching-bundles__bar-variants {
+  padding: 0;
+  cursor: default;
+}
+.kaching-bundles__bar-variants-option-name {
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--kaching-subtitle);
+  margin: 3px 0;
+}
+.kaching-bundles__bar-variant {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  height: 34px;
+  margin-top: 5px;
+}
+.kaching-bundles__bar-variant-number {
+  font-size: 12px;
+  line-height: 1.4;
+  margin-right: 2px;
+  color: #333;
+  min-width: 15px;
+}
+.kaching-bundles__bar-variant-select {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 149px;
+  height: 32px;
+  margin: 0 2px 2px 0;
+  padding: 7px 25px 7px 7px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 4px;
+  background: #fff
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath d='M0 0h10L5 6z' fill='%23000'/%3E%3C/svg%3E")
+    no-repeat right 10px center / 9px 5px;
+  font-family: inherit;
+  font-size: 14px;
+  color: #000;
+  cursor: pointer;
+}
+@media screen and (max-width: 749px) {
+  .kaching-bundles__bar-main {
+    gap: 12px;
+  }
+}
+/* Live widget wraps each select row in its own block, so the name/row margins don't collapse. */
+.kaching-bundles__bar-variants-option {
+  display: flex;
+  flex-direction: column;
+}
+
+.kaching-bundles__block-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  text-align: center;
+  color: var(--kaching-title);
+}
+.kaching-bundles__block-title::before,
+.kaching-bundles__block-title::after {
+  content: "";
+  flex: 1 1 auto;
+  height: 2px;
+  background: var(--kaching-border);
+}
+.kaching-bundles__bar-badge {
+  position: absolute;
+  top: -10px;
+  right: 12px;
+  z-index: 1;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--kaching-badge-bg);
+  color: var(--kaching-badge);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.6;
+  letter-spacing: 0.02em;
+}
+.kaching-bundles__bar-variants[hidden],
+.kaching-bundles__bar-label[hidden],
+.kaching-bundles__bar-full-price[hidden] {
+  display: none;
+}
+
+/* Truemed HSA/FSA line */
+.pdp-truemed {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  color: #3a3a3a;
+}
+.pdp-truemed__eligible {
+  font-weight: 700;
+  color: #222;
+}
+.pdp-truemed__icon {
+  width: 12px;
+  height: 12px;
+}
+.pdp-truemed__link {
+  font-weight: 700;
+  color: #222;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* Video slider block (ss_product_videos look) */
+.product-video-slider__heading {
+  text-align: left;
+}
+.product-video-slider__heading * {
+  margin: 0;
+  font-size: 16px;
+  line-height: 150%;
+}
+.product-video-slider__wrapper {
+  display: grid;
+}
+.pdp-video-slider {
+  margin-top: 20px;
+  min-width: 0;
+  overflow: hidden;
+}
+.pdp-video-slider .swiper-wrapper {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  gap: 8px;
+}
+.pdp-video-slider .swiper-wrapper::-webkit-scrollbar {
+  display: none;
+}
+.pdp-video-slider .swiper-slide {
+  position: relative;
+  flex: 0 0 auto;
+  width: calc(100% / 3.5 - 8px);
+  scroll-snap-align: start;
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+}
+.product-video-slider__video {
+  aspect-ratio: var(--video-ratio, 9.6/16);
+  overflow: hidden;
+}
+.product-video-slider__video video,
+.product-video-slider__video img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.product-video-slider__icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.3);
+  transition: opacity 0.25s ease;
+  pointer-events: none;
+}
+.product-video-slider__icon svg {
+  width: 100%;
+  height: 100%;
+}
+.product-video-slider__icon svg path {
+  fill: #fff;
+}
+.product-video-slider__icon.active {
+  opacity: 0;
+}
+.product-video-slider__scrollbar {
+  position: relative;
+  display: flex;
+  height: 4px;
+  margin-top: 20px;
+  overflow: hidden;
+  border-radius: 2px;
+  background-color: #f3f3f3;
+}
+.product-video-slider__scrollbar .swiper-scrollbar-drag {
+  height: 100%;
+  border-radius: 2px;
+  background-color: #000;
+}
+@media screen and (min-width: 1024px) {
+  .product-video-slider__heading {
+    text-align: center;
+  }
+}
+@media screen and (max-width: 749px) {
+  .pdp-video-slider .swiper-slide {
+    width: calc(100% / 2.3 - 8px);
+  }
+}
+
+/* product media: no zoom on this store */
+.product__media-list.slider {
+  scrollbar-width: none;
+}
+.product__media-list.slider::-webkit-scrollbar {
+  display: none;
+}
+
+/* Judge.me preview badge */
+.product-jdgm-badge__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: inherit;
+  text-decoration: none;
+}
+.jdgm-preview-badge.jdgm--done-setup .jdgm-prev-badge__text {
+  visibility: visible;
+}
+.product-icon-with-text__symbol {
+  font-size: var(--desktop-icon-size, 4.8rem);
+  line-height: 1;
+}
+@media screen and (max-width: 749px) {
+  .product-icon-with-text__symbol {
+    font-size: var(--mobile-icon-size, 4rem);
+  }
+}
+
+.sizing-chart__image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-top: 1.5rem;
+}
+
+/* variant pills: unavailable combinations */
+.product-form__input input[type="radio"].disabled + label {
+  opacity: 0.5;
+  text-decoration: line-through;
+}
+.product-form__input input[type="radio"]:not(.disabled) + label .visually-hidden {
+  display: none;
+}

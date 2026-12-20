@@ -1,0 +1,335 @@
+{%- assign sid = section.id -%}
+{%- style -%}
+  .section-{{ sid }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round }}px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-{{ sid }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+  #PresellHero-{{ sid }} .presell-hero__inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1.6rem;
+  }
+  #PresellHero-{{ sid }} .presell-hero__eyebrow {
+    margin: 0 0 -12px;
+    letter-spacing: 0.06rem;
+    text-transform: uppercase;
+    font-size: 1.3rem;
+  }
+  #PresellHero-{{ sid }} .presell-hero__heading {
+    margin: 0;
+  }
+  #PresellHero-{{ sid }} .presell-hero__subheading {
+    margin: 0;
+    max-width: 62rem;
+  }
+  #PresellHero-{{ sid }} .presell-hero__subheading,
+  #PresellHero-{{ sid }} .presell-hero__subheading p {
+    line-height: 1.4;
+  }
+  #PresellHero-{{ sid }} .presell-hero__note {
+    margin: -10px 0 0;
+    font-size: 1.2rem;
+    letter-spacing: 0.04rem;
+    text-transform: uppercase;
+  }
+  #PresellHero-{{ sid }} .presell-hero__checklist {
+    display: grid;
+    gap: 0px;
+    justify-items: start;
+    text-align: left;
+  }
+  #PresellHero-{{ sid }} .presell-hero__check-item {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+  }
+  #PresellHero-{{ sid }} .presell-hero__check-text {
+    font-size: {{ section.settings.check_text_size }}px;
+  }
+  #PresellHero-{{ sid }} .presell-hero__check-icon {
+    width: 2.4rem;
+    height: 2.4rem;
+    flex-shrink: 0;
+  }
+  #PresellHero-{{ sid }} .presell-hero__check-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+  #PresellHero-{{ sid }} .presell-hero__check-icon-symbol {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 26px;
+    line-height: 1;
+    color: rgb(var(--color-button));
+  }
+  #PresellHero-{{ sid }} .presell-hero__check-icon-symbol .material-symbols-outlined {
+    font-size: 26px !important;
+    line-height: 1;
+  }
+  #PresellHero-{{ sid }} .presell-hero__media {
+    width: 100%;
+    max-width: 600px;
+    position: relative;
+  }
+  #PresellHero-{{ sid }} .presell-hero__media img {
+    width: 100%;
+    height: auto;
+    border-radius: var(--media-radius, 0);
+    display: block;
+  }
+  {%- if section.settings.full_width_image %}
+    #PresellHero-{{ sid }} .presell-hero__media {
+      width: 100vw;
+      max-width: none;
+      margin-left: calc(50% - 50vw);
+      margin-right: calc(50% - 50vw);
+    }
+    #PresellHero-{{ sid }} .presell-hero__media img {
+      border-radius: 0;
+    }
+    #PresellHero-{{ sid }} .presell-hero__media::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 96px;
+      background: linear-gradient(to bottom, rgb(var(--color-background)), rgba(var(--color-background), 0));
+      pointer-events: none;
+      z-index: 1;
+    }
+  {%- endif %}
+  {%- if section.settings.overlap_next %}
+    #PresellHero-{{ sid }} .presell-hero__media {
+      margin-bottom: calc(-1 * 15vw);
+    }
+    #shopify-section-{{ sid }} {
+      position: relative;
+      z-index: 0;
+    }
+    #shopify-section-{{ sid }} ~ .shopify-section {
+      position: relative;
+      z-index: 1;
+    }
+    #shopify-section-{{ sid }} + .shopify-section [class*='-top-padding'],
+    #shopify-section-{{ sid }} + .shopify-section [class*='-top'],
+    #shopify-section-{{ sid }} + .shopify-section .section-divider {
+      background: transparent !important;
+    }
+    #shopify-section-{{ sid }} + .shopify-section .section-divider::before {
+      display: none;
+    }
+  {%- endif %}
+  @media screen and (min-width: 750px) {
+    #PresellHero-{{ sid }} .presell-hero__inner {
+      gap: 2rem;
+    }
+  }
+{%- endstyle -%}
+<div id="PresellHero-{{ sid }}" class="{{ section.settings.color_scheme }} gradient section-{{ sid }}-padding">
+  <div class="page-width">
+    <div class="presell-hero__inner">
+      {%- if section.settings.eyebrow != blank -%}
+        <p class="presell-hero__eyebrow">{{ section.settings.eyebrow }}</p>
+      {%- endif -%}
+      {%- if section.settings.heading != blank -%}
+        <h1 class="presell-hero__heading {{ section.settings.heading_size }}">{{ section.settings.heading }}</h1>
+      {%- endif -%}
+      {%- if section.settings.subheading != blank -%}
+        <div class="presell-hero__subheading rte">{{ section.settings.subheading }}</div>
+      {%- endif -%}
+      {%- if section.settings.button_label != blank -%}
+        <a href="{{ section.settings.button_link | default: '#offer' }}" class="button">{{ section.settings.button_label | escape }}</a>
+      {%- endif -%}
+      {%- if section.settings.note != blank -%}
+        <p class="presell-hero__note">{{ section.settings.note }}</p>
+      {%- endif -%}
+      {%- if section.blocks.size > 0 -%}
+        <ul class="presell-hero__checklist list-unstyled" role="list">
+          {%- for block in section.blocks -%}
+            <li class="presell-hero__check-item" {{ block.shopify_attributes }}>
+              {%- if block.settings.image != blank -%}
+                <span class="presell-hero__check-icon" aria-hidden="true">
+                  {{ block.settings.image | image_url: width: 96 | image_tag: loading: 'lazy', alt: '' }}
+                </span>
+              {%- elsif block.settings.icon != blank -%}
+                <span class="presell-hero__check-icon-symbol" aria-hidden="true">
+                  <span class="material-icon material-symbols-outlined">{{ block.settings.icon }}</span>
+                </span>
+              {%- endif -%}
+              <span class="presell-hero__check-text">{{ block.settings.text }}</span>
+            </li>
+          {%- endfor -%}
+        </ul>
+      {%- endif -%}
+      <div class="presell-hero__media">
+        {%- if section.settings.image != blank -%}
+          {{ section.settings.image | image_url: width: 2200 | image_tag: loading: 'eager', fetchpriority: 'high', sizes: '100vw', widths: '375, 550, 750, 1100, 1500, 1800, 2200', alt: section.settings.image.alt }}
+        {%- else -%}
+          {{ 'lifestyle-1' | placeholder_svg_tag: 'placeholder-svg' }}
+        {%- endif -%}
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Presell hero",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "⭐⭐⭐⭐⭐ Trusted by 50,267 Deaf people"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "The Deaf-Backed Alarm Band Designed For Your Child To Wake Up On Their Own"
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "label": "Heading size",
+      "options": [
+        { "value": "h0", "label": "Extra large" },
+        { "value": "h1", "label": "Large" },
+        { "value": "h2", "label": "Medium" }
+      ],
+      "default": "h1"
+    },
+    {
+      "type": "richtext",
+      "id": "subheading",
+      "label": "Subheading",
+      "default": "<p>Built on <em>proven</em> touch-based waking and specifically designed for a lifetime of independent mornings.</p>"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button label",
+      "default": "➜ Give Them Independence"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button link",
+      "info": "Leave blank to scroll to the offer section (#offer)."
+    },
+    {
+      "type": "text",
+      "id": "note",
+      "label": "Note under the button",
+      "default": "LIMITED TIME OFFER • FALL SALE"
+    },
+    {
+      "type": "range",
+      "id": "check_text_size",
+      "label": "Checklist text size",
+      "min": 12,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image"
+    },
+    {
+      "type": "checkbox",
+      "id": "full_width_image",
+      "label": "Full-width image with top fade",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "overlap_next",
+      "label": "Let the image run under the next section",
+      "default": true
+    },
+    {
+      "type": "select",
+      "id": "color_scheme",
+      "label": "Color scheme",
+      "options": [
+        { "value": "color-background-1", "label": "Background 1" },
+        { "value": "color-background-2", "label": "Background 2" },
+        { "value": "color-inverse", "label": "Inverse" }
+      ],
+      "default": "color-background-1"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top padding",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 24
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom padding",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 24
+    }
+  ],
+  "blocks": [
+    {
+      "type": "check",
+      "name": "Checklist item",
+      "settings": [
+        {
+          "type": "text",
+          "id": "icon",
+          "label": "Icon (Material Symbols name)",
+          "default": "check_circle"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Icon image (replaces the symbol)"
+        },
+        {
+          "type": "text",
+          "id": "text",
+          "label": "Text",
+          "default": "Wakes them up on their own"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Presell hero",
+      "blocks": [
+        { "type": "check" },
+        { "type": "check" },
+        { "type": "check" }
+      ]
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,327 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "badge": {
+          "type": "judgeme_badge",
+          "settings": {
+            "rating": "4.58",
+            "count": 85,
+            "suffix": "reviews",
+            "anchor": "judgeme_product_reviews",
+            "margin_top": 0,
+            "margin_bottom": 0
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "alignment": "left",
+            "size_desktop": 36,
+            "size_mobile": 26,
+            "margin_top": 9,
+            "margin_bottom": 9
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "margin_top": 9,
+            "margin_bottom": 15
+          }
+        },
+        "installments": {
+          "type": "installments",
+          "settings": {
+            "margin_top": 0,
+            "margin_bottom": 9
+          }
+        },
+        "icon_text_1": {
+          "type": "icon_text",
+          "settings": {
+            "icon_1": "check_circle",
+            "text_1": "Simple click closure",
+            "icon_2": "check_circle",
+            "text_2": "Lightweight design",
+            "icon_3": "check_circle",
+            "text_3": "Comfortable all night",
+            "alignment": "left",
+            "text_color": "#121212",
+            "icon_color": "#121212",
+            "background": "",
+            "corner_radius": 0,
+            "padding": 0,
+            "text_size_desktop": 16,
+            "text_size_mobile": 14,
+            "margin_top": 15,
+            "margin_bottom": 15
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "button_label": "Add to cart",
+            "button_color": "#b46f31",
+            "button_text_color": "#ffffff",
+            "show_dynamic_checkout": false,
+            "margin_top": 15,
+            "margin_bottom": 9
+          }
+        },
+        "icon_text_2": {
+          "type": "icon_text",
+          "settings": {
+            "icon_1": "verified_user",
+            "text_1": "100 Nights Risk-Free Trial",
+            "alignment": "center",
+            "text_color": "#13294b",
+            "icon_color": "#13294b",
+            "background": "",
+            "corner_radius": 0,
+            "padding": 0,
+            "text_size_desktop": 16,
+            "text_size_mobile": 14,
+            "margin_top": 3,
+            "margin_bottom": 3
+          }
+        }
+      },
+      "block_order": [
+        "badge",
+        "title",
+        "price",
+        "installments",
+        "icon_text_1",
+        "buy_buttons",
+        "icon_text_2"
+      ],
+      "settings": {
+        "update_url": true,
+        "sticky": true,
+        "desktop_thumbnails": 5,
+        "mobile_thumbnails": 5,
+        "mobile_media_radius": 8,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 16
+      }
+    },
+    "related_products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "quick_add": true,
+        "padding_top_mobile": 28,
+        "padding_bottom_mobile": 18,
+        "padding_top": 36,
+        "padding_bottom": 24
+      }
+    },
+    "icon_bar": {
+      "type": "icon-bar",
+      "blocks": {
+        "item_1": {
+          "type": "item",
+          "settings": {
+            "icon": "mail",
+            "title": "",
+            "text": "<p>Send an email to support@risebands.com</p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_1"
+      ],
+      "settings": {
+        "heading": "Get in touch with our team",
+        "heading_size": "h2",
+        "columns_desktop": 4,
+        "background": "#ffffff",
+        "card_background": "#ffffff",
+        "text_color": "#2e2a39",
+        "padding_top_mobile": 28,
+        "padding_bottom_mobile": 36,
+        "padding_top": 36,
+        "padding_bottom": 48
+      }
+    },
+    "reviews": {
+      "type": "product-reviews",
+      "blocks": {
+        "review_1": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "02/26/2026",
+            "author": "Client vérifié",
+            "verified": "verified",
+            "title": "",
+            "body": "<p>It is a very great work alarm <br>Thank you for the letter</p>",
+            "note": ""
+          }
+        },
+        "review_2": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "11/06/2025",
+            "author": "Karl F Lechtenberg",
+            "verified": "verified",
+            "title": "",
+            "body": "<p>I like it . Not yet about alarm clock we will see.</p>",
+            "note": ""
+          }
+        },
+        "review_3": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "10/03/2026",
+            "author": "Bryan",
+            "verified": "shop",
+            "title": "",
+            "body": "<p>Good secured and perfect condition</p>",
+            "note": "Review written in Shop App"
+          }
+        },
+        "review_4": {
+          "type": "review",
+          "settings": {
+            "rating": 1,
+            "date": "09/29/2026",
+            "author": "ashley",
+            "verified": "shop",
+            "title": "",
+            "body": "<p>Doesn’t work l like at all i charged it I set it and it also doesn’t go off at the time requested</p>",
+            "note": "Review written in Shop App"
+          }
+        },
+        "review_5": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "09/18/2026",
+            "author": "Anonymous",
+            "verified": "verified",
+            "title": "",
+            "body": "<p>Safe and no effective</p>",
+            "note": ""
+          }
+        },
+        "review_6": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "09/17/2026",
+            "author": "Abe",
+            "verified": "shop",
+            "title": "",
+            "body": "<p>Quickly delivered</p>",
+            "note": "Review written in Shop App"
+          }
+        },
+        "review_7": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "09/09/2026",
+            "author": "Client vérifié",
+            "verified": "verified",
+            "title": "",
+            "body": "<p>Shipping came in on time</p>",
+            "note": ""
+          }
+        },
+        "review_8": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "07/26/2026",
+            "author": "Nidia",
+            "verified": "shop",
+            "title": "",
+            "body": "<p>Good news and good safety.</p>",
+            "note": "Review written in Shop App"
+          }
+        },
+        "review_9": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "07/11/2026",
+            "author": "Donald",
+            "verified": "shop",
+            "title": "",
+            "body": "<p>Thumb up</p>",
+            "note": "Review written in Shop App"
+          }
+        },
+        "review_10": {
+          "type": "review",
+          "settings": {
+            "rating": 2,
+            "date": "06/26/2026",
+            "author": "Natalie",
+            "verified": "shop",
+            "title": "",
+            "body": "<p>Which it was more brigther …</p>",
+            "note": "Review written in Shop App"
+          }
+        }
+      },
+      "block_order": [
+        "review_1",
+        "review_2",
+        "review_3",
+        "review_4",
+        "review_5",
+        "review_6",
+        "review_7",
+        "review_8",
+        "review_9",
+        "review_10"
+      ],
+      "settings": {
+        "title": "Customer Reviews",
+        "average": "4.58",
+        "count": 85,
+        "count_5": 71,
+        "count_4": 6,
+        "count_3": 0,
+        "count_2": 2,
+        "count_1": 6,
+        "show_sort": true,
+        "show_load_more": true,
+        "per_page": 10,
+        "anchor": "judgeme_product_reviews",
+        "padding_top": 0,
+        "padding_bottom": 36,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 26
+      }
+    },
+    "divider": {
+      "type": "section-divider",
+      "settings": {
+        "shape_color": "#13294b",
+        "background_color": "#ffffff",
+        "top_padding": 0,
+        "bottom_padding": 0,
+        "flip": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "related_products",
+    "icon_bar",
+    "reviews",
+    "divider"
+  ]
+}

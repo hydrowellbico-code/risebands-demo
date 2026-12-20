@@ -1,0 +1,44 @@
+/* Spacing the Judge.me "leex" script applies at runtime (not in its stylesheets), measured on
+   the live /pages/podc review cards at 1440px. */
+#page-podc .jdgm-rev__header {
+  margin: 0 0 10px;
+}
+#page-podc .jdgm-row-rating {
+  margin: 0 0 8px;
+}
+#page-podc .jdgm-rev__buyer-badge-wrapper {
+  margin: 0 0 0 5px;
+  line-height: 16px;
+}
+#page-podc .jdgm-rev__buyer-badge {
+  line-height: 12px;
+}
+#page-podc .jdgm-row-extra {
+  line-height: 16px;
+}
+#page-podc .jdgm-rev__pics {
+  margin: 16px 0 10px;
+}
+#page-podc .jdgm-rev__title {
+  margin: 0 0 8px;
+}
+#page-podc .jdgm-rev__body {
+  margin: 0 0 10px;
+}
+#page-podc .jdgm-rev__custom-form {
+  margin: 16px 0;
+}
+#page-podc .jdgm-rev__actions {
+  margin: 5px 0 0;
+}
+#page-podc .jdgm-rev__body p {
+  margin: 0 0 8px;
+}
+#page-podc .jdgm-rev__body p:last-child {
+  margin-bottom: 0;
+}
+/* the empty <p> after "..." puts "Read more" on its own line (base.css hides empty blocks) */
+#page-podc .jdgm-rev__body p:empty {
+  display: block;
+  margin: 0;
+}

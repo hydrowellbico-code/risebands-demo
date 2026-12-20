@@ -1,0 +1,99 @@
+/* Product page pieces rendered by apps / third-party scripts on the original. */
+
+/* Shop Pay Installments banner (shadow DOM of <shopify-payment-terms>) */
+.pdp-payment-terms {
+  display: block;
+  font-size: 1.4rem;
+  line-height: 1.5;
+  letter-spacing: 0;
+  color: rgb(var(--color-foreground));
+}
+.pdp-payment-terms b {
+  font-weight: 600;
+}
+.pdp-payment-terms__shop {
+  font-family: Inter, Arial, sans-serif;
+  font-weight: 700;
+  font-size: 1.5rem;
+  letter-spacing: -0.02em;
+  color: #5a31f4;
+}
+.pdp-payment-terms__info {
+  display: inline-block;
+  width: 1.4rem;
+  height: 1.4rem;
+  vertical-align: -0.25rem;
+}
+
+/* Truemed HSA/FSA line */
+.pdp-truemed {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  color: #3a3a3a;
+}
+.pdp-truemed__eligible {
+  font-weight: 700;
+  color: #222;
+}
+.pdp-truemed__icon {
+  width: 12px;
+  height: 12px;
+}
+.pdp-truemed__link {
+  font-weight: 700;
+  color: #222;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* ss_product_videos (Swiper on the original) */
+.pdp-video-slider {
+  overflow: hidden;
+}
+.pdp-video-slider .swiper-wrapper {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  gap: 8px;
+}
+.pdp-video-slider .swiper-wrapper::-webkit-scrollbar {
+  display: none;
+}
+.pdp-video-slider .swiper-slide {
+  flex: 0 0 auto;
+  width: calc(100% / 3.5 - 8px);
+  scroll-snap-align: start;
+  margin: 0 !important;
+}
+@media screen and (max-width: 749px) {
+  .pdp-video-slider .swiper-slide {
+    width: calc(100% / 2.3 - 8px);
+  }
+}
+[class*="video-scrollbar"] {
+  position: relative;
+  overflow: hidden;
+  border-radius: 2px;
+}
+[class*="video-scrollbar"] .swiper-scrollbar-drag {
+  height: 100%;
+  border-radius: 2px;
+}
+
+/* product media: no zoom on this store */
+.product__media-list.slider {
+  scrollbar-width: none;
+}
+.product__media-list.slider::-webkit-scrollbar {
+  display: none;
+}
+
+/* Judge.me preview badge, as shown once the Judge.me script has run */
+.jdgm-preview-badge.jdgm--done-setup .jdgm-prev-badge__text {
+  visibility: visible;
+}

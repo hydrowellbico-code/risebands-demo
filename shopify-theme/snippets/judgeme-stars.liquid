@@ -1,0 +1,59 @@
+{%- comment -%}
+  Static Judge.me preview badge (stars + "1628 reviews"), no app required.
+  Usage: {% render 'judgeme-stars', product: product %}
+         {% render 'judgeme-stars', product: product, rating: 4.72, count: 1628, text: '[count] reviews', class: '' %}
+  Values, in order of priority:
+    1. `rating` / `count` params (when given)
+    2. product metafields reviews.rating (type "Rating", Judge.me / Shopify standard) and reviews.rating_count
+    3. Theme settings > Reviews > default rating / count
+  Params: text — label template, [count] is replaced (default: the "reviews" translation); hide_text: true hides the label.
+{%- endcomment -%}
+{%- liquid
+  assign score = rating
+  assign total = count
+  if score == blank and product != blank and product.metafields.reviews.rating.value != blank
+    assign score = product.metafields.reviews.rating.value.rating
+  endif
+  if total == blank and product != blank and product.metafields.reviews.rating_count != blank
+    assign total = product.metafields.reviews.rating_count.value | default: product.metafields.reviews.rating_count
+  endif
+  if score == blank
+    assign score = settings.reviews_default_rating | default: 5
+  endif
+  if total == blank
+    assign total = settings.reviews_default_count | default: 0
+  endif
+  assign score = score | times: 1.0
+  assign total = total | plus: 0
+  assign full = score | floor
+  assign rest = score | minus: full
+  assign half_index = -1
+  if rest >= 0.25 and rest < 0.75
+    assign half_index = full
+  elsif rest >= 0.75
+    assign full = full | plus: 1
+  endif
+  assign score_label = score | round: 2
+  assign score_fixed = score | times: 100 | round | divided_by: 100.0
+  if text != blank
+    assign label = text | replace: '[count]', total
+  else
+    assign label = 'products.product.reviews_count' | t: count: total
+  endif
+-%}
+<div class="jdgm-widget jdgm-preview-badge {{ class }}" data-template="manual-installation">
+  <div class="jdgm-prev-badge" data-average-rating="{{ score_fixed }}" data-number-of-reviews="{{ total }}">
+    <span class="jdgm-prev-badge__stars" data-score="{{ score_fixed }}" tabindex="0" aria-label="{{ score_label }} stars" role="button">
+      {%- for i in (0..4) -%}
+        {%- if i < full -%}
+          <span class="jdgm-star jdgm--on"></span>
+        {%- elsif i == half_index -%}
+          <span class="jdgm-star jdgm--half"></span>
+        {%- else -%}
+          <span class="jdgm-star jdgm--off"></span>
+        {%- endif -%}
+      {%- endfor -%}
+    </span>
+    {% unless hide_text %}<span class="jdgm-prev-badge__text"> {{ label }} </span>{% endunless %}
+  </div>
+</div>

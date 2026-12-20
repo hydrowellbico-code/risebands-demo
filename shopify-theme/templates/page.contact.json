@@ -1,0 +1,23 @@
+{
+  "sections": {
+    "main": {
+      "type": "contact-form-main",
+      "settings": {
+        "heading": "Get in touch",
+        "heading_size": "h1",
+        "show_phone": true,
+        "button_label": "Send",
+        "success_message": "Thanks for contacting us. We'll get back to you as soon as possible.",
+        "custom_colors": false,
+        "background": "#ffffff",
+        "text_color": "#2e2a39",
+        "button_color": "#dd1d1d",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

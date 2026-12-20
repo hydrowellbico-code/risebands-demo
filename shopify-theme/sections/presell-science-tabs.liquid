@@ -1,0 +1,278 @@
+{%- assign sid = section.id -%}
+<script src="{{ 'section-pages.js' | asset_url }}" defer="defer"></script>
+{%- style -%}
+  .section-{{ sid }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round }}px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-{{ sid }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+  #PresellTabs-{{ sid }} .presell-tabs__header {
+    text-align: center;
+    margin-bottom: 16px;
+  }
+  #PresellTabs-{{ sid }} .presell-tabs__eyebrow {
+    margin: 0;
+    letter-spacing: 0.06rem;
+    text-transform: uppercase;
+    font-size: {{ section.settings.eyebrow_size }}px;
+  }
+  #PresellTabs-{{ sid }} .presell-tabs__header h2 {
+    margin: 0 0 12px;
+  }
+  #PresellTabs-{{ sid }} .presell-tabs__intro {
+    margin: 0 auto;
+    max-width: 62rem;
+  }
+  #PresellTabs-{{ sid }} .presell-tabs__intro,
+  #PresellTabs-{{ sid }} .presell-tabs__intro p {
+    line-height: 1.4;
+  }
+  #PresellTabs-{{ sid }} .presell-tabs__list {
+    display: flex;
+    justify-content: center;
+    gap: 0.8rem;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+  }
+  #PresellTabs-{{ sid }} .presell-tabs__tab {
+    appearance: none;
+    background: transparent;
+    border: 0.1rem solid rgba(var(--color-foreground), 0.3);
+    border-radius: 3rem;
+    color: rgb(var(--color-foreground));
+    cursor: pointer;
+    font-size: 1.3rem;
+    font-weight: 600;
+    letter-spacing: 0.04rem;
+    padding: 0.9rem 1.8rem;
+    text-transform: uppercase;
+  }
+  #PresellTabs-{{ sid }} .presell-tabs__tab[aria-selected='true'] {
+    background: rgb(var(--color-button));
+    border-color: rgb(var(--color-button));
+    color: rgb(var(--color-button-text));
+  }
+  #PresellTabs-{{ sid }} .presell-tabs__tab:focus-visible {
+    outline: 0.2rem solid rgb(var(--color-foreground));
+    outline-offset: 0.2rem;
+  }
+  #PresellTabs-{{ sid }} .presell-tabs__panel {
+    max-width: 72rem;
+    margin: 0 auto;
+    text-align: left;
+  }
+  #PresellTabs-{{ sid }} .presell-tabs__panel .rte,
+  #PresellTabs-{{ sid }} .presell-tabs__panel .rte p,
+  #PresellTabs-{{ sid }} .presell-tabs__panel .rte li {
+    line-height: 1.4;
+  }
+  #PresellTabs-{{ sid }} .presell-tabs__panel[hidden] {
+    display: none;
+  }
+  #PresellTabs-{{ sid }} .presell-tabs__panel-media {
+    margin-top: 1.6rem;
+    text-align: center;
+  }
+  #PresellTabs-{{ sid }} .presell-tabs__panel-media--above {
+    margin-top: 0;
+    margin-bottom: 1.6rem;
+  }
+  #PresellTabs-{{ sid }} .presell-tabs__panel-media img,
+  #PresellTabs-{{ sid }} .presell-tabs__panel-media video,
+  #PresellTabs-{{ sid }} .presell-tabs__panel-media svg {
+    width: {{ section.settings.media_width }}px;
+    max-width: 100%;
+    height: auto;
+  }
+{%- endstyle -%}
+<div id="PresellTabs-{{ sid }}" class="{{ section.settings.color_scheme }} gradient section-{{ sid }}-padding">
+  <div class="page-width">
+    <div class="presell-tabs__header">
+      {%- if section.settings.eyebrow != blank -%}
+        <p class="presell-tabs__eyebrow">{{ section.settings.eyebrow }}</p>
+      {%- endif -%}
+      {%- if section.settings.heading != blank -%}
+        <h2 class="h1">{{ section.settings.heading }}</h2>
+      {%- endif -%}
+      {%- if section.settings.intro != blank -%}
+        <div class="presell-tabs__intro rte">{{ section.settings.intro }}</div>
+      {%- endif -%}
+    </div>
+    <div class="presell-tabs" id="presell-tabs-{{ sid }}" data-rise-tabs>
+      <div class="presell-tabs__list" role="tablist" aria-label="{{ section.settings.heading | strip_html | escape }}">
+        {%- for block in section.blocks -%}
+          <button
+            type="button"
+            class="presell-tabs__tab"
+            role="tab"
+            id="tab-{{ sid }}-{{ forloop.index }}"
+            aria-controls="panel-{{ sid }}-{{ forloop.index }}"
+            aria-selected="{% if forloop.first %}true{% else %}false{% endif %}"
+            {% unless forloop.first %}tabindex="-1"{% endunless %}
+            {{ block.shopify_attributes }}
+          >
+            {{ block.settings.label }}
+          </button>
+        {%- endfor -%}
+      </div>
+      {%- for block in section.blocks -%}
+        <div
+          class="presell-tabs__panel"
+          role="tabpanel"
+          id="panel-{{ sid }}-{{ forloop.index }}"
+          aria-labelledby="tab-{{ sid }}-{{ forloop.index }}"
+          {% unless forloop.first %}hidden{% endunless %}
+        >
+          {%- capture media -%}
+            {%- if block.settings.video != blank -%}
+              {{ block.settings.video | video_tag: autoplay: true, loop: true, muted: true, playsinline: true, controls: false, image_size: '720x' }}
+            {%- elsif block.settings.image != blank -%}
+              {{ block.settings.image | image_url: width: 1440 | image_tag: loading: 'lazy', sizes: '(min-width: 750px) 720px, 100vw', widths: '360, 720, 1440', alt: '' }}
+            {%- endif -%}
+          {%- endcapture -%}
+          {%- if media != blank and block.settings.media_position == 'above' -%}
+            <div class="presell-tabs__panel-media presell-tabs__panel-media--above">{{ media }}</div>
+          {%- endif -%}
+          <div class="rte">{{ block.settings.content }}</div>
+          {%- if media != blank and block.settings.media_position == 'below' -%}
+            <div class="presell-tabs__panel-media">{{ media }}</div>
+          {%- endif -%}
+        </div>
+      {%- endfor -%}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Presell tabs",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "The Science"
+    },
+    {
+      "type": "range",
+      "id": "eyebrow_size",
+      "label": "Eyebrow size",
+      "min": 10,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "default": 18
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Waking up a deaf child, the job every alarm failed"
+    },
+    {
+      "type": "richtext",
+      "id": "intro",
+      "label": "Intro"
+    },
+    {
+      "type": "range",
+      "id": "media_width",
+      "label": "Tab image width",
+      "min": 80,
+      "max": 720,
+      "step": 20,
+      "unit": "px",
+      "default": 140
+    },
+    {
+      "type": "select",
+      "id": "color_scheme",
+      "label": "Color scheme",
+      "options": [
+        { "value": "color-background-1", "label": "Background 1" },
+        { "value": "color-background-2", "label": "Background 2" },
+        { "value": "color-inverse", "label": "Inverse" }
+      ],
+      "default": "color-background-1"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top padding",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom padding",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 16
+    }
+  ],
+  "blocks": [
+    {
+      "type": "tab",
+      "name": "Tab",
+      "limit": 6,
+      "settings": [
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Tab label",
+          "default": "Cause"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image or GIF"
+        },
+        {
+          "type": "video",
+          "id": "video",
+          "label": "Video (replaces the image)"
+        },
+        {
+          "type": "select",
+          "id": "media_position",
+          "label": "Media position",
+          "options": [
+            { "value": "above", "label": "Above the text" },
+            { "value": "below", "label": "Below the text" }
+          ],
+          "default": "above"
+        },
+        {
+          "type": "richtext",
+          "id": "content",
+          "label": "Content",
+          "default": "<p>Tab content</p>"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Presell tabs",
+      "blocks": [
+        { "type": "tab" },
+        { "type": "tab" },
+        { "type": "tab" }
+      ]
+    }
+  ]
+}
+{% endschema %}

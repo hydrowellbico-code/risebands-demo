@@ -1,0 +1,103 @@
+/* Home sections — inline <style data-shopify> blocks of index.html, keyed on simplified section ids. */
+
+/* Judge.me star font (inline in the original head) */
+@font-face{font-family:'JudgemeStar';src:url("data:application/x-font-woff;charset=utf-8;base64,d09GRgABAAAAAAScAA0AAAAABrAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABGRlRNAAAEgAAAABoAAAAcbyQ+3kdERUYAAARgAAAAHgAAACAAMwAGT1MvMgAAAZgAAABGAAAAVi+vS9xjbWFwAAAB8AAAAEAAAAFKwBMjvmdhc3AAAARYAAAACAAAAAj//wADZ2x5ZgAAAkAAAAEJAAABdH33LXtoZWFkAAABMAAAAC0AAAA2BroQKWhoZWEAAAFgAAAAHAAAACQD5QHQaG10eAAAAeAAAAAPAAAAFAYAAABsb2NhAAACMAAAAA4AAAAOAO4AeG1heHAAAAF8AAAAHAAAACAASgAvbmFtZQAAA0wAAADeAAABkorWfVZwb3N0AAAELAAAACkAAABEp3ubLXgBY2BkYADhPPP4OfH8Nl8ZuJkYQODS2fRrCPr/aSYGxq1ALgcDWBoAO60LkwAAAHgBY2BkYGDc+v80gx4TAwgASaAICmABAFB+Arl4AWNgZGBgYGPQYWBiAAIwyQgWc2AAAwAHVQB6eAFjYGRiYJzAwMrAwejDmMbAwOAOpb8ySDK0MDAwMbByMsCBAAMCBKS5pjA4PGB4wMR44P8BBj3GrQymQGFGkBwAjtgK/gAAeAFjYoAAEA1jAwAAZAAHAHgB3crBCcAwDEPRZydkih567CDdf4ZskmLwFBV8xBfCaC4BXkOUmx4sU0h2ngNb9V0vQCxaRKIAevT7fGWuBrEAAAAAAAAAAAA0AHgAugAAeAF9z79Kw1AUx/FzTm7un6QmJtwmQ5Bg1abgEGr/BAqlU6Gju+Cgg1MkQ/sA7Vj7BOnmO/gUvo2Lo14NqIO6/IazfD8HEODtmQCfoANwNsyp2/GJt3WKQrd1NLiYYWx2PBqOsmJMEOznPOTzfSCrhAtbbLdmeFLJV9eKd63WLrZcIcuaEVdssWCKM6pLCfTVOYbz/0pNSMSZKLIZpvh78sAUH6PlMrreTCabP9r+Z/puPZ2ur/RqpQHgh+MIegCnXeM4MRAPjYN//5tj4ZtTjkFqEdmeMShlEJ7tVAly2TAkx6R68Fl4E/aVvn8JqHFQ4JS1434gXKcuL31dDhzs3YbsEOAd/IU88gAAAHgBfY4xTgMxEEVfkk0AgRCioKFxQYd2ZRtpixxgRU2RfhU5q5VWseQ4JdfgAJyBlmNwAM7ABRhZQ0ORwp7nr+eZAa54YwYg9zm3ynPOeFRe8MCrciXOh/KSS76UV5L/iDmrLiS5AeU519wrL3jmSbkS5115yR2fyivJv9kx0ZMZ2RLZw27q87iNQi8EBo5FSPIMw3HqBboi5lKTGAGDp8FKXWP+t9TU01Lj5His1Ba6uM9dTEMwvrFmbf5GC/q2drW3ruXUhhsCiQOjznFlCzYhHUZp4xp76vsvQh89CQAAeAFjYGJABowM6IANLMrEyMTIzMjCXpyRWJBqZshWXJJYBKOMAFHFBucAAAAAAAAB//8AAngBY2BkYGDgA2IJBhBgAvKZGViBJAuYxwAABJsAOgAAeAFjYGBgZACCk535hiD60tn0azAaAEqpB6wAAA==") format("woff");font-weight:normal;font-style:normal}
+
+.jdgm-star { font-family: 'JudgemeStar' !important; display: inline !important; text-decoration: none !important; padding: 0 4px 0 0 !important; margin: 0 !important; font-weight: bold; opacity: 1; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; font-style: normal; }
+.jdgm-star:last-of-type { padding: 0 !important; }
+.jdgm-star.jdgm--on:before { content: "\e000"; }
+.jdgm-star.jdgm--off:before { content: "\e001"; }
+.jdgm-star.jdgm--half:before { content: "\e002"; }
+.jdgm-preview-badge .jdgm-star.jdgm-star { color: #13294B; }
+.jdgm-prev-badge { display: block !important; }
+.jdgm-prev-badge__stars { cursor: pointer; }
+.jdgm-prev-badge__text { visibility: visible; margin-left: 0.2rem; }
+
+/* cfca4268… (desktop banner) + slideshow_ezjnXn (mobile banner) */
+@media screen and (max-width: 749px) {
+  .home-slideshow .slideshow::before,
+  .home-slideshow .slideshow .media::before,
+  .home-slideshow .slideshow:not(.banner--mobile-bottom) .banner__content::before {
+    padding-bottom: 133.33333333333334%;
+    content: '';
+    display: block;
+  }
+}
+@media screen and (min-width: 750px) {
+  .home-slideshow .slideshow::before,
+  .home-slideshow .slideshow .media::before {
+    padding-bottom: 37.01527614571092%;
+    content: '';
+    display: block;
+  }
+}
+.home-slideshow .banner__media::after { opacity: 0.0; }
+.home-slide-scheme.color-custom {
+  --color-background: 255, 255, 255;
+  --gradient-background: #ffffff;
+  --color-foreground: 46, 42, 57;
+  --color-button: 221, 29, 29;
+  --color-button-text: 255, 255, 255;
+  --color-base-outline-button-labels: 221, 29, 29;
+}
+@media (max-width: 749px) { .home-slideshow--mobile .banner__buttons { margin-top: 350px !important; margin-right: 30px !important; } }
+
+/* rich_text_XMrtJw */
+.home-rich-text-padding { padding-top: 30px; padding-bottom: 21px; }
+@media screen and (min-width: 750px) { .home-rich-text-padding { padding-top: 40px; padding-bottom: 28px; } }
+.home-rich-text-scheme.color-custom {
+  --color-background: 255, 255, 255;
+  --gradient-background: #ffffff;
+  --color-foreground: 46, 42, 57;
+  --color-button: 221, 29, 29;
+  --color-button-text: 255, 255, 255;
+  --color-base-outline-button-labels: 221, 29, 29;
+}
+
+/* featured_product_yxJUB3 */
+.home-featured-product-padding { padding-top: 0px; padding-bottom: 20px; }
+@media screen and (min-width: 750px) { .home-featured-product-padding { padding-top: 24px; padding-bottom: 92px; } }
+#MediaGallery-home-featured-product {
+  --desktop-thumbnails: 5;
+  --desktop-vertical-thumbnails-width: 16%;
+  --mobile-thumbnails: 5;
+  --mobile-vertical-thumbnails-width: 22%;
+}
+@media screen and (max-width: 749px) {
+  #MediaGallery-home-featured-product {
+    --media-radius: 8px;
+    --grid-mobile-horizontal-spacing: 0px;
+    --mobile-scroll-padding: calc(0% + 0px);
+    --slide-container-percentage-width: 100%;
+    --slide-inner-percentage-width: 100%;
+  }
+}
+.home-featured-product .product__title-home h1 { font-size: 3.6rem; }
+@media screen and (max-width: 749px) { .home-featured-product .product__title-home h1 { font-size: 2.5846153846153848rem; } }
+#ProductSubmitButton-home-featured-product { --icon-scale: 1.2em; --icon-spacing: 10px; --color-button: 180, 111, 49; --color-button-text: 255, 255, 255; }
+
+/* featured_collection_WQAGtQ */
+.home-featured-collection-padding { padding-top: 27px; padding-bottom: 27px; }
+@media screen and (min-width: 750px) { .home-featured-collection-padding { padding-top: 36px; padding-bottom: 36px; } }
+.home-featured-collection-padding .color-swatches-container { --swatch-size: 2.4rem; }
+@media screen and (min-width: 750px) { .home-featured-collection-padding .color-swatches-container { --swatch-size: 3.6rem; } }
+
+/* contact_form_WHP8G7 */
+.home-contact-padding { padding-top: 27px; padding-bottom: 57px; }
+@media screen and (min-width: 750px) { .home-contact-padding { padding-top: 36px; padding-bottom: 76px; } }
+#ContactForm-home .contact-from__errors-container,
+#ContactForm-home .contact__field-error { --color-foreground: 255, 0, 0; color: rgb(var(--color-foreground)); }
+#ContactForm-home .contact-from__success-container { --color-foreground: 40, 193, 0; color: rgb(var(--color-foreground)); }
+.home-contact-scheme.color-custom {
+  --color-background: 255, 255, 255;
+  --gradient-background: #ffffff;
+  --color-foreground: 19, 41, 75;
+  --color-button: 180, 111, 49;
+  --color-button-text: 255, 255, 255;
+}
+
+/* section_divider_QKetNK */
+.home-section-divider { transform: scaleX(1) scaleY(1); }
+.home-divider-top-padding, .home-divider-bottom-padding { height: 0px; }
+.home-divider-shape.color-custom { --color-background: 19, 41, 75; }
+.home-divider-bg.color-custom { --color-background: 255, 255, 255; }

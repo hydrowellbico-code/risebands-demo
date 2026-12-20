@@ -1,0 +1,684 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "badge": {
+          "type": "judgeme_badge",
+          "settings": {
+            "rating": "4.85",
+            "count": 33,
+            "suffix": "reviews",
+            "anchor": "judgeme_product_reviews",
+            "margin_top": 0,
+            "margin_bottom": 0
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "alignment": "left",
+            "size_desktop": 36,
+            "size_mobile": 26,
+            "margin_top": 9,
+            "margin_bottom": 9
+          }
+        },
+        "icon_text_1": {
+          "type": "icon_text",
+          "settings": {
+            "icon_1": "home",
+            "text_1": "Whole home coverage",
+            "icon_2": "light_mode",
+            "text_2": "Impossible to miss",
+            "icon_3": "open_with",
+            "text_3": "Place it anywhere",
+            "alignment": "left",
+            "text_color": "#121212",
+            "icon_color": "#121212",
+            "background": "",
+            "corner_radius": 0,
+            "padding": 0,
+            "text_size_desktop": 16,
+            "text_size_mobile": 14,
+            "margin_top": 3,
+            "margin_bottom": 3
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "hidden_options": "Pack Size",
+            "hide_picker": false,
+            "show_selected_value": true,
+            "margin_top": 15,
+            "margin_bottom": 15
+          }
+        },
+        "quantity_breaks": {
+          "type": "quantity_breaks",
+          "settings": {
+            "heading": "",
+            "option_name": "Pack Size",
+            "per_item_variants": false,
+            "per_item_single": true,
+            "hide_variant_picker": false,
+            "no_decimals": true,
+            "corner_radius": 8,
+            "spacing": 10,
+            "image_size": 73,
+            "margin_top": 0,
+            "margin_bottom": 0
+          }
+        },
+        "qb_1": {
+          "type": "quantity_break",
+          "settings": {
+            "title": "Single",
+            "subtitle": "",
+            "label": "SAVE {saved_total}",
+            "badge": "",
+            "quantity": 1,
+            "option_value": "Single",
+            "discount_type": "none",
+            "discount_value": 0,
+            "preselected": false
+          }
+        },
+        "qb_2": {
+          "type": "quantity_break",
+          "settings": {
+            "title": "Double",
+            "subtitle": "",
+            "label": "SAVE {saved_total}",
+            "badge": "",
+            "quantity": 1,
+            "option_value": "Double",
+            "discount_type": "none",
+            "discount_value": 0,
+            "preselected": true
+          }
+        },
+        "qb_3": {
+          "type": "quantity_break",
+          "settings": {
+            "title": "3-Pack",
+            "subtitle": "",
+            "label": "SAVE {saved_total}",
+            "badge": "",
+            "quantity": 1,
+            "option_value": "3-Pack",
+            "discount_type": "none",
+            "discount_value": 0,
+            "preselected": false
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "button_label": "Add to cart",
+            "button_color": "#b46f31",
+            "button_text_color": "#ffffff",
+            "show_dynamic_checkout": false,
+            "margin_top": 0,
+            "margin_bottom": 9
+          }
+        },
+        "icon_text_2": {
+          "type": "icon_text",
+          "settings": {
+            "icon_1": "verified_user",
+            "text_1": "100 Nights Risk-Free Trial",
+            "alignment": "center",
+            "text_color": "#13294b",
+            "icon_color": "#13294b",
+            "background": "#f1f1f1",
+            "corner_radius": 5,
+            "padding": 9,
+            "text_size_desktop": 16,
+            "text_size_mobile": 14,
+            "margin_top": 3,
+            "margin_bottom": 9
+          }
+        },
+        "collapsible_tab_1": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Why Rise Doorbell?",
+            "icon": "",
+            "content": "<p><strong>Problem 1: You Miss the Door and Have No Idea</strong><br>Standard doorbells rely entirely on sound. If you can't hear it, you simply never know someone was there. Missed deliveries, missed friends, missed appointments. Every deaf and hard of hearing person knows this frustration.</p><p><strong>Problem 2: Your Family Becomes Your Ears</strong><br>Without a visual alert system, hearing family members end up being the ones who relay the doorbell to you. It creates an unfair dynamic and makes you feel dependent. That shouldn't be anyone's reality.</p><p><strong>Problem 3: There Is No Good Way to Get Someone's Attention</strong><br>Walking up behind a deaf person who is focused is uncomfortable for everyone. Startling someone in their own home should never be the solution.</p><p><strong>The Solution: Rise Doorbell</strong><br>One press of the button. Every receiver in your home instantly lights up with a bright rainbow flashing cycle — visible even in bright daylight. No sound. No missed visitors. No more depending on others. Just a clear, unmistakable visual alert in every room that matters.</p><ul><li>Connects up to 3 lights</li><li>Up to 300 feet wireless range</li><li>No installation needed</li></ul>",
+            "open": false,
+            "margin_top": 6,
+            "margin_bottom": 0
+          }
+        },
+        "collapsible_tab_2": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Who is Rise Doorbell perfect for?",
+            "icon": "",
+            "content": "<p><strong>For deaf and hard of hearing individuals</strong><br>Rise Doorbell was built specifically for you. Place receivers in every room you spend time in and never miss a visitor again — completely independently, without relying on anyone else.</p><p><strong>For families with a deaf member</strong><br>Stop being the middleman between the door and your loved one. Rise Doorbell handles it automatically. Whether it's a deaf child studying in their room or a grandparent upstairs, everyone gets the alert at once.</p><p><strong>For anyone who wants privacy without missing visitors</strong><br>Headphones on. Deep in work. Watching TV. It doesn't matter. The bright flashing alert is impossible to miss no matter what you're doing or which room you're in.</p>",
+            "open": false,
+            "margin_top": 0,
+            "margin_bottom": 0
+          }
+        },
+        "collapsible_tab_3": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How it works",
+            "icon": "",
+            "content": "<p>It's simple.</p><p>Stick the button by your front door. Place the receivers in the rooms you use most. That's it.</p><p>When someone rings the bell, every receiver flashes bright rainbow colors instantly. It works through walls. It reaches up to 300 feet. You will see it no matter which room you are in.</p><p>No wiring. No tools. Just AA batteries and you are ready in minutes.</p><p>One button connects up to 3 receivers — so every room that matters is covered.</p>",
+            "open": false,
+            "margin_top": 0,
+            "margin_bottom": 0
+          }
+        },
+        "icon_with_text_1": {
+          "type": "icon_with_text",
+          "settings": {
+            "heading_1": "1-Year Warranty",
+            "icon_1": "workspace_premium",
+            "heading_2": "Made for HoH Homes",
+            "icon_2": "star",
+            "heading_3": "Worldwide Shipping",
+            "icon_3": "local_shipping",
+            "icon_size_desktop": 48,
+            "icon_size_mobile": 40,
+            "text_size_desktop": 18,
+            "text_size_mobile": 14,
+            "margin_top": 24,
+            "margin_bottom": 9
+          }
+        }
+      },
+      "block_order": [
+        "badge",
+        "title",
+        "icon_text_1",
+        "variant_picker",
+        "quantity_breaks",
+        "qb_1",
+        "qb_2",
+        "qb_3",
+        "buy_buttons",
+        "icon_text_2",
+        "collapsible_tab_1",
+        "collapsible_tab_2",
+        "collapsible_tab_3",
+        "icon_with_text_1"
+      ],
+      "settings": {
+        "update_url": true,
+        "sticky": true,
+        "desktop_thumbnails": 5,
+        "mobile_thumbnails": 5,
+        "mobile_media_radius": 8,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 16
+      }
+    },
+    "image_with_text": {
+      "type": "image-with-text",
+      "settings": {
+        "image_ratio": "adapt",
+        "media_width": 50,
+        "layout": "image_first",
+        "mobile_layout": "normal",
+        "desktop_media_alignment": "top",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "color-background-1",
+        "color_scheme": "color-background-1",
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 16,
+        "padding_top": 20,
+        "padding_bottom": 8
+      },
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Impossible to Miss and Completely Silent to Everyone Else.",
+            "heading_size": "h2",
+            "highlight_color": "#6d388b",
+            "margin_top": 15,
+            "margin_bottom": 3
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Rise Doorbell flashes a bright rainbow cycle the moment someone rings your bell. Visible in any room, even in full daylight.</p><p>No more missed deliveries. No more asking family to listen for the door. No more wondering if someone came by.</p><p><strong>One press. Every room. Every time. Without depending on anyone.</strong></p>",
+            "text_size": 14,
+            "margin_top": 15,
+            "margin_bottom": 15
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text"
+      ]
+    },
+    "image_with_text_2": {
+      "type": "image-with-text",
+      "settings": {
+        "image_ratio": "adapt",
+        "media_width": 50,
+        "layout": "image_first",
+        "mobile_layout": "normal",
+        "desktop_media_alignment": "top",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "color-background-1",
+        "color_scheme": "color-background-1",
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 16,
+        "padding_top": 36,
+        "padding_bottom": 0
+      },
+      "blocks": {
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Rise Doorbell delivers whole-home visual coverage from a single button press. Unlike video doorbells, it works without wifi or a phone. Unlike strobe doorbells, it doesn't just cover one room. Every receiver flashes at once.</p>",
+            "text_size": 14,
+            "margin_top": 15,
+            "margin_bottom": 15
+          }
+        }
+      },
+      "block_order": [
+        "text"
+      ]
+    },
+    "facebook_testimonials": {
+      "type": "facebook-testimonials",
+      "blocks": {
+        "post_1": {
+          "type": "post",
+          "settings": {
+            "author": "Client vérifié",
+            "verified": true,
+            "time": "4h ago",
+            "text": "<p>I was skeptical at first but this thing is incredible. I put one in my bedroom and one in the kitchen and I have not missed a single delivery since. Wish I found this sooner.</p>",
+            "reactions": "324",
+            "comments": "21 Comments"
+          }
+        },
+        "post_2": {
+          "type": "post",
+          "settings": {
+            "author": "Client vérifié",
+            "verified": true,
+            "time": "3 days ago",
+            "text": "<p>My wife is deaf and we used to have a whole system just to let her know someone was at the door. Now she knows before I do. Simple as that.</p>",
+            "reactions": "577",
+            "comments": "43 Comments"
+          }
+        },
+        "post_3": {
+          "type": "post",
+          "settings": {
+            "author": "Client vérifié",
+            "verified": true,
+            "time": "3 weeks ago",
+            "text": "<p>Finally something that actually works. I have tried everything over the years. This is the first doorbell that makes me feel like I am not missing out on anything in my own home.</p>",
+            "reactions": "1.4k",
+            "comments": "114 Comments"
+          }
+        }
+      },
+      "block_order": [
+        "post_1",
+        "post_2",
+        "post_3"
+      ],
+      "settings": {
+        "heading": "Facebook testimonials",
+        "heading_size": "h1",
+        "columns_desktop": 3,
+        "autoplay": true,
+        "autoplay_speed": 5,
+        "color_scheme": "color-background-1",
+        "post_background": "#ffffff",
+        "post_text": "#101010",
+        "border_color": "#dfdfdf",
+        "padding_top_mobile": 18,
+        "padding_bottom_mobile": 0,
+        "padding_top": 24,
+        "padding_bottom": 0
+      }
+    },
+    "image_with_text_3": {
+      "type": "image-with-text",
+      "settings": {
+        "image_ratio": "adapt",
+        "media_width": 50,
+        "layout": "image_first",
+        "mobile_layout": "reverse",
+        "desktop_media_alignment": "top",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "color-background-1",
+        "color_scheme": "color-background-1",
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 16,
+        "padding_top": 36,
+        "padding_bottom": 36
+      },
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "How it works",
+            "heading_size": "h1",
+            "highlight_color": "#6d388b",
+            "margin_top": 21,
+            "margin_bottom": 3
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Stick the button by your front door. Place the lights in the rooms you use most. When someone rings, every light flashes bright rainbow colors.</p>",
+            "text_size": 14,
+            "margin_top": 15,
+            "margin_bottom": 15
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text"
+      ]
+    },
+    "faq": {
+      "type": "collapsible-content",
+      "settings": {
+        "heading": "Frequently Asked Questions",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "highlight_color": "#6d388b",
+        "layout": "section",
+        "open_first": false,
+        "image_position": "right",
+        "background": "#f9f9f9",
+        "container_background": "#efefef",
+        "text_color": "#2e2a39",
+        "padding_top_mobile": 28,
+        "padding_bottom_mobile": 28,
+        "padding_top": 36,
+        "padding_bottom": 36
+      },
+      "blocks": {
+        "row_1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Will I actually notice the light?",
+            "icon": "",
+            "row_content": "<p>Yes. Rise Doorbell cycles through multiple colors so it is easy to notice in any room, any lighting condition. Whether it is bright or dark you will see it.</p>"
+          }
+        },
+        "row_2": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How is this different from a regular strobe doorbell?",
+            "icon": "",
+            "row_content": "<p>A regular strobe doorbell only covers one room. Rise Doorbell connects up to 3 lights at once. One press of the button and every room you have a light in will flash at the same time. </p>"
+          }
+        },
+        "row_3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Will it disturb others in the house?",
+            "icon": "",
+            "row_content": "<p>No. The light cycles through soft rainbow colors so it is pleasant to look at and not too bright. Everyone in the house can go about their day without being disturbed.</p>"
+          }
+        },
+        "row_4": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Does it work through walls and floors?",
+            "icon": "",
+            "row_content": "<p>Yes. Rise Doorbell works through walls and floors with a range of up to 300 feet.</p>"
+          }
+        },
+        "row_5": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Do I need to plug it in or wire anything?",
+            "icon": "",
+            "row_content": "<p>No. Both the button and the lights run on AA batteries. No wiring, no charging cables, no electrician needed. Just put the batteries in and go.</p>"
+          }
+        },
+        "row_6": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Any more questions?",
+            "icon": "",
+            "row_content": "<p>If you have any more questions, feel free to contact us through our contact form or our email info@risebands.com </p><p>Our team will be happy to assist you and provide answers as quickly as possible.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "row_1",
+        "row_2",
+        "row_3",
+        "row_4",
+        "row_5",
+        "row_6"
+      ]
+    },
+    "icon_bar": {
+      "type": "icon-bar",
+      "blocks": {
+        "item_1": {
+          "type": "item",
+          "settings": {
+            "icon": "mail",
+            "title": "",
+            "text": "<p>Send an email to info@risebands.com</p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_1"
+      ],
+      "settings": {
+        "heading": "Get in touch with our team",
+        "heading_size": "h2",
+        "columns_desktop": 4,
+        "background": "#ffffff",
+        "card_background": "#ffffff",
+        "text_color": "#2e2a39",
+        "padding_top_mobile": 28,
+        "padding_bottom_mobile": 36,
+        "padding_top": 36,
+        "padding_bottom": 48
+      }
+    },
+    "reviews": {
+      "type": "product-reviews",
+      "blocks": {
+        "review_1": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "03/14/2026",
+            "author": "Client vérifié",
+            "verified": "none",
+            "title": "",
+            "body": "<p>Finally something that actually works for me. I’m hard of hearing and always missed deliveries before. Now the lights flash in my living room and kitchen and I see it right away. Setup took like 3 minutes.</p>",
+            "note": ""
+          }
+        },
+        "review_2": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "02/26/2026",
+            "author": "Client vérifié",
+            "verified": "none",
+            "title": "",
+            "body": "<p>The lights are bright but not annoying which is perfect. I notice them right away.</p>",
+            "note": ""
+          }
+        },
+        "review_3": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "02/20/2026",
+            "author": "Client vérifié",
+            "verified": "none",
+            "title": "",
+            "body": "<p>Bought this for my mom and she absolutely loves it. She says the light is bright enough even during the day.</p>",
+            "note": ""
+          }
+        },
+        "review_4": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "10/25/2026",
+            "author": "Client vérifié",
+            "verified": "verified",
+            "title": "",
+            "body": "<p>wife loves it she is deaf and now she wont miss any deliveries when home alone</p>",
+            "note": ""
+          }
+        },
+        "review_5": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "07/17/2026",
+            "author": "Alexandria",
+            "verified": "shop",
+            "title": "",
+            "body": "<p>It is so fantastic and there is no miss visitors for me from now</p>",
+            "note": "Review written in Shop App"
+          }
+        },
+        "review_6": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "06/23/2026",
+            "author": "Client vérifié",
+            "verified": "shop",
+            "title": "",
+            "body": "<p>Love it awesome</p>",
+            "note": "Review written in Shop App"
+          }
+        },
+        "review_7": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "06/02/2026",
+            "author": "Client vérifié",
+            "verified": "verified",
+            "title": "",
+            "body": "<p>Am deaf man .it is good door bell 🔔👌🙌</p>",
+            "note": ""
+          }
+        },
+        "review_8": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "05/19/2026",
+            "author": "Anonymous",
+            "verified": "verified",
+            "title": "",
+            "body": "<p>Easy to install.</p>",
+            "note": ""
+          }
+        },
+        "review_9": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "05/01/2026",
+            "author": "Anonymous",
+            "verified": "verified",
+            "title": "",
+            "body": "<p>Love help for deaf easy doorbell and rise watch love it</p>",
+            "note": ""
+          }
+        },
+        "review_10": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "date": "04/26/2026",
+            "author": "Maria",
+            "verified": "shop",
+            "title": "",
+            "body": "<p>I like the rise doorbell design and lights that helps a lot.</p>",
+            "note": "Review written in Shop App"
+          }
+        }
+      },
+      "block_order": [
+        "review_1",
+        "review_2",
+        "review_3",
+        "review_4",
+        "review_5",
+        "review_6",
+        "review_7",
+        "review_8",
+        "review_9",
+        "review_10"
+      ],
+      "settings": {
+        "title": "Customer Reviews",
+        "average": "4.85",
+        "count": 33,
+        "count_5": 28,
+        "count_4": 5,
+        "count_3": 0,
+        "count_2": 0,
+        "count_1": 0,
+        "show_sort": true,
+        "show_load_more": true,
+        "per_page": 10,
+        "anchor": "judgeme_product_reviews",
+        "padding_top": 0,
+        "padding_bottom": 36,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 26
+      }
+    },
+    "divider": {
+      "type": "section-divider",
+      "settings": {
+        "shape_color": "#13294b",
+        "background_color": "#ffffff",
+        "top_padding": 0,
+        "bottom_padding": 0,
+        "flip": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text",
+    "image_with_text_2",
+    "facebook_testimonials",
+    "image_with_text_3",
+    "faq",
+    "icon_bar",
+    "reviews",
+    "divider"
+  ]
+}

@@ -1,0 +1,51 @@
+{%- comment -%}
+  Shrine PRO animated wave divider (navy waves flowing into the footer).
+  Usage: {% render 'section-divider', id: section.id, shape_color: '#13294b', background_color: '#ffffff' %}
+  Params (all optional):
+    id                unique suffix (default 'divider')
+    shape_color       wave colour (default settings.divider_wave_color, else #13294b)
+    background_color  colour above the waves (default: the Background 1 colour, like the original)
+    top_padding       px of background colour above the waves (default 0)
+    bottom_padding    px of wave colour below the waves (default 0)
+    flip              true → waves upside down
+    scale_y           vertical scale of the wave (default 1)
+{%- endcomment -%}
+{%- liquid
+  assign uid = id | default: 'divider'
+  assign shape = shape_color | default: settings.divider_wave_color | default: '#13294b'
+  assign bg_class = 'color-background-1'
+  if background_color != blank and background_color != 'rgba(0,0,0,0)'
+    assign bg_class = 'color-custom'
+  endif
+  assign pad_top = top_padding | default: 0
+  assign pad_bottom = bottom_padding | default: 0
+  assign sy = scale_y | default: 1
+  if flip
+    assign sy = sy | times: -1
+  endif
+  assign s = 'section-divider-' | append: uid
+-%}
+<style>
+  .{{ s }}-shape.color-custom { --color-background: {{ shape | color_extract: 'red' }}, {{ shape | color_extract: 'green' }}, {{ shape | color_extract: 'blue' }}; }
+  {%- if bg_class == 'color-custom' %}
+  .{{ s }}-bg.color-custom { --color-background: {{ background_color | color_extract: 'red' }}, {{ background_color | color_extract: 'green' }}, {{ background_color | color_extract: 'blue' }}; --gradient-background: {{ background_color }}; }
+  {%- endif %}
+  .{{ s }}-top { height: {{ pad_top }}px; }
+  .{{ s }}-bottom { height: {{ pad_bottom }}px; }
+  .{{ s }}-wave { transform: scaleX(1) scaleY({{ sy }}); }
+</style>
+<div class="{{ s }}-top {{ bg_class }} {{ s }}-bg always-display">&nbsp;</div>
+<div class="section-divider {{ s }}-wave {{ bg_class }} {{ s }}-bg always-display">
+  <div class="section-divider__svg color-custom {{ s }}-shape">
+    <svg class="waves-animated-1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 24 150 28" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+      <defs>
+        <path id="gentle-wave-{{ uid }}" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z"/>
+      </defs>
+      <g class="parallax1"><use href="#gentle-wave-{{ uid }}" xlink:href="#gentle-wave-{{ uid }}" x="50" y="3" fill="currentColor"/></g>
+      <g class="parallax2"><use href="#gentle-wave-{{ uid }}" xlink:href="#gentle-wave-{{ uid }}" x="50" y="0" fill="currentColor"/></g>
+      <g class="parallax3"><use href="#gentle-wave-{{ uid }}" xlink:href="#gentle-wave-{{ uid }}" x="50" y="9" fill="currentColor"/></g>
+      <g class="parallax4"><use href="#gentle-wave-{{ uid }}" xlink:href="#gentle-wave-{{ uid }}" x="50" y="6" fill="currentColor"/></g>
+    </svg>
+  </div>
+</div>
+<div class="{{ s }}-bottom color-custom {{ s }}-shape always-display">&nbsp;</div>

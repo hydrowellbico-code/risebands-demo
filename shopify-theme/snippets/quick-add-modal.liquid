@@ -1,0 +1,105 @@
+{%- comment -%}
+  Quick-add modal for multi-variant product cards ("Choose options").
+  Usage: {% render 'quick-add-modal', product: product, uid: 'section-id-product-id' %}
+  Opened by any element with data-quick-add-open="QuickAdd-<uid>" (theme.js moves it to <body>).
+{%- endcomment -%}
+{%- assign current = product.selected_or_first_available_variant -%}
+<quick-add-modal id="QuickAdd-{{ uid }}" class="quick-add-modal">
+  <div
+    role="dialog"
+    aria-label="{{ 'products.product.choose_product_options' | t: product_name: product.title | escape }}"
+    aria-modal="true"
+    class="quick-add-modal__content global-settings-popup"
+    tabindex="-1"
+  >
+    <button type="button" class="quick-add-modal__toggle" aria-label="{{ 'accessibility.close' | t }}" data-modal-close>
+      {% render 'icon', icon: 'close' %}
+    </button>
+    <div class="quick-add-modal__content-info">
+      <section class="page-width">
+        <div class="product product--medium grid grid--1-col grid--2-col-tablet product--left">
+          <div class="grid__item product__media-wrapper">
+            <div class="product-media-container media-type-image media-fit-contain global-media-settings gradient" style="--ratio: 1; --preview-ratio: 1;">
+              <div class="product__media media media--transparent">
+                {%- assign quick_image = current.featured_image | default: product.featured_image -%}
+                {%- if quick_image -%}
+                  <img
+                    src="{{ quick_image | image_url: width: 720 }}"
+                    alt="{{ quick_image.alt | default: product.title | escape }}"
+                    width="720"
+                    height="{{ 720 | divided_by: quick_image.aspect_ratio | round }}"
+                    loading="lazy"
+                    data-quick-image
+                  >
+                {%- endif -%}
+              </div>
+            </div>
+          </div>
+          <div class="product__info-wrapper grid__item">
+            <div class="product__info-container block-margins">
+              <div class="product__title">
+                <a href="{{ product.url }}" class="product__title">
+                  <h2 class="h1">{{ product.title | escape }}</h2>
+                </a>
+              </div>
+              <div class="no-js-hidden" role="status" data-quick-price>
+                {% render 'price', product: product, variant: current, class: 'price--large', show_badges: false %}
+              </div>
+              <form method="post" action="{{ routes.cart_add_url }}" accept-charset="UTF-8" class="form" data-product-form>
+                <input type="hidden" name="id" value="{{ current.id }}">
+                <input type="hidden" name="quantity" value="1">
+                {%- for option in product.options_with_values -%}
+                  <fieldset class="js product-form__input product-form__input--pill">
+                    <legend class="form__label">{{ option.name | escape }}</legend>
+                    {%- for value in option.values -%}
+                      {%- assign value_id = 'QuickAdd-' | append: uid | append: '-' | append: forloop.parentloop.index | append: '-' | append: forloop.index -%}
+                      <span>
+                        <input
+                          type="radio"
+                          id="{{ value_id }}"
+                          name="{{ uid }}-{{ option.name | handle }}"
+                          value="{{ value | escape }}"
+                          {% if option.selected_value == value %}checked{% endif %}
+                        >
+                        <label for="{{ value_id }}">{{ value | escape }}</label>
+                      </span>
+                    {%- endfor -%}
+                  </fieldset>
+                {%- endfor -%}
+                <div class="product-form__buttons" style="margin-top: 1.5rem;">
+                  <button
+                    type="submit"
+                    name="add"
+                    class="product-form__submit button button--full-width button--primary"
+                    {% unless current.available %}disabled{% endunless %}
+                  >
+                    <span>
+                      {%- if current.available -%}
+                        {{ 'products.product.add_to_cart' | t }}
+                      {%- else -%}
+                        {{ 'products.product.sold_out' | t }}
+                      {%- endif -%}
+                    </span>
+                    <div class="loading-overlay__spinner hidden">{% render 'icon', icon: 'spinner' %}</div>
+                  </button>
+                </div>
+                <p class="form__message" role="alert" hidden data-form-error></p>
+              </form>
+              <a href="{{ product.url }}" class="link product__view-details animate-arrow">
+                {{ 'products.product.view_full_details' | t }}
+                {% render 'icon', icon: 'arrow' %}
+              </a>
+              <script type="application/json" data-variants>
+                [
+                  {%- for v in product.variants -%}
+                    {"id": {{ v.id }}, "available": {{ v.available | json }}, "price": {{ v.price }}, "compare_at_price": {{ v.compare_at_price | default: 0 }}, "options": {{ v.options | json }}, "image": {% if v.featured_image %}{{ v.featured_image | image_url: width: 720 | json }}{% else %}null{% endif %}}{% unless forloop.last %},{% endunless %}
+                  {%- endfor -%}
+                ]
+              </script>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</quick-add-modal>

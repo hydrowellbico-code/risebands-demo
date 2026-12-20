@@ -1,0 +1,197 @@
+{
+  "sections": {
+    "hero_desktop": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_desktop": {
+          "type": "slide",
+          "settings": {
+            "position": "bottom-left"
+          }
+        }
+      },
+      "block_order": [
+        "slide_desktop"
+      ],
+      "settings": {
+        "visibility": "desktop",
+        "overlay_opacity": 0,
+        "button_color": "#dd1d1d",
+        "button_text_color": "#ffffff",
+        "mobile_button_offset_top": 350,
+        "mobile_button_offset_right": 30,
+        "accessibility_info": "Slideshow about our brand"
+      }
+    },
+    "hero_mobile": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_mobile": {
+          "type": "slide",
+          "settings": {
+            "button_label": "Shop Now",
+            "link": "/products/deaf-band",
+            "position": "bottom-left"
+          }
+        }
+      },
+      "block_order": [
+        "slide_mobile"
+      ],
+      "settings": {
+        "visibility": "mobile",
+        "overlay_opacity": 0,
+        "button_color": "#dd1d1d",
+        "button_text_color": "#ffffff",
+        "mobile_button_offset_top": 350,
+        "mobile_button_offset_right": 30,
+        "accessibility_info": "Slideshow about our brand"
+      }
+    },
+    "rich_text": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Wake up on your own. Every morning.",
+            "heading_size": "h1",
+            "margin_top": 15,
+            "margin_bottom": 15
+          }
+        }
+      },
+      "block_order": [
+        "heading"
+      ],
+      "settings": {
+        "desktop_alignment": "center",
+        "mobile_alignment": "center",
+        "background": "#ffffff",
+        "text_color": "#2e2a39",
+        "button_color": "#dd1d1d",
+        "padding_top": 40,
+        "padding_bottom": 28
+      }
+    },
+    "featured_product": {
+      "type": "featured-product",
+      "blocks": {
+        "rating": {
+          "type": "rating",
+          "settings": {
+            "rating": "4.72",
+            "count": "1628"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "margin_top": 9,
+            "margin_bottom": 6
+          }
+        },
+        "features": {
+          "type": "icon_text",
+          "settings": {
+            "layout": "vertical",
+            "alignment": "left",
+            "text_color": "#121212",
+            "icon_1": "alarm",
+            "text_1": "Wakes up every deaf sleeper",
+            "icon_2": "favorite",
+            "text_2": "Only you feel it",
+            "icon_3": "light_mode",
+            "text_3": "100% Guaranteed Reliabe Mornings",
+            "margin_top": 15,
+            "margin_bottom": 15
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "label": "Add to cart",
+            "margin_top": 12,
+            "margin_bottom": 9
+          }
+        },
+        "trial": {
+          "type": "icon_text",
+          "settings": {
+            "layout": "horizontal",
+            "alignment": "center",
+            "text_color": "#121212",
+            "icon_1": "verified_user",
+            "text_1": "100 Nights Risk-Free Trial",
+            "margin_top": 6,
+            "margin_bottom": 15
+          }
+        },
+        "view_details": {
+          "type": "view_details",
+          "settings": {
+            "label": "View full details"
+          }
+        }
+      },
+      "block_order": [
+        "rating",
+        "title",
+        "features",
+        "buy_buttons",
+        "trial",
+        "view_details"
+      ],
+      "settings": {
+        "product": "deaf-band",
+        "button_color": "#b46f31",
+        "title_size": 3.6,
+        "padding_top": 24,
+        "padding_bottom": 92,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 20
+      }
+    },
+    "featured_collection": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "Everything you need",
+        "heading_size": "h1",
+        "collection": "frontpage",
+        "exclude_handles": "shipping-insurance",
+        "products_to_show": 6,
+        "columns_desktop": 3,
+        "mobile_slider": false,
+        "quick_add": false,
+        "show_secondary_image": false,
+        "show_view_all": false,
+        "color_scheme": "background-1",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "contact_form": {
+      "type": "contact-form",
+      "settings": {
+        "heading": "Contact form",
+        "heading_size": "h1",
+        "show_phone": true,
+        "button_label": "Send",
+        "success_message": "Thanks for contacting us. We'll get back to you as soon as possible.",
+        "background": "#ffffff",
+        "text_color": "#13294b",
+        "button_color": "#b46f31",
+        "padding_top": 36,
+        "padding_bottom": 76
+      }
+    }
+  },
+  "order": [
+    "hero_desktop",
+    "hero_mobile",
+    "rich_text",
+    "featured_product",
+    "featured_collection",
+    "contact_form"
+  ]
+}

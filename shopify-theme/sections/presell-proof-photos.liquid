@@ -1,0 +1,234 @@
+{%- assign sid = section.id -%}
+<script src="{{ 'section-pages.js' | asset_url }}" defer="defer"></script>
+{%- style -%}
+  .section-{{ sid }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round }}px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-{{ sid }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+  #PresellPhotos-{{ sid }} .presell-testimonials__header {
+    text-align: center;
+    margin-bottom: 2.4rem;
+  }
+  #PresellPhotos-{{ sid }} .presell-testimonials__header h2 {
+    margin: 0 0 1rem;
+  }
+  #PresellPhotos-{{ sid }} .presell-testimonials__intro {
+    margin: 0 auto;
+    max-width: 62rem;
+  }
+  #PresellPhotos-{{ sid }} .presell-testimonials__list {
+    display: grid;
+    gap: 1.5rem;
+  }
+  #PresellPhotos-{{ sid }} .presell-testimonials__list--carousel {
+    display: flex;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    gap: 1.5rem;
+    padding-inline: 7%;
+    align-items: flex-start;
+    transition: height 0.3s ease;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    cursor: grab;
+  }
+  #PresellPhotos-{{ sid }} .presell-testimonials__list--carousel::-webkit-scrollbar {
+    display: none;
+  }
+  #PresellPhotos-{{ sid }} .presell-testimonials__list--carousel.is-dragging {
+    cursor: grabbing;
+    scroll-snap-type: none;
+    scroll-behavior: auto;
+    user-select: none;
+  }
+  #PresellPhotos-{{ sid }} .presell-testimonials__list--carousel .presell-testimonials__card {
+    flex: 0 0 86%;
+    scroll-snap-align: center;
+    scroll-snap-stop: always;
+  }
+  #PresellPhotos-{{ sid }} .presell-testimonials__card {
+    border: 0.1rem solid rgba(var(--color-foreground), 0.12);
+    border-radius: 0.8rem;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    background: rgb(var(--color-background));
+  }
+  #PresellPhotos-{{ sid }} .presell-testimonials__card-media img,
+  #PresellPhotos-{{ sid }} .presell-testimonials__card-media svg {
+    width: 100%;
+    height: auto;
+    border-radius: 0.6rem;
+    -webkit-user-drag: none;
+  }
+  #PresellPhotos-{{ sid }} .presell-testimonials__stars {
+    font-size: 1.5rem;
+    letter-spacing: 0.2rem;
+    line-height: 1;
+  }
+  #PresellPhotos-{{ sid }} .presell-testimonials__quote {
+    margin: 0;
+  }
+  #PresellPhotos-{{ sid }} .presell-testimonials__author {
+    margin: 0;
+    font-size: 1.3rem;
+    font-weight: 600;
+  }
+  @media screen and (min-width: 750px) {
+    #PresellPhotos-{{ sid }} .presell-testimonials__list {
+      grid-template-columns: repeat(3, 1fr);
+    }
+    #PresellPhotos-{{ sid }} .presell-testimonials__list--carousel {
+      padding-inline: 0;
+    }
+    #PresellPhotos-{{ sid }} .presell-testimonials__list--carousel .presell-testimonials__card {
+      flex-basis: calc((100% - 3rem) / 3);
+      scroll-snap-align: start;
+    }
+  }
+{%- endstyle -%}
+<div id="PresellPhotos-{{ sid }}" class="{{ section.settings.color_scheme }} gradient section-{{ sid }}-padding">
+  <div class="page-width">
+    {%- if section.settings.heading != blank or section.settings.intro != blank -%}
+      <div class="presell-testimonials__header">
+        {%- if section.settings.heading != blank -%}
+          <h2 class="h1">{{ section.settings.heading }}</h2>
+        {%- endif -%}
+        {%- if section.settings.intro != blank -%}
+          <div class="presell-testimonials__intro rte">{{ section.settings.intro }}</div>
+        {%- endif -%}
+      </div>
+    {%- endif -%}
+    <ul
+      id="presell-testimonials-{{ sid }}"
+      class="presell-testimonials__list list-unstyled{% if section.settings.carousel %} presell-testimonials__list--carousel{% endif %}"
+      role="list"
+      {% if section.settings.carousel %}data-rise-strip{% endif %}
+    >
+      {%- for block in section.blocks -%}
+        <li class="presell-testimonials__card" {{ block.shopify_attributes }}>
+          <div class="presell-testimonials__card-media">
+            {%- if block.settings.image != blank -%}
+              {{ block.settings.image | image_url: width: 800 | image_tag: loading: 'lazy', sizes: '(min-width: 750px) 400px, 82vw', widths: '400, 600, 800', alt: '' }}
+            {%- else -%}
+              {{ 'lifestyle-2' | placeholder_svg_tag: 'placeholder-svg' }}
+            {%- endif -%}
+          </div>
+          {%- if block.settings.stars != blank -%}
+            <div class="presell-testimonials__stars" aria-hidden="true">{{ block.settings.stars }}</div>
+          {%- endif -%}
+          <blockquote class="presell-testimonials__quote">{{ block.settings.quote }}</blockquote>
+          {%- if block.settings.author != blank -%}
+            <p class="presell-testimonials__author">{{ block.settings.author }}</p>
+          {%- endif -%}
+        </li>
+      {%- endfor -%}
+    </ul>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Presell photo reviews",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading"
+    },
+    {
+      "type": "richtext",
+      "id": "intro",
+      "label": "Intro"
+    },
+    {
+      "type": "checkbox",
+      "id": "carousel",
+      "label": "Swipe carousel",
+      "default": true
+    },
+    {
+      "type": "select",
+      "id": "color_scheme",
+      "label": "Color scheme",
+      "options": [
+        { "value": "color-background-1", "label": "Background 1" },
+        { "value": "color-background-2", "label": "Background 2" },
+        { "value": "color-inverse", "label": "Inverse" }
+      ],
+      "default": "color-background-2"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top padding",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 24
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom padding",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 32
+    }
+  ],
+  "blocks": [
+    {
+      "type": "testimonial",
+      "name": "Testimonial",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Photo"
+        },
+        {
+          "type": "text",
+          "id": "stars",
+          "label": "Stars",
+          "default": "★★★★★"
+        },
+        {
+          "type": "textarea",
+          "id": "quote",
+          "label": "Quote",
+          "default": "I have children who sleep through every alarm. This is the only alarm that has ever woken them."
+        },
+        {
+          "type": "text",
+          "id": "author",
+          "label": "Author"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Presell photo reviews",
+      "blocks": [
+        { "type": "testimonial" },
+        { "type": "testimonial" },
+        { "type": "testimonial" }
+      ]
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,195 @@
+{%- assign sid = section.id -%}
+{%- style -%}
+  .section-{{ sid }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round }}px;
+  }
+  @media screen and (min-width: 750px) {
+    .section-{{ sid }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+  #ContactForm-{{ sid }} .contact-from__errors-container,
+  #ContactForm-{{ sid }} .contact__field-error {
+    --color-foreground: 255, 0, 0;
+    color: rgb(var(--color-foreground));
+  }
+  #ContactForm-{{ sid }} .contact-from__success-container {
+    --color-foreground: 40, 193, 0;
+    color: rgb(var(--color-foreground));
+  }
+  .color-scheme-{{ sid }}.color-custom {
+    --color-background: {{ section.settings.background.red }}, {{ section.settings.background.green }}, {{ section.settings.background.blue }};
+    --gradient-background: {{ section.settings.background }};
+    --color-foreground: {{ section.settings.text_color.red }}, {{ section.settings.text_color.green }}, {{ section.settings.text_color.blue }};
+    --color-button: {{ section.settings.button_color.red }}, {{ section.settings.button_color.green }}, {{ section.settings.button_color.blue }};
+    --color-button-text: 255, 255, 255;
+  }
+{%- endstyle -%}
+<div class="color-scheme-{{ sid }}{% if section.settings.custom_colors %} color-custom{% endif %} color-background-1 gradient content-for-grouping animate-section animate--shown always-display">
+  <div class="contact page-width page-width--narrow section-{{ sid }}-padding display-block" id="ContactForm-{{ sid }}">
+    {%- if section.settings.heading != blank -%}
+      <h2
+        class="title title-wrapper--no-top-margin heading heading-{{ sid }} center {{ section.settings.heading_size }} title-with-highlight-1--color title-with-highlight-2--italic"
+        style="--hightlight-1--color: #6D388B; --hightlight-1--underline-thickness: 2px; --hightlight-2--underline-thickness: 2px;"
+      >
+        {{ section.settings.heading }}
+      </h2>
+    {%- endif -%}
+    {%- if section.settings.text != blank -%}
+      <div class="rte center contact__text">{{ section.settings.text }}</div>
+    {%- endif -%}
+    {%- assign form_id = 'ContactForm-form-' | append: sid -%}
+    {%- form 'contact', id: form_id, class: 'isolate' -%}
+      {%- if form.posted_successfully? -%}
+        <div class="contact-from__success-container">
+          <h2 class="form-status form-status-list form__message" tabindex="-1" autofocus>
+            <svg aria-hidden="true" focusable="false" class="icon icon-success" viewBox="0 0 13 13"><path d="M6.5 12.35C9.73087 12.35 12.35 9.73086 12.35 6.5C12.35 3.26913 9.73087 0.65 6.5 0.65C3.26913 0.65 0.65 3.26913 0.65 6.5C0.65 9.73086 3.26913 12.35 6.5 12.35Z" fill="#428445" stroke="white" stroke-width="0.7"/><path d="M5.53271 8.66357L9.25213 4.68197" stroke="white"/><path d="M4.10645 6.7688L6.13766 8.62553" stroke="white"/></svg>
+            {{ section.settings.success_message }}
+          </h2>
+        </div>
+      {%- elsif form.errors -%}
+        <div class="contact-from__errors-container">
+          <h2 class="form__message" role="alert">
+            <svg aria-hidden="true" focusable="false" class="icon icon-error" viewBox="0 0 13 13"><circle cx="6.5" cy="6.50049" r="5.5" stroke="white" stroke-width="2"/><circle cx="6.5" cy="6.5" r="5.5" fill="#EB001B" stroke="#EB001B" stroke-width="0.7"/><path d="M5.87413 3.52832L5.97439 7.57216H7.02713L7.12739 3.52832H5.87413ZM6.50076 9.66091C6.88091 9.66091 7.18169 9.37267 7.18169 9.00504C7.18169 8.63742 6.88091 8.34917 6.50076 8.34917C6.12061 8.34917 5.81982 8.63742 5.81982 9.00504C5.81982 9.37267 6.12061 9.66091 6.50076 9.66091Z" fill="white"/></svg>
+            {{ form.errors | default_errors }}
+          </h2>
+        </div>
+      {%- endif -%}
+      <div class="contact__fields">
+        <div class="field-wrapper" data-required="false">
+          <div class="field">
+            <input class="field__input" type="text" id="ContactForm-{{ sid }}-name" name="contact[Name]" autocomplete="name" placeholder="Name" value="{{ form.name }}">
+            <label class="field__label" for="ContactForm-{{ sid }}-name">Name</label>
+          </div>
+        </div>
+        <div class="field-wrapper" data-required="true">
+          <div class="field">
+            <input class="field__input" type="email" id="ContactForm-{{ sid }}-email" name="contact[email]" autocomplete="email" autocapitalize="off" spellcheck="false" aria-required="true" required placeholder="Email" value="{{ form.email }}">
+            <label class="field__label" for="ContactForm-{{ sid }}-email">Email <span aria-hidden="true">*</span></label>
+          </div>
+        </div>
+      </div>
+      {%- if section.settings.show_phone -%}
+        <div class="field-wrapper" data-required="false">
+          <div class="field">
+            <input class="field__input" type="tel" id="ContactForm-{{ sid }}-phone" name="contact[Phone number]" autocomplete="tel" pattern="[0-9\-]*" placeholder="Phone number" value="{{ form.phone }}">
+            <label class="field__label" for="ContactForm-{{ sid }}-phone">Phone number</label>
+          </div>
+        </div>
+      {%- endif -%}
+      <div class="field-wrapper">
+        <div class="field">
+          <textarea rows="10" id="ContactForm-{{ sid }}-body" class="text-area field__input" name="contact[Comment]" placeholder="Comment">{{ form.body }}</textarea>
+          <label class="form__label field__label" for="ContactForm-{{ sid }}-body">Comment</label>
+        </div>
+      </div>
+      <div class="contact__button">
+        <button type="submit" class="button button--full-width">
+          {{ section.settings.button_label | escape }}
+        </button>
+      </div>
+    {%- endform -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Contact form",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Get in touch"
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "label": "Heading size",
+      "options": [
+        { "value": "h0", "label": "Extra large" },
+        { "value": "h1", "label": "Large" },
+        { "value": "h2", "label": "Medium" }
+      ],
+      "default": "h1"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Text under the heading"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_phone",
+      "label": "Phone number field",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button label",
+      "default": "Send"
+    },
+    {
+      "type": "text",
+      "id": "success_message",
+      "label": "Success message",
+      "default": "Thanks for contacting us. We'll get back to you as soon as possible."
+    },
+    {
+      "type": "checkbox",
+      "id": "custom_colors",
+      "label": "Use the colors below",
+      "info": "Off: theme Background 1 colors, like the original.",
+      "default": false
+    },
+    {
+      "type": "color",
+      "id": "background",
+      "label": "Background",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text",
+      "default": "#2e2a39"
+    },
+    {
+      "type": "color",
+      "id": "button_color",
+      "label": "Button",
+      "default": "#dd1d1d"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top padding",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom padding",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 36
+    }
+  ],
+  "presets": [
+    {
+      "name": "Contact form"
+    }
+  ]
+}
+{% endschema %}

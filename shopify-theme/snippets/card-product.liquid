@@ -1,0 +1,181 @@
+{%- comment -%}
+  Shrine PRO product card (card style "card", badge bottom-left, adapt ratio).
+  Usage: {% render 'card-product', card_product: product, quick_add: true, show_secondary_image: true %}
+  Params:
+    card_product          product (required; blank renders a placeholder card)
+    quick_add             true → "Add to cart" (single variant) or "Choose options" (opens a quick-add modal)
+    show_secondary_image  true → second media revealed on hover
+    show_badge            default true → "SAVE xx%" badge (rounded down)
+    lazy_load             default true
+    section_id            used to build unique ids
+{%- endcomment -%}
+{%- liquid
+  assign loading_attr = 'lazy'
+  if lazy_load == false
+    assign loading_attr = 'eager'
+  endif
+  assign uid = section_id | append: '-' | append: card_product.id
+-%}
+{%- if card_product != blank -%}
+  {%- liquid
+    assign image = card_product.featured_media.preview_image
+    assign hover_image = nil
+    if show_secondary_image and card_product.media.size > 1
+      assign hover_image = card_product.media[1].preview_image
+    endif
+    assign ratio_percent = 100
+    if image
+      assign ratio_percent = 100 | divided_by: image.aspect_ratio
+    endif
+
+    assign cheapest = card_product.selected_or_first_available_variant
+    for v in card_product.variants
+      if v.price < cheapest.price
+        assign cheapest = v
+      endif
+    endfor
+    assign save = 0
+    if cheapest.compare_at_price > cheapest.price
+      assign save = cheapest.compare_at_price | minus: cheapest.price | times: 100 | divided_by: cheapest.compare_at_price
+    endif
+    if show_badge == false
+      assign save = 0
+    endif
+  -%}
+  <div class="card-wrapper product-card-wrapper underline-links-hover">
+    <div
+      class="card card--card {% if image %}card--media{% else %}card--text{% endif %} color-background-1 gradient card--badge-sided"
+      style="--ratio-percent: {{ ratio_percent }}%;"
+    >
+      <div class="card__inner ratio" style="--ratio-percent: {{ ratio_percent }}%;">
+        {%- if image -%}
+          <div class="card__media">
+            <div class="media media--transparent media--hover-effect">
+              {{
+                image
+                | image_url: width: 1066
+                | image_tag:
+                  widths: '165, 360, 533, 720, 940, 1066',
+                  sizes: '(min-width: 1400px) 317px, (min-width: 990px) calc((100vw - 130px) / 4), (min-width: 750px) calc((100vw - 120px) / 3), calc((100vw - 35px) / 2)',
+                  alt: card_product.title,
+                  class: 'motion-reduce',
+                  loading: loading_attr
+              }}
+              {%- if hover_image -%}
+                {{
+                  hover_image
+                  | image_url: width: 1066
+                  | image_tag:
+                    widths: '165, 360, 533, 720, 940, 1066',
+                    sizes: '(min-width: 1400px) 317px, (min-width: 990px) calc((100vw - 130px) / 4), (min-width: 750px) calc((100vw - 120px) / 3), calc((100vw - 35px) / 2)',
+                    alt: '',
+                    class: 'motion-reduce',
+                    loading: 'lazy'
+                }}
+              {%- endif -%}
+            </div>
+          </div>
+        {%- endif -%}
+        <div class="card__content">
+          <div class="card__information">
+            <h3 class="card__heading">
+              <a href="{{ card_product.url }}" id="CardLink-{{ uid }}" class="full-unstyled-link">
+                {{- card_product.title | escape -}}
+              </a>
+            </h3>
+          </div>
+          <div class="card__badge bottom left">
+            {%- if card_product.available == false -%}
+              <span class="badge badge--bottom-left color-inverse">{{ 'products.product.sold_out' | t }}</span>
+            {%- elsif save > 0 -%}
+              <span class="badge badge--bottom-left color-accent-2">
+                {% render 'icon', icon: 'discount' %}
+                <span class="nowrap">{{ 'products.product.price.save_html' | t: percentage: save }}</span>
+              </span>
+            {%- endif -%}
+          </div>
+        </div>
+      </div>
+      <div class="card__content">
+        <div class="card__information">
+          <h3 class="card__heading h5">
+            <a href="{{ card_product.url }}" class="full-unstyled-link">
+              {{- card_product.title | escape -}}
+            </a>
+          </h3>
+          <div class="card-information">
+            <span class="caption-large light"></span>
+            {% render 'price', product: card_product %}
+          </div>
+        </div>
+
+        {%- if quick_add -%}
+          <div class="quick-add no-js-hidden">
+            {%- if card_product.has_only_default_variant or card_product.variants.size == 1 -%}
+              {%- assign first = card_product.selected_or_first_available_variant -%}
+              <form method="post" action="{{ routes.cart_add_url }}" accept-charset="UTF-8" class="form" data-product-form>
+                <input type="hidden" name="id" value="{{ first.id }}">
+                <input type="hidden" name="quantity" value="1">
+                <button
+                  type="submit"
+                  name="add"
+                  class="quick-add__submit button button--full-width button--primary"
+                  {% unless first.available %}disabled{% endunless %}
+                >
+                  <span>
+                    {%- if first.available -%}
+                      {{ 'products.product.add_to_cart' | t }}
+                    {%- else -%}
+                      {{ 'products.product.sold_out' | t }}
+                    {%- endif -%}
+                  </span>
+                  <div class="loading-overlay__spinner hidden">{% render 'icon', icon: 'spinner' %}</div>
+                </button>
+              </form>
+            {%- else -%}
+              <button
+                type="button"
+                name="add"
+                class="quick-add__submit button button--full-width button--primary"
+                aria-haspopup="dialog"
+                data-quick-add-open="QuickAdd-{{ uid }}"
+              >
+                {{ 'products.product.choose_options' | t }}
+                <div class="loading-overlay__spinner hidden">{% render 'icon', icon: 'spinner' %}</div>
+              </button>
+              {% render 'quick-add-modal', product: card_product, uid: uid %}
+            {%- endif -%}
+          </div>
+        {%- endif -%}
+
+        <div class="card__badge bottom left">
+          {%- if save > 0 -%}
+            <span class="badge badge--bottom-left color-accent-2">{{ save }}%</span>
+          {%- endif -%}
+        </div>
+      </div>
+    </div>
+  </div>
+{%- else -%}
+  <div class="card-wrapper product-card-wrapper underline-links-hover">
+    <div class="card card--card card--media color-background-1 gradient card--badge-sided" style="--ratio-percent: 100%;">
+      <div class="card__inner ratio" style="--ratio-percent: 100%;">
+        <div class="card__media">
+          <div class="media media--transparent">
+            {{ 'product-apparel-1' | placeholder_svg_tag: 'placeholder-svg' }}
+          </div>
+        </div>
+      </div>
+      <div class="card__content">
+        <div class="card__information">
+          <h3 class="card__heading h5">
+            <a role="link" aria-disabled="true" class="full-unstyled-link">{{ 'onboarding.product_title' | t }}</a>
+          </h3>
+          <div class="card-information">
+            <div class="price"><div class="price__container"><div class="price__regular"><span class="price-item price-item--regular">{{ 1999 | money }}</span></div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+{%- endif -%}

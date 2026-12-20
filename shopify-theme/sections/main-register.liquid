@@ -1,0 +1,69 @@
+{{ 'customer.css' | asset_url | stylesheet_tag }}
+<div class="ca-login">
+  <a class="ca-login__logo" href="{{ routes.root_url }}" aria-label="{{ shop.name | escape }}">
+    <img src="{{ 'rise-login-logo.jpg' | asset_url }}" alt="{{ shop.name | escape }}" width="190" height="48">
+  </a>
+  <div class="ca-login__card">
+    <h1 class="ca-login__title">{{ 'customer.register.title' | t }}</h1>
+    <p class="ca-login__subtitle">{{ section.settings.subtitle | escape }}</p>
+    {%- form 'create_customer', novalidate: 'novalidate' -%}
+      {%- if form.errors -%}
+        <div class="ca-login__message ca-login__message--error" role="alert">
+          <ul>
+            {%- for field in form.errors -%}
+              <li>
+                {%- if field == 'form' -%}
+                  {{ form.errors.messages[field] }}
+                {%- else -%}
+                  {{ form.errors.translated_fields[field] | capitalize }} {{ form.errors.messages[field] }}
+                {%- endif -%}
+              </li>
+            {%- endfor -%}
+          </ul>
+        </div>
+      {%- endif -%}
+      <div class="ca-login__field">
+        <input type="text" name="customer[first_name]" id="RegisterForm-FirstName" {% if form.first_name %}value="{{ form.first_name }}"{% endif %} autocomplete="given-name" placeholder="{{ 'customer.register.first_name' | t }}">
+        <label for="RegisterForm-FirstName">{{ 'customer.register.first_name' | t }}</label>
+      </div>
+      <div class="ca-login__field">
+        <input type="text" name="customer[last_name]" id="RegisterForm-LastName" {% if form.last_name %}value="{{ form.last_name }}"{% endif %} autocomplete="family-name" placeholder="{{ 'customer.register.last_name' | t }}">
+        <label for="RegisterForm-LastName">{{ 'customer.register.last_name' | t }}</label>
+      </div>
+      <div class="ca-login__field">
+        <input type="email" name="customer[email]" id="RegisterForm-email" {% if form.email %}value="{{ form.email }}"{% endif %} spellcheck="false" autocapitalize="off" autocomplete="email" {% if form.errors contains 'email' %}aria-invalid="true"{% endif %} placeholder="{{ 'customer.register.email' | t }}" required>
+        <label for="RegisterForm-email">{{ 'customer.register.email' | t }}</label>
+      </div>
+      <div class="ca-login__field">
+        <input type="password" name="customer[password]" id="RegisterForm-password" autocomplete="new-password" {% if form.errors contains 'password' %}aria-invalid="true"{% endif %} placeholder="{{ 'customer.register.password' | t }}" required>
+        <label for="RegisterForm-password">{{ 'customer.register.password' | t }}</label>
+      </div>
+      <label style="display: flex; gap: 8px; align-items: center; margin: 8px 0 4px;">
+        <input type="checkbox" name="customer[accepts_marketing]" value="true" checked>
+        {{ 'customer.login_page.updates' | t }}
+      </label>
+      <button type="submit" class="ca-login__button">{{ 'customer.register.submit' | t }}</button>
+      <div class="ca-login__links">
+        <a href="{{ routes.account_login_url }}">{{ 'customer.log_in' | t }}</a>
+      </div>
+    {%- endform -%}
+  </div>
+  <div class="ca-login__footer">
+    <a href="{{ shop.privacy_policy.url | default: routes.root_url }}">{{ 'customer.login_page.privacy' | t }}</a>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Customer register",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "subtitle",
+      "label": "Subheading",
+      "default": "Sign in or create an account"
+    }
+  ]
+}
+{% endschema %}
